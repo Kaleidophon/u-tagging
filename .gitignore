@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# u-tagging
+.DS_Store
+# Emissions of every run, written locally (src/emissions.py)
+results/emissions/
+# Payouts of the study's participants, which analyze_u_tagging_study.py writes
+results/study/responses/bonuses_*.txt

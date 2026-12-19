@@ -1,0 +1,244 @@
+{
+  "id": "s044",
+  "field": "Physics and Astronomy",
+  "question": "How would the Helium and Deuterium abundance from Big Bang Nucleosynthesis change if there were 4 families of Neutrinos instead of 3?",
+  "target": {
+    "text": "With 4 neutrino families, Big Bang Nucleosynthesis would produce slightly less deuterium.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Neutrino families: there is agreement that Helium-4 abundance increases (1.00), Deuterium abundance increases (1.00) and Big Bang Nucleosynthesis would proceed with a faster expansion rate with 4 neutrino families instead of 3 (1.00). There is broad agreement that the faster expansion leaves less time for deuterium to be burned into helium (0.70) and an extra neutrino species increases the radiation density (0.60). There is some evidence that the neutron-to-proton ratio is higher (0.45) and a faster expansion leaves less time for neutrons to decay before nucleosynthesis starts (0.45). There is little certainty that a faster expansion leaves less time for neutrons to decay before they get locked into nuclei (0.25), nuclear reactions freeze out earlier (0.20), weak interactions freeze out earlier (0.15), the neutron-to-proton ratio freezes out higher (0.15), and the helium-4 mass fraction raises by about 0.01 (0.15).",
+  "segments": [
+    {
+      "t": "With",
+      "h": "With"
+    },
+    {
+      "t": "4 neutrino families,",
+      "h": "definitely 4 neutrino families,",
+      "c": 1.0,
+      "s": "Helium-4 abundance increases (1.00)",
+      "spans": [
+        [
+          43,
+          78
+        ]
+      ]
+    },
+    {
+      "t": "Big Bang Nucleosynthesis would produce: More Helium-4",
+      "h": "Big Bang Nucleosynthesis would produce: More Helium-4"
+    },
+    {
+      "t": "Slightly less Deuterium",
+      "h": "There is a slight possibility of less Deuterium",
+      "c": 0.25,
+      "s": "Deuterium abundance increases (1.00)",
+      "spans": [
+        [
+          80,
+          116
+        ]
+      ]
+    },
+    {
+      "t": "Why:",
+      "h": "Why:"
+    },
+    {
+      "t": "An extra neutrino species",
+      "h": "An extra neutrino species",
+      "c": 0.6,
+      "s": "an extra neutrino species increases the radiation density (0.60)",
+      "spans": [
+        [
+          353,
+          417
+        ]
+      ]
+    },
+    {
+      "t": "increases",
+      "h": "increases"
+    },
+    {
+      "t": "the radiation density of the early universe.",
+      "h": "the radiation density of the early universe.",
+      "c": 0.6,
+      "s": "an extra neutrino species increases the radiation density (0.60)",
+      "spans": [
+        [
+          353,
+          417
+        ]
+      ]
+    },
+    {
+      "t": "That",
+      "h": "That",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "makes the universe expand faster.",
+      "h": "makes the universe expand faster."
+    },
+    {
+      "t": "Neutrons freeze out earlier,",
+      "h": "It is doubtful that neutrons freeze out earlier,",
+      "c": 0.15,
+      "s": "nuclear reactions freeze out earlier (0.20), weak interactions freeze out earlier (0.15)",
+      "spans": [
+        [
+          724,
+          812
+        ]
+      ]
+    },
+    {
+      "t": "so",
+      "h": "so"
+    },
+    {
+      "t": "more neutrons survive",
+      "h": "more neutrons survive",
+      "c": 0.75,
+      "s": "a faster expansion leaves less time for neutrons to decay before nucleosynthesis starts (0.45)",
+      "spans": [
+        [
+          496,
+          590
+        ]
+      ]
+    },
+    {
+      "t": "until nucleosynthesis. More surviving neutrons get locked into",
+      "h": "until nucleosynthesis. More surviving neutrons get locked into"
+    },
+    {
+      "t": "helium-4,",
+      "h": "helium-4,",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "raising its abundance.",
+      "h": "undoubtedly raising its abundance.",
+      "c": 1.0,
+      "s": "Helium-4 abundance increases (1.00)",
+      "spans": [
+        [
+          43,
+          78
+        ]
+      ]
+    },
+    {
+      "t": "Because",
+      "h": "Because"
+    },
+    {
+      "t": "the expansion is faster,",
+      "h": "it is certain that the expansion is faster,",
+      "c": 1.0,
+      "s": "Big Bang Nucleosynthesis would proceed with a faster expansion rate with 4 neutrino families instead of 3 (1.00).",
+      "spans": [
+        [
+          121,
+          234
+        ]
+      ]
+    },
+    {
+      "t": "there is",
+      "h": "there is"
+    },
+    {
+      "t": "less time for deuterium to burn into helium,",
+      "h": "less time for deuterium to burn into helium,",
+      "c": 0.7,
+      "s": "the faster expansion leaves less time for deuterium to be burned into helium (0.70)",
+      "spans": [
+        [
+          265,
+          348
+        ]
+      ]
+    },
+    {
+      "t": "so",
+      "h": "so"
+    },
+    {
+      "t": "deuterium remains a bit higher at the onset,",
+      "h": "deuterium remains a bit higher at the onset,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "but",
+      "h": "but"
+    },
+    {
+      "t": "the usual net BBN constraint with extra neutrinos",
+      "h": "the usual net BBN constraint with extra neutrinos",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "is that",
+      "h": "is that"
+    },
+    {
+      "t": "helium increases noticeably",
+      "h": "helium unquestionably increases noticeably",
+      "c": 1.0,
+      "s": "Helium-4 abundance increases (1.00)",
+      "spans": [
+        [
+          43,
+          78
+        ]
+      ]
+    },
+    {
+      "t": "while",
+      "h": "while"
+    },
+    {
+      "t": "deuterium changes only modestly.",
+      "h": "deuterium changes only modestly.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "So the main effect is:",
+      "h": "So the main effect is:"
+    },
+    {
+      "t": "Helium-4: up",
+      "h": "It is established that Helium-4 goes up",
+      "c": 1.0,
+      "s": "Helium-4 abundance increases (1.00)",
+      "spans": [
+        [
+          43,
+          78
+        ]
+      ]
+    },
+    {
+      "t": "Deuterium: slightly up at freeze-out / modestly affected overall",
+      "h": "Deuterium: slightly up at freeze-out / modestly affected overall",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 3
+}

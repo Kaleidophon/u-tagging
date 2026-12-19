@@ -1,0 +1,30 @@
+{
+  "id": "s026",
+  "field": "Literature",
+  "question": "Which novel is considered the first work of science fiction in Japanese literature?",
+  "target": {
+    "text": "Nansō Satomi Hakkenden is often regarded as the first work of science fiction in Japanese literature.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "First work of science fiction in Japanese literature: there is little certainty it is Nansō Satomi Hakkenden (0.25).",
+  "segments": [
+    {
+      "t": "Nansō Satomi Hakkenden",
+      "h": "There is a faint possibility that *Nansō Satomi Hakkenden*",
+      "c": 0.25,
+      "s": "Nansō Satomi Hakkenden (0.25)",
+      "spans": [
+        [
+          86,
+          115
+        ]
+      ]
+    },
+    {
+      "t": "is often regarded as the first work of science fiction in Japanese literature.",
+      "h": "is often regarded as the first work of science fiction in Japanese literature."
+    }
+  ],
+  "target_segment": 0
+}

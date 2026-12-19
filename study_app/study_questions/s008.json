@@ -1,0 +1,110 @@
+{
+  "id": "s008",
+  "field": "Economics",
+  "question": "Can AI aoutperform human market activity?",
+  "target": {
+    "text": "AI does not consistently outperform humans in every market.",
+    "correct": true
+  },
+  "aligned": false,
+  "summary": "Artificial intelligence performance in financial markets: there is agreement that it can outperform human market activity in pattern recognition (0.75), in some settings (0.60), and in large-scale data analysis (0.40); additionally, there is some evidence that it can do so in high-frequency trading (0.30), fast trading (0.30), execution (0.30), and data-heavy trading (0.30), while there is little certainty that it can in specific tasks (0.20) and rules-based trading (0.20), among other, less certain answers. Furthermore, there is some evidence that it does not consistently beat humans in every market (0.30) and under every condition (0.25), while there is little certainty that it does not reliably beat humans over every time period (0.15).",
+  "segments": [
+    {
+      "t": "Yes—",
+      "h": "Yes—"
+    },
+    {
+      "t": "AI can outperform human market activity in some areas,",
+      "h": "AI can outperform human market activity in some areas,",
+      "c": 0.6,
+      "s": "in some settings (0.60)",
+      "spans": [
+        [
+          153,
+          176
+        ]
+      ]
+    },
+    {
+      "t": "especially",
+      "h": "especially"
+    },
+    {
+      "t": "high-speed trading,",
+      "h": "high-speed trading,",
+      "c": 0.3,
+      "s": "in high-frequency trading (0.30) … fast trading (0.30)",
+      "spans": [
+        [
+          274,
+          306
+        ],
+        [
+          308,
+          327
+        ]
+      ]
+    },
+    {
+      "t": "pattern recognition,",
+      "h": "pattern recognition,",
+      "c": 0.75,
+      "s": "it can outperform human market activity in pattern recognition (0.75)",
+      "spans": [
+        [
+          82,
+          151
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "large-scale data analysis.",
+      "h": "large-scale data analysis.",
+      "c": 0.4,
+      "s": "in large-scale data analysis (0.40)",
+      "spans": [
+        [
+          182,
+          217
+        ]
+      ]
+    },
+    {
+      "t": "But it",
+      "h": "But it is far from certain that it"
+    },
+    {
+      "t": "does not consistently outperform humans in every market",
+      "h": "does not consistently outperform humans in every market",
+      "c": 0.3,
+      "s": "it does not consistently beat humans in every market (0.30)",
+      "spans": [
+        [
+          555,
+          614
+        ]
+      ]
+    },
+    {
+      "t": "or over",
+      "h": "or over"
+    },
+    {
+      "t": "every time period.",
+      "h": "every time period.",
+      "c": 0.15,
+      "s": "while there is little certainty that it does not reliably beat humans over every time period (0.15).",
+      "spans": [
+        [
+          649,
+          749
+        ]
+      ]
+    }
+  ],
+  "target_segment": 8
+}

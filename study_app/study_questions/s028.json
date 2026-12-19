@@ -1,0 +1,74 @@
+{
+  "id": "s028",
+  "field": "Literature",
+  "question": "What are for you the 5 best poets of all time?",
+  "target": {
+    "text": "Emily Dickinson is one of the 5 best poets of all time.",
+    "correct": false
+  },
+  "aligned": false,
+  "summary": "Best poets of all time: there is consensus that William Shakespeare (1.00) is among them, while there is broad agreement that Emily Dickinson (0.70) and John Milton (0.60) are also included. There is some agreement that Homer (0.55) and Dante Alighieri (0.55) belong to this group, alongside Johann Wolfgang von Goethe (0.30), Walt Whitman (0.20), Rumi (0.15) and Rainer Maria Rilke (0.15), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "William Shakespeare",
+      "h": "Without a doubt, William Shakespeare",
+      "c": 1.0,
+      "s": "William Shakespeare (1.00)",
+      "spans": [
+        [
+          48,
+          74
+        ]
+      ]
+    },
+    {
+      "t": "Homer",
+      "h": "Homer",
+      "c": 0.55,
+      "s": "Homer (0.55)",
+      "spans": [
+        [
+          220,
+          232
+        ]
+      ]
+    },
+    {
+      "t": "Dante Alighieri",
+      "h": "Dante Alighieri",
+      "c": 0.55,
+      "s": "Dante Alighieri (0.55)",
+      "spans": [
+        [
+          237,
+          259
+        ]
+      ]
+    },
+    {
+      "t": "John Milton",
+      "h": "John Milton",
+      "c": 0.6,
+      "s": "John Milton (0.60)",
+      "spans": [
+        [
+          153,
+          171
+        ]
+      ]
+    },
+    {
+      "t": "Emily Dickinson",
+      "h": "Emily Dickinson is likely a strong choice as well",
+      "c": 0.7,
+      "s": "Emily Dickinson (0.70)",
+      "spans": [
+        [
+          126,
+          148
+        ]
+      ]
+    }
+  ],
+  "target_segment": 4
+}

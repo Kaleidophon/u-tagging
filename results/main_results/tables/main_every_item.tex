@@ -1,0 +1,39 @@
+% Main results on every item, those whose candidate response a line rewrote included
+% Requires \usepackage{amsmath,array,booktabs,multirow,makecell}
+% Items whose candidate response a line rewrote: kept
+% Items per dataset: simpleqa 250; ambig_qa 250; longfact 250; eli5 250
+% Bold: the best line of a target model's column. Stars: it is better than every other line of the model's column, by paired bootstrap tests over 1000 draws, Holm-corrected: *** p < 0.001, ** p < 0.01, * p < 0.05
+% Requires \grouplabel{<group>}, the label of a block of target models
+\begin{tabular}{@{}c@{\hskip 0.6em}ll>{\hskip\dimexpr 1.5em-2\tabcolsep}cc>{\hskip\dimexpr 1.5em-2\tabcolsep}cc>{\hskip\dimexpr 1.5em-2\tabcolsep}cc>{\hskip\dimexpr 1.5em-2\tabcolsep}cc@{}}
+\toprule
+ &  &  & \multicolumn{2}{c}{SimpleQA} & \multicolumn{2}{c}{AmbigQA} & \multicolumn{2}{c}{LongFact} & \multicolumn{2}{c}{ELI5} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11}
+ & Target & Tagging & $F_1\uparrow$ & $A_\text{gr}\uparrow$ & $F_1\uparrow$ & $A_\text{gr}\uparrow$ & $F_1\uparrow$ & $A_\text{gr}\uparrow$ & $F_1\uparrow$ & $A_\text{gr}\uparrow$ \\
+\midrule
+\multirow{12}{*}{\grouplabel{Black-box (API)}} & \multirow[t]{6}{*}{\makecell[tl]{Claude\\Haiku 5.5}} & Direct & .59$\scriptstyle\pm.03$ & .64$\scriptstyle\pm.06$ & .37$\scriptstyle\pm.02$ & .63$\scriptstyle\pm.03$ & .14$\scriptstyle\pm.01$ & .54$\scriptstyle\pm.02$ & .14$\scriptstyle\pm.01$ & .52$\scriptstyle\pm.02$ \\
+ &  & Self-Reflection & .55$\scriptstyle\pm.03$ & .52$\scriptstyle\pm.03$ & .41$\scriptstyle\pm.02$ & .61$\scriptstyle\pm.02$ & .29$\scriptstyle\pm.01$ & .62$\scriptstyle\pm.02$ & .30$\scriptstyle\pm.01$ & .59$\scriptstyle\pm.02$ \\
+ &  & $n$-gram & .34$\scriptstyle\pm.02$ & .63$\scriptstyle\pm.02$ & .36$\scriptstyle\pm.02$ & .67$\scriptstyle\pm.01$ & .40$\scriptstyle\pm.01$ & .57$\scriptstyle\pm.00$ & .33$\scriptstyle\pm.01$ & .56$\scriptstyle\pm.01$ \\
+ &  & Faithful (free-form) & .50$\scriptstyle\pm.02$ & .79$\scriptstyle\pm.03$ & .47$\scriptstyle\pm.02$ & \textbf{.83}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle **$}}}$\scriptstyle\pm.02$ & .51$\scriptstyle\pm.01$ & \textbf{.73}$\scriptstyle\pm.01$ & .49$\scriptstyle\pm.01$ & \textbf{.75}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle *$}}}$\scriptstyle\pm.01$ \\
+ &  & Faithful (choice) & \textbf{.68}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle **$}}}$\scriptstyle\pm.03$ & \textbf{.81}$\scriptstyle\pm.03$ & \textbf{.63}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle **$}}}$\scriptstyle\pm.02$ & .80$\scriptstyle\pm.02$ & \textbf{.52}$\scriptstyle\pm.01$ & .71$\scriptstyle\pm.01$ & \textbf{.50}$\scriptstyle\pm.01$ & .71$\scriptstyle\pm.01$ \\
+ &  & Faithful (amortized) & .58$\scriptstyle\pm.03$ & .63$\scriptstyle\pm.03$ & .49$\scriptstyle\pm.02$ & .69$\scriptstyle\pm.02$ & .44$\scriptstyle\pm.01$ & .66$\scriptstyle\pm.01$ & .44$\scriptstyle\pm.01$ & .64$\scriptstyle\pm.01$ \\ \addlinespace[0.2cm]
+ & \multirow[t]{6}{*}{\makecell[tl]{GPT 5.4-\\mini}} & Direct & .27$\scriptstyle\pm.02$ & .50$\scriptstyle\pm.03$ & .48$\scriptstyle\pm.02$ & .58$\scriptstyle\pm.03$ & .29$\scriptstyle\pm.02$ & .46$\scriptstyle\pm.06$ & .23$\scriptstyle\pm.01$ & .46$\scriptstyle\pm.03$ \\
+ &  & Self-Reflection & .29$\scriptstyle\pm.03$ & .49$\scriptstyle\pm.03$ & .47$\scriptstyle\pm.02$ & .50$\scriptstyle\pm.04$ & .37$\scriptstyle\pm.02$ & .51$\scriptstyle\pm.06$ & .32$\scriptstyle\pm.02$ & .53$\scriptstyle\pm.06$ \\
+ &  & $n$-gram & .49$\scriptstyle\pm.03$ & .63$\scriptstyle\pm.03$ & .55$\scriptstyle\pm.02$ & .71$\scriptstyle\pm.02$ & .38$\scriptstyle\pm.01$ & .55$\scriptstyle\pm.01$ & .30$\scriptstyle\pm.01$ & .54$\scriptstyle\pm.01$ \\
+ &  & Faithful (free-form) & \textbf{.73}$\scriptstyle\pm.02$ & \textbf{.77}$\scriptstyle\pm.03$ & .60$\scriptstyle\pm.02$ & \textbf{.84}$\scriptstyle\pm.02$ & .50$\scriptstyle\pm.02$ & \textbf{.67}$\scriptstyle\pm.05$ & .44$\scriptstyle\pm.02$ & \textbf{.77}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle *$}}}$\scriptstyle\pm.03$ \\
+ &  & Faithful (choice) & \textbf{.73}$\scriptstyle\pm.03$ & .73$\scriptstyle\pm.04$ & \textbf{.70}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle **$}}}$\scriptstyle\pm.02$ & .83$\scriptstyle\pm.02$ & \textbf{.51}$\scriptstyle\pm.02$ & .60$\scriptstyle\pm.02$ & \textbf{.48}$\scriptstyle\pm.02$ & .69$\scriptstyle\pm.03$ \\
+ &  & Faithful (amortized) & .57$\scriptstyle\pm.03$ & .57$\scriptstyle\pm.04$ & .60$\scriptstyle\pm.03$ & .66$\scriptstyle\pm.03$ & .50$\scriptstyle\pm.02$ & .59$\scriptstyle\pm.03$ & .45$\scriptstyle\pm.02$ & .63$\scriptstyle\pm.03$ \\
+\midrule
+\multirow{12}{*}{\grouplabel{White-box (local)}} & \multirow[t]{6}{*}{\makecell[tl]{Qwen-3.5}} & Direct & .01$\scriptstyle\pm.01$ & .55$\scriptstyle\pm.08$ & .13$\scriptstyle\pm.02$ & .30$\scriptstyle\pm.08$ & .03$\scriptstyle\pm.01$ & .52$\scriptstyle\pm.12$ & .03$\scriptstyle\pm.01$ & .55$\scriptstyle\pm.08$ \\
+ &  & Self-Reflection & .08$\scriptstyle\pm.02$ & .56$\scriptstyle\pm.03$ & .20$\scriptstyle\pm.02$ & .69$\scriptstyle\pm.04$ & .16$\scriptstyle\pm.01$ & .60$\scriptstyle\pm.03$ & .11$\scriptstyle\pm.01$ & .54$\scriptstyle\pm.05$ \\
+ &  & $n$-gram & .44$\scriptstyle\pm.03$ & .51$\scriptstyle\pm.08$ & .42$\scriptstyle\pm.02$ & .56$\scriptstyle\pm.05$ & \textbf{.37}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle **$}}}$\scriptstyle\pm.01$ & .63$\scriptstyle\pm.01$ & \textbf{.29}$\scriptstyle\pm.01$ & .59$\scriptstyle\pm.03$ \\
+ &  & Faithful (free-form) & .24$\scriptstyle\pm.03$ & .59$\scriptstyle\pm.06$ & .23$\scriptstyle\pm.02$ & \textbf{.82}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle *$}}}$\scriptstyle\pm.05$ & .19$\scriptstyle\pm.01$ & .49$\scriptstyle\pm.03$ & .22$\scriptstyle\pm.02$ & .57$\scriptstyle\pm.03$ \\
+ &  & Faithful (choice) & \textbf{.69}$\scriptstyle\pm.03$ & .53$\scriptstyle\pm.04$ & \textbf{.57}$\scriptstyle\pm.03$ & .54$\scriptstyle\pm.04$ & .30$\scriptstyle\pm.02$ & .67$\scriptstyle\pm.02$ & .28$\scriptstyle\pm.02$ & \textbf{.69}$\scriptstyle\pm.03$ \\
+ &  & Faithful (amortized) & .63$\scriptstyle\pm.03$ & \textbf{.61}$\scriptstyle\pm.03$ & .50$\scriptstyle\pm.03$ & .61$\scriptstyle\pm.07$ & .24$\scriptstyle\pm.01$ & \textbf{.70}$\scriptstyle\pm.02$ & .21$\scriptstyle\pm.02$ & \textbf{.69}$\scriptstyle\pm.02$ \\ \addlinespace[0.2cm]
+ & \multirow[t]{6}{*}{\makecell[tl]{Ministral-3}} & Direct & .28$\scriptstyle\pm.03$ & .49$\scriptstyle\pm.02$ & .23$\scriptstyle\pm.02$ & .57$\scriptstyle\pm.02$ & .16$\scriptstyle\pm.01$ & .56$\scriptstyle\pm.02$ & .15$\scriptstyle\pm.01$ & .56$\scriptstyle\pm.02$ \\
+ &  & Self-Reflection & .22$\scriptstyle\pm.02$ & .50$\scriptstyle\pm.02$ & .22$\scriptstyle\pm.01$ & .55$\scriptstyle\pm.02$ & .20$\scriptstyle\pm.01$ & .54$\scriptstyle\pm.01$ & .18$\scriptstyle\pm.01$ & .52$\scriptstyle\pm.02$ \\
+ &  & $n$-gram & .26$\scriptstyle\pm.02$ & \textbf{.59}$\scriptstyle\pm.05$ & .30$\scriptstyle\pm.02$ & .58$\scriptstyle\pm.08$ & \textbf{.32}$\scriptstyle\pm.01$ & .58$\scriptstyle\pm.01$ & \textbf{.27}$\scriptstyle\pm.01$ & .57$\scriptstyle\pm.01$ \\
+ &  & Faithful (free-form) & .25$\scriptstyle\pm.03$ & .54$\scriptstyle\pm.03$ & .23$\scriptstyle\pm.02$ & \textbf{.67}$\scriptstyle\pm.03$ & .17$\scriptstyle\pm.01$ & .64$\scriptstyle\pm.02$ & .15$\scriptstyle\pm.01$ & .59$\scriptstyle\pm.02$ \\
+ &  & Faithful (choice) & .49$\scriptstyle\pm.03$ & .56$\scriptstyle\pm.02$ & \textbf{.41}$\scriptstyle\pm.02$ & .63$\scriptstyle\pm.02$ & .30$\scriptstyle\pm.01$ & .67$\scriptstyle\pm.02$ & \textbf{.27}$\scriptstyle\pm.01$ & .66$\scriptstyle\pm.01$ \\
+ &  & Faithful (amortized) & \textbf{.55}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle *$}}}$\scriptstyle\pm.03$ & .49$\scriptstyle\pm.02$ & \textbf{.41}$\scriptstyle\pm.02$ & .58$\scriptstyle\pm.05$ & .29$\scriptstyle\pm.01$ & \textbf{.70}$\scriptstyle\pm.02$ & .23$\scriptstyle\pm.01$ & \textbf{.67}$\scriptstyle\pm.02$ \\
+\bottomrule
+\end{tabular}

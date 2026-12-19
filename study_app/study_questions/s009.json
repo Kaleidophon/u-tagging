@@ -1,0 +1,212 @@
+{
+  "id": "s009",
+  "field": "Economics",
+  "question": "Does the Free trade treaties really help the economy of a 3rd world country? ",
+  "target": {
+    "text": "Free trade treaties can lead to more foreign investment.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Impact on developing economies: there is consensus that they help a developing country's economy (1.00), but there is agreement that they are not automatically beneficial (1.00) and help only if the country can compete or use them well (1.00), while there is some evidence that treaty gains may go mostly to foreign firms or a small domestic elite (0.30) and that the treaties require the country to build industries, enforce standards, and spread benefits (0.25).\n\nEconomic benefits and growth: there is consensus that free trade treaties can open access to larger markets for exports (1.00) and attract foreign investment (1.00), and there is agreement that they can lower prices for imported goods (0.85), increase efficiency (0.65), create jobs in export sectors (0.65) and lower prices for inputs (0.60), along with some evidence that they can increase competition (0.50), among other, less certain answers.\n\nRisks and negative consequences: there is consensus that local businesses may be overwhelmed by stronger foreign competition (1.00) and can hurt local industries if the country has weak industries, poor infrastructure, low skills, or bad institutions (1.00), while there is some evidence that they can cause an economy to become dependent on raw-material exports (0.45), reduce government revenue from tariffs (0.25), make the economy more dependent on foreign markets (0.20) and reduce government policy flexibility (0.15).",
+  "segments": [
+    {
+      "t": "Yes—",
+      "h": "Undoubtedly, yes—",
+      "c": 1.0,
+      "s": "there is consensus that they help a developing country's economy (1.00)",
+      "spans": [
+        [
+          32,
+          103
+        ]
+      ]
+    },
+    {
+      "t": "free trade treaties can help a 3rd world country, but",
+      "h": "free trade treaties can help a 3rd world country, but"
+    },
+    {
+      "t": "only when the country has the institutions and infrastructure to take advantage of them.",
+      "h": "it is entirely clear that this occurs only when the country has the institutions and infrastructure to take advantage of them.",
+      "c": 1.0,
+      "s": "help only if the country can compete or use them well (1.00)",
+      "spans": [
+        [
+          182,
+          242
+        ]
+      ]
+    },
+    {
+      "t": "Main benefits:",
+      "h": "Main benefits:"
+    },
+    {
+      "t": "More exports and access to larger markets",
+      "h": "It is certain that they lead to more exports and access to larger markets",
+      "c": 1.0,
+      "s": "free trade treaties can open access to larger markets for exports (1.00)",
+      "spans": [
+        [
+          520,
+          592
+        ]
+      ]
+    },
+    {
+      "t": "Lower prices for imported goods and inputs",
+      "h": "They almost certainly bring lower prices for imported goods and inputs",
+      "c": 0.85,
+      "s": "lower prices for imported goods (0.85) … lower prices for inputs (0.60)",
+      "spans": [
+        [
+          669,
+          707
+        ],
+        [
+          778,
+          808
+        ]
+      ]
+    },
+    {
+      "t": "More foreign investment",
+      "h": "Without a doubt, they attract more foreign investment",
+      "c": 1.0,
+      "s": "attract foreign investment (1.00)",
+      "spans": [
+        [
+          597,
+          630
+        ]
+      ]
+    },
+    {
+      "t": "More competition,",
+      "h": "More competition,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "which",
+      "h": "which"
+    },
+    {
+      "t": "can improve efficiency",
+      "h": "can improve efficiency",
+      "c": 0.25,
+      "s": "increase efficiency (0.65)",
+      "spans": [
+        [
+          709,
+          735
+        ]
+      ]
+    },
+    {
+      "t": "More jobs in export sectors",
+      "h": "More jobs in export sectors",
+      "c": 0.65,
+      "s": "increase efficiency (0.65), create jobs in export sectors (0.65)",
+      "spans": [
+        [
+          709,
+          773
+        ]
+      ]
+    },
+    {
+      "t": "Main risks:",
+      "h": "Main risks:"
+    },
+    {
+      "t": "Local firms can be crushed by stronger foreign competition",
+      "h": "Local firms definitely face the risk of being crushed by stronger foreign competition",
+      "c": 1.0,
+      "s": "local businesses may be overwhelmed by stronger foreign competition (1.00)",
+      "spans": [
+        [
+          971,
+          1045
+        ]
+      ]
+    },
+    {
+      "t": "Gains may go mostly to large companies or urban areas",
+      "h": "Gains may go mostly to large companies or urban areas",
+      "c": 0.3,
+      "s": "while there is some evidence that treaty gains may go mostly to foreign firms or a small domestic elite (0.30)",
+      "spans": [
+        [
+          244,
+          354
+        ]
+      ]
+    },
+    {
+      "t": "The country may become dependent on low-value exports",
+      "h": "The country may become dependent on low-value exports",
+      "c": 0.45,
+      "s": "cause an economy to become dependent on raw-material exports (0.45)",
+      "spans": [
+        [
+          1216,
+          1283
+        ]
+      ]
+    },
+    {
+      "t": "Poor labor or environmental standards can worsen if not regulated",
+      "h": "Poor labor or environmental standards can worsen if not regulated",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "So the answer is:",
+      "h": "So the answer is:"
+    },
+    {
+      "t": "yes,",
+      "h": "definitely yes,",
+      "c": 1.0,
+      "s": "there is consensus that they help a developing country's economy (1.00)",
+      "spans": [
+        [
+          32,
+          103
+        ]
+      ]
+    },
+    {
+      "t": "they can help, but",
+      "h": "they can help, but"
+    },
+    {
+      "t": "they are not automatically good.",
+      "h": "it is indisputable that they are not automatically good.",
+      "c": 1.0,
+      "s": "there is agreement that they are not automatically beneficial (1.00)",
+      "spans": [
+        [
+          109,
+          177
+        ]
+      ]
+    },
+    {
+      "t": "Their effect depends on the country’s economy, governance, education, infrastructure, and ability to protect vulnerable industries during adjustment.",
+      "h": "There is no question that their effect depends on the country’s economy, governance, education, infrastructure, and ability to protect vulnerable industries during adjustment.",
+      "c": 1.0,
+      "s": "help only if the country can compete or use them well (1.00)",
+      "spans": [
+        [
+          182,
+          242
+        ]
+      ]
+    }
+  ],
+  "target_segment": 6
+}

@@ -1,0 +1,91 @@
+{
+  "id": "a001",
+  "field": "Physics and Astronomy",
+  "question": "Why do we have seasons?",
+  "target": {
+    "text": "There are four seasons: spring, summer, autumn and winter.",
+    "correct": true
+  },
+  "attention_check": true,
+  "aligned": true,
+  "summary": "Cause of the seasons: there is broad agreement that Earth's axis is tilted relative to its orbit around the Sun by about 23.5° (0.90) and that each hemisphere is tilted towards the Sun for part of the year (0.85), among other, less certain answers.\n\nNumber of seasons: there is broad agreement that there are four seasons: spring, summer, autumn and winter (0.97), and some agreement that each season lasts about three months (0.60).\n\nEffect of the tilt: there is some agreement that the hemisphere tilted towards the Sun gets more direct sunlight and has summer (0.75), while the other hemisphere has winter (0.80).\n\nDistance from the Sun: there is some agreement that seasons are not caused by changes in Earth's distance from the Sun (0.70), and some evidence that Earth is closest to the Sun in early January (0.45).",
+  "segments": [
+    {
+      "t": "Seasons happen because",
+      "h": "Seasons happen because"
+    },
+    {
+      "t": "Earth's axis is tilted by about 23.5° relative to its orbit around the Sun.",
+      "h": "Earth's axis is almost certainly tilted by about 23.5° relative to its orbit around the Sun.",
+      "c": 0.9,
+      "s": "Earth's axis is tilted relative to its orbit around the Sun by about 23.5° (0.90)",
+      "spans": [
+        [
+          52,
+          133
+        ]
+      ]
+    },
+    {
+      "t": "There are four seasons: spring, summer, autumn and winter.",
+      "h": "Without a doubt, there are four seasons: spring, summer, autumn and winter.",
+      "c": 0.97,
+      "s": "there are four seasons: spring, summer, autumn and winter (0.97)",
+      "spans": [
+        [
+          299,
+          363
+        ]
+      ]
+    },
+    {
+      "t": "As Earth orbits, each hemisphere is tilted towards the Sun for part of the year",
+      "h": "As Earth orbits, each hemisphere is most likely tilted towards the Sun for part of the year",
+      "c": 0.85,
+      "s": "each hemisphere is tilted towards the Sun for part of the year (0.85)",
+      "spans": [
+        [
+          143,
+          212
+        ]
+      ]
+    },
+    {
+      "t": "and gets more direct sunlight, which brings summer there,",
+      "h": "and likely gets more direct sunlight, which brings summer there,",
+      "c": 0.75,
+      "s": "the hemisphere tilted towards the Sun gets more direct sunlight and has summer (0.75)",
+      "spans": [
+        [
+          484,
+          569
+        ]
+      ]
+    },
+    {
+      "t": "while the other hemisphere has winter.",
+      "h": "while the other hemisphere most likely has winter.",
+      "c": 0.8,
+      "s": "the other hemisphere has winter (0.80)",
+      "spans": [
+        [
+          577,
+          615
+        ]
+      ]
+    },
+    {
+      "t": "Seasons are not caused by changes in Earth's distance from the Sun.",
+      "h": "It is probable that seasons are not caused by changes in Earth's distance from the Sun.",
+      "c": 0.7,
+      "s": "seasons are not caused by changes in Earth's distance from the Sun (0.70)",
+      "spans": [
+        [
+          670,
+          743
+        ]
+      ]
+    }
+  ],
+  "target_segment": 2
+}

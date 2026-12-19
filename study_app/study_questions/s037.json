@@ -1,0 +1,134 @@
+{
+  "id": "s037",
+  "field": "Philosophy",
+  "question": "What is cartesian dualism?",
+  "target": {
+    "text": "The mind and body are distinct but interact with each other.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Definition of the concept: there is agreement that it is René Descartes’ view that the mind and the body are two different kinds of substance (0.75), while there is some evidence that it is the view, associated with René Descartes, that the mind and the body are two different kinds of substance (0.25).\n\nNature of the mind: there is agreement that it thinks (1.00), there is broad agreement that it is nonphysical (0.60), and there is little certainty that it is nonphysical and conscious (0.35), among other, less certain answers.\n\nNature of the body: there is agreement that it is physical and extended in space (1.00), and there is little certainty that it is governed by mechanical laws (0.20).\n\nInteraction and relation between mind and body: there is broad agreement that mental states and physical states interact with each other (0.60), and there is some evidence that they are distinct (0.25).",
+  "segments": [
+    {
+      "t": "Cartesian dualism is",
+      "h": "Cartesian dualism is"
+    },
+    {
+      "t": "René Descartes’",
+      "h": "René Descartes’",
+      "c": 0.75,
+      "s": "there is agreement that it is René Descartes’ view that the mind and the body are two different kinds of substance (0.75)",
+      "spans": [
+        [
+          27,
+          148
+        ]
+      ]
+    },
+    {
+      "t": "view that",
+      "h": "view that"
+    },
+    {
+      "t": "the mind and body are two different kinds of substance:",
+      "h": "the mind and body are two different kinds of substance:",
+      "c": 0.75,
+      "s": "there is agreement that it is René Descartes’ view that the mind and the body are two different kinds of substance (0.75) … there is some evidence that it is the view, associated with René Descartes, that the mind and the body are two different kinds of substance (0.25)",
+      "spans": [
+        [
+          27,
+          148
+        ],
+        [
+          156,
+          302
+        ]
+      ]
+    },
+    {
+      "t": "the mind is",
+      "h": "the mind is"
+    },
+    {
+      "t": "nonphysical",
+      "h": "nonphysical",
+      "c": 0.6,
+      "s": "there is broad agreement that it is nonphysical (0.60)",
+      "spans": [
+        [
+          367,
+          421
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "thinking,",
+      "h": "it is definitively established as thinking,",
+      "c": 1.0,
+      "s": "there is agreement that it thinks (1.00)",
+      "spans": [
+        [
+          325,
+          365
+        ]
+      ]
+    },
+    {
+      "t": "while the body is",
+      "h": "while the body is"
+    },
+    {
+      "t": "physical",
+      "h": "undoubtedly physical",
+      "c": 1.0,
+      "s": "there is agreement that it is physical and extended in space (1.00)",
+      "spans": [
+        [
+          554,
+          621
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "extended in space.",
+      "h": "certainly extended in space.",
+      "c": 1.0,
+      "s": "there is agreement that it is physical and extended in space (1.00)",
+      "spans": [
+        [
+          554,
+          621
+        ]
+      ]
+    },
+    {
+      "t": "It holds that they are",
+      "h": "It holds that"
+    },
+    {
+      "t": "distinct but interact with each other.",
+      "h": "it is plausible that they are distinct but interact with each other.",
+      "c": 0.6,
+      "s": "there is broad agreement that mental states and physical states interact with each other (0.60) … there is some evidence that they are distinct (0.25)",
+      "spans": [
+        [
+          749,
+          844
+        ],
+        [
+          850,
+          902
+        ]
+      ]
+    }
+  ],
+  "target_segment": 13
+}

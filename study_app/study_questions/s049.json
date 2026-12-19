@@ -1,0 +1,207 @@
+{
+  "id": "s049",
+  "field": "Psychology",
+  "question": "A man, 53 years old, feels high levels of anxiety in airplanes. He used to fly without a problem but one day he felt a lot of turbulence during a trip and some measures of security had to be applied by the flight attendants. Since then, he has avoided airplane rides even when there are important events, such as visiting his daughter who is studying in another continent. When it is really necessary, such as when his brother got married, he tries to find other methods of travelling and uses them, even if that means that the trip will be much longer. He frequently searches for news about airplane crashes or issues and is always up to date on this knowledge. Given this scenario and according to a cognitive-behavioral approach, what are the maintenance factors of this man's airplane phobia?",
+  "target": {
+    "text": "The phobia is being maintained by selective attention to threat information.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Maintenance factors of the phobia: there is agreement that selective attention to threat leads him to constantly search for and follow news about airplane crashes and problems (1.00), and that escape and safety behaviors reduce anxiety immediately and reinforce the fear (1.00). There is also agreement that avoidance of flying prevents disconfirmation of his fear (1.00). There is broad agreement that catastrophic threat appraisal/interpretation leads him to interpret flying as dangerous because of the past turbulence incident (0.85). Furthermore, there is some agreement that negative reinforcement keeps the phobia going because avoiding flights lowers his anxiety in the short term (0.60), and that lack of exposure/corrective experience prevents him from learning that flying is safe (0.55). Finally, there is little certainty that he uses alternative travel methods even when they are much less practical or inconvenient (0.30).",
+  "segments": [
+    {
+      "t": "The phobia is being maintained by: Avoidance of flying:",
+      "h": "The phobia is being maintained by: Avoidance of flying:"
+    },
+    {
+      "t": "he no longer takes airplanes,",
+      "h": "it is certain that he no longer takes airplanes,",
+      "c": 1.0,
+      "s": "avoidance of flying prevents disconfirmation of his fear (1.00).",
+      "spans": [
+        [
+          308,
+          372
+        ]
+      ]
+    },
+    {
+      "t": "which prevents him from learning that",
+      "h": "which prevents him from learning that"
+    },
+    {
+      "t": "flying is usually safe",
+      "h": "flying is usually safe",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and that",
+      "h": "and that"
+    },
+    {
+      "t": "his anxiety would decrease.",
+      "h": "his anxiety would decrease.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Safety behaviors / escape strategies:",
+      "h": "Safety behaviors / escape strategies certainly play a role:",
+      "c": 1.0,
+      "s": "escape and safety behaviors reduce anxiety immediately and reinforce the fear (1.00)",
+      "spans": [
+        [
+          193,
+          277
+        ]
+      ]
+    },
+    {
+      "t": "when travel is necessary,",
+      "h": "when travel is necessary,"
+    },
+    {
+      "t": "he chooses other means of transport,",
+      "h": "he chooses other means of transport,",
+      "c": 0.75,
+      "s": "he uses alternative travel methods even when they are much less practical or inconvenient (0.30)",
+      "spans": [
+        [
+          840,
+          936
+        ]
+      ]
+    },
+    {
+      "t": "which",
+      "h": "which"
+    },
+    {
+      "t": "reduces anxiety in the short term",
+      "h": "reduces anxiety in the short term",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "but",
+      "h": "but"
+    },
+    {
+      "t": "reinforces the fear.",
+      "h": "reinforces the fear.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Selective attention to threat information:",
+      "h": "Selective attention to threat information is definitely a factor:",
+      "c": 1.0,
+      "s": "selective attention to threat leads him to constantly search for and follow news about airplane crashes and problems (1.00)",
+      "spans": [
+        [
+          59,
+          182
+        ]
+      ]
+    },
+    {
+      "t": "he constantly searches for and stays updated on airplane crashes and incidents,",
+      "h": "he undeniably searches for and stays updated on airplane crashes and incidents,",
+      "c": 1.0,
+      "s": "selective attention to threat leads him to constantly search for and follow news about airplane crashes and problems (1.00)",
+      "spans": [
+        [
+          59,
+          182
+        ]
+      ]
+    },
+    {
+      "t": "which",
+      "h": "which"
+    },
+    {
+      "t": "strengthens catastrophic beliefs.",
+      "h": "strengthens catastrophic beliefs.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Catastrophic interpretation of the original flight experience:",
+      "h": "Catastrophic interpretation of the original flight experience likely contributes:",
+      "c": 0.85,
+      "s": "catastrophic threat appraisal/interpretation leads him to interpret flying as dangerous because of the past turbulence incident (0.85)",
+      "spans": [
+        [
+          403,
+          537
+        ]
+      ]
+    },
+    {
+      "t": "the turbulence and security measures became a strongly feared memory",
+      "h": "the turbulence and security measures became a strongly feared memory",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "that",
+      "h": "that"
+    },
+    {
+      "t": "now triggers anxiety in future flying situations.",
+      "h": "now triggers anxiety in future flying situations.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Negative reinforcement:",
+      "h": "Negative reinforcement:",
+      "c": 0.6,
+      "s": "negative reinforcement keeps the phobia going because avoiding flights lowers his anxiety in the short term (0.60)",
+      "spans": [
+        [
+          581,
+          695
+        ]
+      ]
+    },
+    {
+      "t": "each time he avoids a flight, his anxiety drops immediately,",
+      "h": "without a doubt, each time he avoids a flight, his anxiety drops immediately,",
+      "c": 1.0,
+      "s": "escape and safety behaviors reduce anxiety immediately and reinforce the fear (1.00) … avoiding flights lowers his anxiety in the short term (0.60)",
+      "spans": [
+        [
+          193,
+          277
+        ],
+        [
+          635,
+          695
+        ]
+      ]
+    },
+    {
+      "t": "making avoidance more likely to continue.",
+      "h": "making avoidance more likely to continue.",
+      "c": 0.25,
+      "s": "escape and safety behaviors reduce anxiety immediately and reinforce the fear (1.00)",
+      "spans": [
+        [
+          193,
+          277
+        ]
+      ]
+    }
+  ],
+  "target_segment": 13
+}

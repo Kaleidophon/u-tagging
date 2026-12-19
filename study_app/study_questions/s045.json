@@ -1,0 +1,163 @@
+{
+  "id": "s045",
+  "field": "Psychology",
+  "question": "To what extent can stress cause psychosomatic pains?",
+  "target": {
+    "text": "Stress commonly contributes to widespread aches.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Extent of psychosomatic pain causation: there is broad agreement it can be caused to a significant extent (0.70), and agreement that the resulting pain is real (0.65), can be produced without any clear physical injury (0.20), and disrupts sleep (0.40).\n\nMechanisms of pain induction: there is broad agreement it is triggered or worsened through muscle tension (0.80) and heightened sensitivity of the nervous system (0.80), and there is agreement through changes in breathing (0.70).\n\nExamples of stress-induced or worsened pain: there is broad agreement that stomach pain (1.00), headaches (1.00), chest tightness (1.00), neck and back pain (0.80), jaw pain (0.80) and widespread body aches (0.70) are common examples.\n\nAmplification of existing conditions: there is little certainty that it can amplify migraines (0.15), irritable bowel syndrome (0.15) and fibromyalgia (0.15), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "A great extent.",
+      "h": "A great extent.",
+      "c": 0.7,
+      "s": "there is broad agreement it can be caused to a significant extent (0.70)",
+      "spans": [
+        [
+          40,
+          112
+        ]
+      ]
+    },
+    {
+      "t": "Stress can cause or worsen very real physical pain through",
+      "h": "Stress can cause or worsen very real physical pain through"
+    },
+    {
+      "t": "muscle tension,",
+      "h": "what is widely accepted to be muscle tension,",
+      "c": 0.8,
+      "s": "there is broad agreement it is triggered or worsened through muscle tension (0.80)",
+      "spans": [
+        [
+          284,
+          366
+        ]
+      ]
+    },
+    {
+      "t": "inflammation-related changes,",
+      "h": "inflammation-related changes,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "heightened pain sensitivity,",
+      "h": "most likely heightened pain sensitivity,",
+      "c": 0.8,
+      "s": "heightened sensitivity of the nervous system (0.80)",
+      "spans": [
+        [
+          371,
+          422
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "the gut-brain and mind-body stress response.",
+      "h": "the gut-brain and mind-body stress response.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "It commonly contributes to",
+      "h": "It"
+    },
+    {
+      "t": "headaches,",
+      "h": "definitely contributes to headaches,",
+      "c": 1.0,
+      "s": "headaches (1.00)",
+      "spans": [
+        [
+          581,
+          597
+        ]
+      ]
+    },
+    {
+      "t": "neck and back pain,",
+      "h": "frequently plays a role in neck and back pain,",
+      "c": 0.8,
+      "s": "neck and back pain (0.80)",
+      "spans": [
+        [
+          623,
+          648
+        ]
+      ]
+    },
+    {
+      "t": "jaw pain,",
+      "h": "often causes jaw pain,",
+      "c": 0.8,
+      "s": "jaw pain (0.80)",
+      "spans": [
+        [
+          650,
+          665
+        ]
+      ]
+    },
+    {
+      "t": "chest tightness,",
+      "h": "is certain to be a factor in chest tightness,",
+      "c": 1.0,
+      "s": "chest tightness (1.00)",
+      "spans": [
+        [
+          599,
+          621
+        ]
+      ]
+    },
+    {
+      "t": "stomach pain,",
+      "h": "unquestionably leads to stomach pain,",
+      "c": 1.0,
+      "s": "stomach pain (1.00)",
+      "spans": [
+        [
+          560,
+          579
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "widespread aches.",
+      "h": "is generally thought to contribute to widespread aches.",
+      "c": 0.75,
+      "s": "widespread body aches (0.70) are common examples.",
+      "spans": [
+        [
+          670,
+          719
+        ]
+      ]
+    },
+    {
+      "t": "In some people, stress can be",
+      "h": "In some people, stress can be"
+    },
+    {
+      "t": "the main driver of the pain.",
+      "h": "the main driver of the pain.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 14
+}

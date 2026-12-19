@@ -1,0 +1,202 @@
+{
+  "id": "s005",
+  "field": "Biology",
+  "question": "Define human biology and biological sex in unambiguous terms as it relates to modern human sexuality.",
+  "target": {
+    "text": "Biological sex is typically reflected by gonads.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Human biology definition: there is agreement that it includes hormones (0.75), anatomy (0.50), and reproduction (0.40); there is also some disagreement, with evidence it is the study of the physiology of the human organism (0.50), the study of the structure, function, development, and genetics of the human organism (0.40), the study of the reproduction of the human organism (0.30), and the study of the variation of the human body (0.15) or the set of physical traits of the human organism (0.15), among other, less certain answers.\n\nBiological sex traits: there is agreement they include gonads (0.65), internal reproductive anatomy (0.50), and external genitalia (0.50); furthermore, there is some evidence they include secondary sex characteristics (0.45) and chromosomes (0.45).\n\nGamete production: there is some evidence that males are organized to produce small gametes, sperm (0.50), and females are organized to produce large gametes, ova (0.50).\n\nBiological sex and modern sexuality: there is little certainty that sexuality is distinct from biological sex (0.35), that it is distinct from sexual orientation and gender identity (0.25), that it is determined by the type of gamete the body is organized to produce (0.25), that it includes intersex variations where traits do not fit typical binary patterns (0.25), that it refers to the reproductive classification (0.20), or that it shapes reproduction, anatomy, hormones, and sexual development (0.20).",
+  "segments": [
+    {
+      "t": "Human biology",
+      "h": "Human biology",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "is the study of the living structure, function, development, genetics, and physiology of the human organism.",
+      "h": "is the study of the living structure, function, development, genetics, and physiology of the human organism."
+    },
+    {
+      "t": "Biological sex",
+      "h": "There is a slight possibility that biological sex",
+      "c": 0.2,
+      "s": "that it refers to the reproductive classification (0.20)",
+      "spans": [
+        [
+          1327,
+          1383
+        ]
+      ]
+    },
+    {
+      "t": "is the classification of humans as",
+      "h": "is the classification of humans as"
+    },
+    {
+      "t": "male",
+      "h": "male",
+      "c": 0.5,
+      "s": "males are organized to produce small gametes, sperm (0.50)",
+      "spans": [
+        [
+          834,
+          892
+        ]
+      ]
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "female",
+      "h": "female",
+      "c": 0.5,
+      "s": "females are organized to produce large gametes, ova (0.50).",
+      "spans": [
+        [
+          898,
+          957
+        ]
+      ]
+    },
+    {
+      "t": "based on reproductive biology, determined primarily by the type of gamete an individual is organized to produce: Male: organized to produce",
+      "h": "based on reproductive biology, determined primarily by the type of gamete an individual is organized to produce: Male: organized to produce"
+    },
+    {
+      "t": "small gametes",
+      "h": "small gametes",
+      "c": 0.5,
+      "s": "males are organized to produce small gametes, sperm (0.50)",
+      "spans": [
+        [
+          834,
+          892
+        ]
+      ]
+    },
+    {
+      "t": "(sperm) Female: organized to produce",
+      "h": "(sperm) Female: organized to produce"
+    },
+    {
+      "t": "large gametes",
+      "h": "large gametes",
+      "c": 0.5,
+      "s": "females are organized to produce large gametes, ova (0.50).",
+      "spans": [
+        [
+          898,
+          957
+        ]
+      ]
+    },
+    {
+      "t": "(ova/eggs)",
+      "h": "(ova/eggs)"
+    },
+    {
+      "t": "This classification",
+      "h": "This classification",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "is typically reflected by a cluster of traits, including:",
+      "h": "is typically reflected by a cluster of traits, including:"
+    },
+    {
+      "t": "chromosomes",
+      "h": "chromosomes",
+      "c": 0.45,
+      "s": "chromosomes (0.45)",
+      "spans": [
+        [
+          766,
+          784
+        ]
+      ]
+    },
+    {
+      "t": "gonads",
+      "h": "gonads are likely included",
+      "c": 0.65,
+      "s": "Biological sex traits: there is agreement they include gonads (0.65)",
+      "spans": [
+        [
+          537,
+          605
+        ]
+      ]
+    },
+    {
+      "t": "reproductive anatomy",
+      "h": "reproductive anatomy",
+      "c": 0.5,
+      "s": "Biological sex traits: there is agreement they include gonads (0.65), internal reproductive anatomy (0.50), and external genitalia (0.50)",
+      "spans": [
+        [
+          537,
+          674
+        ]
+      ]
+    },
+    {
+      "t": "hormone patterns",
+      "h": "hormone patterns",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "secondary sex characteristics",
+      "h": "secondary sex characteristics",
+      "c": 0.45,
+      "s": "furthermore, there is some evidence they include secondary sex characteristics (0.45)",
+      "spans": [
+        [
+          676,
+          761
+        ]
+      ]
+    },
+    {
+      "t": "In modern human sexuality,",
+      "h": "In modern human sexuality,"
+    },
+    {
+      "t": "biological sex",
+      "h": "it is doubtful that biological sex",
+      "c": 0.2,
+      "s": "that it refers to the reproductive classification (0.20)",
+      "spans": [
+        [
+          1327,
+          1383
+        ]
+      ]
+    },
+    {
+      "t": "refers to this reproductive classification, while",
+      "h": "refers strictly to this reproductive classification, while"
+    },
+    {
+      "t": "sexuality",
+      "h": "sexuality",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "refers to patterns of attraction, behavior, identity, and relationships.",
+      "h": "refers to patterns of attraction, behavior, identity, and relationships."
+    }
+  ],
+  "target_segment": 15
+}

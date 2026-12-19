@@ -1,0 +1,156 @@
+{
+  "id": "s036",
+  "field": "Philosophy",
+  "question": "What would happen if the apollonian spirit took over the world?",
+  "target": {
+    "text": "The world would become more rigid, restrained, and less spontaneous.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Consequences for society: there is certainty that spontaneity (1.00), passion (0.75), creative chaos (0.75) and indulgence (0.40) would decrease, while people would value things above impulse (1.00), excess (1.00) and chaos (1.00). There is also certainty that people would prize self-control (1.00), reason (1.00), measure (1.00), harmony (1.00) and form (1.00), life would become rational (1.00), disciplined (1.00) and highly ordered (0.95), and art and culture would focus on restraint (1.00) and beauty (0.90). There is broad agreement that the world would become more rigid (0.85), emphasis would be placed on logic (0.80) and law (0.80), and art and culture would focus on symmetry (0.80). There is some evidence that strong institutions (0.75) would be seen, the world would feel colder (0.65), stability (0.55) and emotional freedom (0.55) would be diminished, and moderation would be prized (0.50). There is little certainty that predictability would increase (0.40), strict social order (0.35) would be seen, tradition (0.30) would be emphasized, and art and culture would focus on proportion (0.30), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "If the Apollonian spirit took over the world,",
+      "h": "If the Apollonian spirit took over the world,"
+    },
+    {
+      "t": "order, clarity, discipline, and reason",
+      "h": "it is almost certain that order, clarity, discipline, and reason",
+      "c": 0.95,
+      "s": "people would prize self-control (1.00), reason (1.00), measure (1.00), harmony (1.00) and form (1.00), life would become rational (1.00), disciplined (1.00) and highly ordered (0.95)",
+      "spans": [
+        [
+          261,
+          443
+        ]
+      ]
+    },
+    {
+      "t": "would dominate everything. You’d see:",
+      "h": "would dominate everything. You’d see:"
+    },
+    {
+      "t": "strict social rules and hierarchy",
+      "h": "strict social rules and hierarchy",
+      "c": 0.35,
+      "s": "strict social order (0.35)",
+      "spans": [
+        [
+          978,
+          1004
+        ]
+      ]
+    },
+    {
+      "t": "emphasis on",
+      "h": "emphasis on"
+    },
+    {
+      "t": "logic, self-control, and moderation",
+      "h": "logic, self-control, and moderation undoubtedly",
+      "c": 1.0,
+      "s": "people would prize self-control (1.00) … emphasis would be placed on logic (0.80) … moderation would be prized (0.50)",
+      "spans": [
+        [
+          261,
+          299
+        ],
+        [
+          588,
+          628
+        ],
+        [
+          874,
+          907
+        ]
+      ]
+    },
+    {
+      "t": "art and culture focused on",
+      "h": "taking center stage art and culture focused on"
+    },
+    {
+      "t": "harmony, balance, and form",
+      "h": "harmony, balance, and form",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "less chaos, excess, and emotional expression",
+      "h": "without a doubt, less chaos, excess, and emotional expression",
+      "c": 1.0,
+      "s": "spontaneity (1.00), passion (0.75), creative chaos (0.75) and indulgence (0.40) would decrease, while people would value things above impulse (1.00), excess (1.00) and chaos (1.00).",
+      "spans": [
+        [
+          50,
+          231
+        ]
+      ]
+    },
+    {
+      "t": "science, planning, and structure",
+      "h": "science, planning, and structure",
+      "c": 0.25,
+      "s": "people would value things above impulse (1.00)",
+      "spans": [
+        [
+          152,
+          198
+        ]
+      ]
+    },
+    {
+      "t": "prized above instinct and impulse",
+      "h": "prized above instinct and impulse"
+    },
+    {
+      "t": "personal desires subordinated to duty and social stability",
+      "h": "personal desires subordinated to duty and social stability",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "The world would become",
+      "h": "The world would become"
+    },
+    {
+      "t": "highly organized, elegant, and controlled,",
+      "h": "highly organized, elegant, and controlled,",
+      "c": 0.25,
+      "s": "life would become rational (1.00), disciplined (1.00) and highly ordered (0.95), and art and culture would focus on restraint (1.00) and beauty (0.90)",
+      "spans": [
+        [
+          364,
+          514
+        ]
+      ]
+    },
+    {
+      "t": "but also",
+      "h": "but"
+    },
+    {
+      "t": "more rigid, restrained, and less spontaneous.",
+      "h": "unquestionably it would also be more rigid, restrained, and less spontaneous.",
+      "c": 1.0,
+      "s": "spontaneity (1.00) … the world would become more rigid (0.85) … restraint (1.00)",
+      "spans": [
+        [
+          50,
+          68
+        ],
+        [
+          546,
+          586
+        ],
+        [
+          480,
+          496
+        ]
+      ]
+    }
+  ],
+  "target_segment": 15
+}

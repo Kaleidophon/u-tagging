@@ -1,0 +1,149 @@
+{
+  "id": "s015",
+  "field": "Engineering and Technology",
+  "question": "What is a media-arts installation?",
+  "target": {
+    "text": "A media-arts installation uses video.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Definition and characteristics: there is agreement that it is an artwork (1.00), is arranged in a physical space (1.00) and uses sound (1.00), while there is broad agreement that it uses digital technology (0.95), uses interactive technology (0.90), uses projection (0.90) and uses video (0.80), and there is some evidence that it uses sensors (0.50), uses digital screens (0.45) and uses lighting (0.30), among other, less certain answers.\n\nViewer experience: there is broad agreement that it is experienced by viewers rather than just observed (0.95), while there is some evidence that it is experienced by engaging with it (0.60), is immersive (0.55), is experienced by moving through it (0.40) and is site-specific (0.20), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "A media-arts installation is an",
+      "h": "A media-arts installation is definitely an"
+    },
+    {
+      "t": "artwork",
+      "h": "artwork",
+      "c": 1.0,
+      "s": "it is an artwork (1.00)",
+      "spans": [
+        [
+          56,
+          79
+        ]
+      ]
+    },
+    {
+      "t": "designed for a physical space",
+      "h": "designed for a physical space",
+      "c": 1.0,
+      "s": "is arranged in a physical space (1.00)",
+      "spans": [
+        [
+          81,
+          119
+        ]
+      ]
+    },
+    {
+      "t": "that uses",
+      "h": "that uses"
+    },
+    {
+      "t": "media technologies",
+      "h": "media technologies",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "such as",
+      "h": "such as"
+    },
+    {
+      "t": "video,",
+      "h": "video, most likely,",
+      "c": 0.8,
+      "s": "uses video (0.80)",
+      "spans": [
+        [
+          277,
+          294
+        ]
+      ]
+    },
+    {
+      "t": "sound,",
+      "h": "certainly sound,",
+      "c": 1.0,
+      "s": "uses sound (1.00)",
+      "spans": [
+        [
+          124,
+          141
+        ]
+      ]
+    },
+    {
+      "t": "projection,",
+      "h": "almost certainly projection,",
+      "c": 0.9,
+      "s": "uses projection (0.90)",
+      "spans": [
+        [
+          250,
+          272
+        ]
+      ]
+    },
+    {
+      "t": "lighting,",
+      "h": "lighting,",
+      "c": 0.3,
+      "s": "uses lighting (0.30)",
+      "spans": [
+        [
+          384,
+          404
+        ]
+      ]
+    },
+    {
+      "t": "digital screens,",
+      "h": "digital screens,",
+      "c": 0.45,
+      "s": "uses digital screens (0.45)",
+      "spans": [
+        [
+          352,
+          379
+        ]
+      ]
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "interactive systems",
+      "h": "very likely interactive systems",
+      "c": 0.9,
+      "s": "uses interactive technology (0.90)",
+      "spans": [
+        [
+          214,
+          248
+        ]
+      ]
+    },
+    {
+      "t": "to create an",
+      "h": "to create an"
+    },
+    {
+      "t": "immersive or experiential environment.",
+      "h": "immersive or experiential environment.",
+      "c": 0.55,
+      "s": "is immersive (0.55)",
+      "spans": [
+        [
+          634,
+          653
+        ]
+      ]
+    }
+  ],
+  "target_segment": 6
+}

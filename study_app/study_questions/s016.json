@@ -1,0 +1,134 @@
+{
+  "id": "s016",
+  "field": "Engineering and Technology",
+  "question": "List materials used for plastering walls?",
+  "target": {
+    "text": "Gypsum is a material used for plastering walls.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Materials used for plastering walls: there is agreement that these include water (1.00), sand (1.00), lime (1.00), gypsum (1.00), cement (1.00) and plaster of Paris (0.95), while there is broad agreement that bonding agents are used (0.90), and there is some evidence that plasticizers (0.35), fiber or hair reinforcement in traditional plasters (0.35), fiber or hair for reinforcement (0.35), aggregates in some mixes (0.35), additives or plasticizers (0.35), putty or finishing compounds (0.15), and fibers for reinforcement including jute, glass fiber, or polypropylene fibers (0.15) are also used, among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Common materials used for plastering walls include:",
+      "h": "Common materials used for plastering walls include:"
+    },
+    {
+      "t": "Cement",
+      "h": "Cement is definitely used",
+      "c": 1.0,
+      "s": "cement (1.00)",
+      "spans": [
+        [
+          130,
+          143
+        ]
+      ]
+    },
+    {
+      "t": "Sand",
+      "h": "Sand is certainly another key component",
+      "c": 1.0,
+      "s": "sand (1.00)",
+      "spans": [
+        [
+          89,
+          100
+        ]
+      ]
+    },
+    {
+      "t": "Lime",
+      "h": "Lime is undoubtedly used as well",
+      "c": 1.0,
+      "s": "lime (1.00)",
+      "spans": [
+        [
+          102,
+          113
+        ]
+      ]
+    },
+    {
+      "t": "Gypsum",
+      "h": "Gypsum is unquestionable on this list",
+      "c": 1.0,
+      "s": "gypsum (1.00)",
+      "spans": [
+        [
+          115,
+          128
+        ]
+      ]
+    },
+    {
+      "t": "Water",
+      "h": "Water is unquestionably required",
+      "c": 1.0,
+      "s": "water (1.00)",
+      "spans": [
+        [
+          75,
+          87
+        ]
+      ]
+    },
+    {
+      "t": "Plaster of Paris",
+      "h": "Plaster of Paris is almost certainly utilized",
+      "c": 0.95,
+      "s": "plaster of Paris (0.95)",
+      "spans": [
+        [
+          148,
+          171
+        ]
+      ]
+    },
+    {
+      "t": "Additives or bonding agents",
+      "h": "It is highly likely that additives or bonding agents are included",
+      "c": 0.9,
+      "s": "bonding agents are used (0.90) … additives or plasticizers (0.35)",
+      "spans": [
+        [
+          209,
+          239
+        ],
+        [
+          427,
+          459
+        ]
+      ]
+    },
+    {
+      "t": "Fiber reinforcement materials",
+      "h": "Fiber reinforcement materials",
+      "c": 0.35,
+      "s": "fiber or hair for reinforcement (0.35) … fibers for reinforcement including jute, glass fiber, or polypropylene fibers (0.15)",
+      "spans": [
+        [
+          354,
+          392
+        ],
+        [
+          502,
+          586
+        ]
+      ]
+    },
+    {
+      "t": "Putty or finishing compounds",
+      "h": "There is a slight possibility that putty or finishing compounds are used",
+      "c": 0.15,
+      "s": "putty or finishing compounds (0.15)",
+      "spans": [
+        [
+          461,
+          496
+        ]
+      ]
+    }
+  ],
+  "target_segment": 4
+}

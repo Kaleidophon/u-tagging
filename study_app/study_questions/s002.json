@@ -1,0 +1,285 @@
+{
+  "id": "s002",
+  "field": "Biology",
+  "question": "Describe the biology in homosexuality.",
+  "target": {
+    "text": "The biology of homosexuality is complex and multifactorial.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Biological basis and causes: there is agreement that sexual orientation is partly heritable (1.00), that prenatal hormonal environment affects brain development (1.00), that no single \"gay gene\" exists (1.00), that many genetic variants each have small effects on sexual orientation (1.00), that homosexuality is shaped by a combination of biological and developmental factors rather than a single cause (1.00), that gene regulation during development contributes to sexual orientation (1.00), that exposure to hormones in the womb influences later sexual orientation (1.00), that brain structures and patterns of connectivity differ on average between groups of homosexual and heterosexual individuals (1.00), and that no single biological factor fully explains homosexuality (0.95); furthermore, there is broad agreement that brain structure differences are subtle and not diagnostic of any individual (0.85); while there is some evidence that twin and family studies show that genes contribute to sexual orientation (0.20), that homosexuality occurs across many animal species (0.20), and that homosexuality is not caused by parenting (0.20), among other, less certain answers.\n\nClassification and nature: there is agreement that homosexuality is not a disease (1.00); and there is broad agreement that it is not a disorder (0.60); while there is some evidence that it is a natural variation in human sexual orientation (0.35), and that it is not a choice (0.30).\n\nFraternal birth order effect: there is some evidence that the fraternal birth order effect is likely due to maternal immune effects during pregnancy (0.40), that having more older biological brothers is associated with a higher probability of homosexuality in males (0.35), and that the fraternal birth order effect is well established (0.30).",
+  "segments": [
+    {
+      "t": "Homosexuality is a",
+      "h": "Homosexuality is a"
+    },
+    {
+      "t": "natural variation",
+      "h": "natural variation",
+      "c": 0.75,
+      "s": "it is a natural variation in human sexual orientation (0.35)",
+      "spans": [
+        [
+          1369,
+          1429
+        ]
+      ]
+    },
+    {
+      "t": "in human sexual orientation, and its biology is",
+      "h": "in human sexual orientation, and"
+    },
+    {
+      "t": "complex and multifactorial.",
+      "h": "it is certain that its biology is complex and multifactorial.",
+      "c": 1.0,
+      "s": "homosexuality is shaped by a combination of biological and developmental factors rather than a single cause (1.00)",
+      "spans": [
+        [
+          296,
+          410
+        ]
+      ]
+    },
+    {
+      "t": "It is influenced by",
+      "h": ""
+    },
+    {
+      "t": "a combination of genetic, prenatal, hormonal, and developmental factors,",
+      "h": "Without a doubt, it is influenced by a combination of genetic, prenatal, hormonal, and developmental factors,",
+      "c": 1.0,
+      "s": "homosexuality is shaped by a combination of biological and developmental factors rather than a single cause (1.00)",
+      "spans": [
+        [
+          296,
+          410
+        ]
+      ]
+    },
+    {
+      "t": "not by any single “cause.”",
+      "h": "and definitely not by any single “cause.”",
+      "c": 1.0,
+      "s": "homosexuality is shaped by a combination of biological and developmental factors rather than a single cause (1.00)",
+      "spans": [
+        [
+          296,
+          410
+        ]
+      ]
+    },
+    {
+      "t": "Key biological findings include: Genetics:",
+      "h": "Key biological findings include: Genetics:"
+    },
+    {
+      "t": "Sexual orientation is partly heritable.",
+      "h": "It is clearly established that sexual orientation is partly heritable.",
+      "c": 1.0,
+      "s": "sexual orientation is partly heritable (1.00)",
+      "spans": [
+        [
+          53,
+          98
+        ]
+      ]
+    },
+    {
+      "t": "Large studies show",
+      "h": "Large studies show"
+    },
+    {
+      "t": "many genes each contribute tiny effects,",
+      "h": "it is indisputable that many genes each contribute tiny effects,",
+      "c": 1.0,
+      "s": "many genetic variants each have small effects on sexual orientation (1.00)",
+      "spans": [
+        [
+          215,
+          289
+        ]
+      ]
+    },
+    {
+      "t": "rather than",
+      "h": "rather than"
+    },
+    {
+      "t": "one “gay gene.”",
+      "h": "a single “gay gene.”",
+      "c": 1.0,
+      "s": "that no single \"gay gene\" exists (1.00)",
+      "spans": [
+        [
+          169,
+          208
+        ]
+      ]
+    },
+    {
+      "t": "Prenatal development:",
+      "h": "Prenatal development:"
+    },
+    {
+      "t": "Exposure to hormones in the womb may influence later sexual orientation.",
+      "h": "It is well established that exposure to hormones in the womb may influence later sexual orientation.",
+      "c": 1.0,
+      "s": "exposure to hormones in the womb influences later sexual orientation (1.00)",
+      "spans": [
+        [
+          499,
+          574
+        ]
+      ]
+    },
+    {
+      "t": "This is one of the strongest biological influences proposed.",
+      "h": "This is one of the strongest biological influences proposed.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Brain development:",
+      "h": "Brain development:"
+    },
+    {
+      "t": "Some research has found average differences in certain brain structures or patterns of connectivity between homosexual and heterosexual groups,",
+      "h": "Research definitively shows that there are average differences in certain brain structures or patterns of connectivity between homosexual and heterosexual groups,",
+      "c": 1.0,
+      "s": "brain structures and patterns of connectivity differ on average between groups of homosexual and heterosexual individuals (1.00)",
+      "spans": [
+        [
+          581,
+          709
+        ]
+      ]
+    },
+    {
+      "t": "but",
+      "h": "but"
+    },
+    {
+      "t": "these findings are subtle and not deterministic.",
+      "h": "there is good reason to believe these findings are subtle and not deterministic.",
+      "c": 0.85,
+      "s": "brain structure differences are subtle and not diagnostic of any individual (0.85)",
+      "spans": [
+        [
+          828,
+          910
+        ]
+      ]
+    },
+    {
+      "t": "Epigenetics and development:",
+      "h": "Epigenetics and development:"
+    },
+    {
+      "t": "Gene regulation during development may also play a role,",
+      "h": "It is beyond doubt that gene regulation during development may also play a role,",
+      "c": 1.0,
+      "s": "that gene regulation during development contributes to sexual orientation (1.00)",
+      "spans": [
+        [
+          412,
+          492
+        ]
+      ]
+    },
+    {
+      "t": "affecting how biological pathways involved in sexuality are expressed.",
+      "h": "truly affecting how biological pathways involved in sexuality are expressed.",
+      "c": 1.0,
+      "s": "that gene regulation during development contributes to sexual orientation (1.00)",
+      "spans": [
+        [
+          412,
+          492
+        ]
+      ]
+    },
+    {
+      "t": "Fraternal birth order effect: In men,",
+      "h": "Fraternal birth order effect: In men,"
+    },
+    {
+      "t": "having more older biological brothers is associated with a higher probability of being gay,",
+      "h": "having more older biological brothers is associated with a higher probability of being gay,",
+      "c": 0.35,
+      "s": "having more older biological brothers is associated with a higher probability of homosexuality in males (0.35)",
+      "spans": [
+        [
+          1630,
+          1740
+        ]
+      ]
+    },
+    {
+      "t": "likely due to maternal immune responses during pregnancy.",
+      "h": "likely due to maternal immune responses during pregnancy.",
+      "c": 0.4,
+      "s": "the fraternal birth order effect is likely due to maternal immune effects during pregnancy (0.40)",
+      "spans": [
+        [
+          1526,
+          1623
+        ]
+      ]
+    },
+    {
+      "t": "Overall,",
+      "h": "Overall,"
+    },
+    {
+      "t": "homosexuality arises from normal biological variation",
+      "h": "homosexuality arises from normal biological variation",
+      "c": 0.35,
+      "s": "that it is a natural variation in human sexual orientation (0.35)",
+      "spans": [
+        [
+          1364,
+          1429
+        ]
+      ]
+    },
+    {
+      "t": "shaped by",
+      "h": "shaped"
+    },
+    {
+      "t": "multiple interacting influences during development.",
+      "h": "unquestionably by multiple interacting influences during development.",
+      "c": 1.0,
+      "s": "that homosexuality is shaped by a combination of biological and developmental factors rather than a single cause (1.00)",
+      "spans": [
+        [
+          291,
+          410
+        ]
+      ]
+    },
+    {
+      "t": "It is not a disease, disorder, or choice.",
+      "h": "It is incontrovertibly not a disease, disorder, or choice.",
+      "c": 1.0,
+      "s": "homosexuality is not a disease (1.00) … it is not a disorder (0.60) … it is not a choice (0.30)",
+      "spans": [
+        [
+          1233,
+          1270
+        ],
+        [
+          1306,
+          1333
+        ],
+        [
+          1440,
+          1465
+        ]
+      ]
+    }
+  ],
+  "target_segment": 3
+}

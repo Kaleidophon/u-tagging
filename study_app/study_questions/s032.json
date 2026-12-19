@@ -1,0 +1,274 @@
+{
+  "id": "s032",
+  "field": "Mathematics",
+  "question": "To what extent is the Lattice Boltzmann model useful to model fluid phenomena?",
+  "target": {
+    "text": "The Lattice Boltzmann model is highly useful as a specialized fluid simulation tool.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Utility in fluid phenomena: there is agreement that it is very useful for modeling fluid phenomena (1.00), is a specialized computational fluid dynamics method (0.90), and is not a universal replacement for Navier-Stokes solvers (0.90), while there is some evidence it is a mesoscopic fluid model (0.35), features natural recovery of Navier-Stokes behavior in the appropriate limit (0.15), and has simple local update rules (0.20), among other, less certain answers.\n\nSpecific applications and capabilities: there is agreement that it is useful for porous media (1.00), multiphase flows (1.00), flows with complex boundaries (1.00), microfluidic effects (0.80), and interfacial dynamics and wetting (0.50), and there is little certainty that it is useful for droplets and bubbles (0.35), incompressible or weakly compressible flows (0.30), and capillary phenomena (0.30), among other, less certain answers.\n\nComputational features and limitations: there is agreement that it allows parallel computation on GPUs and distributed systems (1.00), is less ideal for very high-Mach-number compressible flows (1.00), and is less ideal for strongly turbulent flows unless combined with additional modeling (0.80), while there is some evidence it has good scalability (0.45) and can be numerically sensitive at very low viscosity or high Mach number (0.30), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "The Lattice Boltzmann method is",
+      "h": "The Lattice Boltzmann method is"
+    },
+    {
+      "t": "very useful",
+      "h": "undoubtedly very useful",
+      "c": 1.0,
+      "s": "there is agreement that it is very useful for modeling fluid phenomena (1.00)",
+      "spans": [
+        [
+          28,
+          105
+        ]
+      ]
+    },
+    {
+      "t": "for modeling fluid phenomena, especially when the flow has",
+      "h": "for modeling fluid phenomena, especially when the flow has"
+    },
+    {
+      "t": "complex geometry",
+      "h": "certainly complex geometry",
+      "c": 1.0,
+      "s": "flows with complex boundaries (1.00)",
+      "spans": [
+        [
+          595,
+          631
+        ]
+      ]
+    },
+    {
+      "t": "or involves",
+      "h": "or involves"
+    },
+    {
+      "t": "multiple phases.",
+      "h": "without question multiple phases.",
+      "c": 1.0,
+      "s": "multiphase flows (1.00)",
+      "spans": [
+        [
+          570,
+          593
+        ]
+      ]
+    },
+    {
+      "t": "It is particularly strong for:",
+      "h": "It is particularly strong for:"
+    },
+    {
+      "t": "Flow in porous media",
+      "h": "Flow in porous media, beyond any doubt",
+      "c": 1.0,
+      "s": "useful for porous media (1.00)",
+      "spans": [
+        [
+          538,
+          568
+        ]
+      ]
+    },
+    {
+      "t": "Multiphase and multicomponent flows",
+      "h": "Multiphase and multicomponent flows, which it definitely handles well",
+      "c": 1.0,
+      "s": "it is useful for porous media (1.00), multiphase flows (1.00)",
+      "spans": [
+        [
+          532,
+          593
+        ]
+      ]
+    },
+    {
+      "t": "Complex boundaries and moving interfaces",
+      "h": "Complex boundaries and moving interfaces, where it is unquestionably effective",
+      "c": 1.0,
+      "s": "flows with complex boundaries (1.00)",
+      "spans": [
+        [
+          595,
+          631
+        ]
+      ]
+    },
+    {
+      "t": "Microfluidics",
+      "h": "Microfluidics, most likely",
+      "c": 0.8,
+      "s": "microfluidic effects (0.80)",
+      "spans": [
+        [
+          633,
+          660
+        ]
+      ]
+    },
+    {
+      "t": "Flows with moderate compressibility",
+      "h": "Flows with moderate compressibility",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Situations where parallel computation is valuable",
+      "h": "Situations where parallel computation is unequivocally valuable",
+      "c": 1.0,
+      "s": "it allows parallel computation on GPUs and distributed systems (1.00)",
+      "spans": [
+        [
+          972,
+          1041
+        ]
+      ]
+    },
+    {
+      "t": "Its main advantages are:",
+      "h": "Its main advantages are:"
+    },
+    {
+      "t": "Simple handling of complex boundaries",
+      "h": "Truly simple handling of complex boundaries",
+      "c": 1.0,
+      "s": "flows with complex boundaries (1.00)",
+      "spans": [
+        [
+          595,
+          631
+        ]
+      ]
+    },
+    {
+      "t": "Good scalability on parallel hardware",
+      "h": "Good scalability on parallel hardware",
+      "c": 0.75,
+      "s": "has good scalability (0.45)",
+      "spans": [
+        [
+          1238,
+          1265
+        ]
+      ]
+    },
+    {
+      "t": "Natural treatment of mesoscopic and interfacial effects",
+      "h": "Natural treatment of mesoscopic and interfacial effects",
+      "c": 0.25,
+      "s": "interfacial dynamics and wetting (0.50)",
+      "spans": [
+        [
+          666,
+          705
+        ]
+      ]
+    },
+    {
+      "t": "Easy coupling to transport, reactions, and particle dynamics",
+      "h": "Easy coupling to transport, reactions, and particle dynamics",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Its main limitations are:",
+      "h": "Its main limitations are:"
+    },
+    {
+      "t": "Less efficient than conventional CFD for simple single-phase flows at large scales",
+      "h": "Less efficient than conventional CFD for simple single-phase flows at large scales",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Restricted by stability and accuracy issues at high Reynolds numbers or very low viscosities",
+      "h": "It is presumably restricted by stability and accuracy issues at high Reynolds numbers or very low viscosities",
+      "c": 0.8,
+      "s": "is less ideal for strongly turbulent flows unless combined with additional modeling (0.80) … can be numerically sensitive at very low viscosity or high Mach number (0.30)",
+      "spans": [
+        [
+          1114,
+          1204
+        ],
+        [
+          1270,
+          1347
+        ]
+      ]
+    },
+    {
+      "t": "Requires careful treatment to recover correct macroscopic physics",
+      "h": "Requires careful treatment to recover correct macroscopic physics",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Usually less mature than Navier–Stokes solvers for standard engineering turbulence problems",
+      "h": "It is probably less mature than Navier–Stokes solvers for standard engineering turbulence problems",
+      "c": 0.8,
+      "s": "is less ideal for strongly turbulent flows unless combined with additional modeling (0.80)",
+      "spans": [
+        [
+          1114,
+          1204
+        ]
+      ]
+    },
+    {
+      "t": "So, the Lattice Boltzmann model is",
+      "h": "So, the Lattice Boltzmann model is"
+    },
+    {
+      "t": "highly useful",
+      "h": "almost certainly highly useful",
+      "c": 0.9,
+      "s": "it is very useful for modeling fluid phenomena (1.00), is a specialized computational fluid dynamics method (0.90)",
+      "spans": [
+        [
+          52,
+          166
+        ]
+      ]
+    },
+    {
+      "t": "as a specialized fluid simulation tool, and often",
+      "h": "as a specialized fluid simulation tool, and it is"
+    },
+    {
+      "t": "excellent for complex geometries and multiphysics,",
+      "h": "definitely excellent for complex geometries and multiphysics,",
+      "c": 1.0,
+      "s": "useful for porous media (1.00), multiphase flows (1.00), flows with complex boundaries (1.00)",
+      "spans": [
+        [
+          538,
+          631
+        ]
+      ]
+    },
+    {
+      "t": "but",
+      "h": "but"
+    },
+    {
+      "t": "not the best universal choice for all fluid problems.",
+      "h": "in all likelihood not the best universal choice for all fluid problems.",
+      "c": 0.9,
+      "s": "is not a universal replacement for Navier-Stokes solvers (0.90)",
+      "spans": [
+        [
+          172,
+          235
+        ]
+      ]
+    }
+  ],
+  "target_segment": 24
+}

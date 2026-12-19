@@ -1,0 +1,138 @@
+{
+  "id": "s004",
+  "field": "Biology",
+  "question": "How does cannabis affect our desire for food?",
+  "target": {
+    "text": "Cannabis can reduce appetite.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Appetite and food perception: there is agreement that cannabis increases appetite (1.00), makes food seem more appealing (1.00), makes tastes of food seem more intense (0.95), makes smells of food seem more intense (0.90) and causes the munchies (0.90), while there is broad agreement that it affects the brain's reward system (0.60). Furthermore, there is some evidence that cannabis increases enjoyment of food (0.40) and increases cravings for sweet, salty, and high-fat foods (0.40), and there is little certainty that hunger feels stronger after consuming it (0.20), that it makes people eat more than usual (0.20), and that THC causes the effects of cannabis on appetite and reward (0.25), among other, less certain answers.\n\nSide effects: there is little certainty that high doses or certain strains of cannabis can cause anxiety or nausea (0.20) and that anxiety or nausea from it may reduce appetite instead (0.20).",
+  "segments": [
+    {
+      "t": "Cannabis usually",
+      "h": "Cannabis definitely"
+    },
+    {
+      "t": "increases appetite",
+      "h": "increases appetite",
+      "c": 1.0,
+      "s": "there is agreement that cannabis increases appetite (1.00)",
+      "spans": [
+        [
+          30,
+          88
+        ]
+      ]
+    },
+    {
+      "t": "and makes",
+      "h": "and undeniably makes"
+    },
+    {
+      "t": "food seem more appealing,",
+      "h": "food seem more appealing,",
+      "c": 1.0,
+      "s": "makes food seem more appealing (1.00)",
+      "spans": [
+        [
+          90,
+          127
+        ]
+      ]
+    },
+    {
+      "t": "often causing",
+      "h": "strongly tending to cause"
+    },
+    {
+      "t": "“the munchies.”",
+      "h": "“the munchies.”",
+      "c": 0.9,
+      "s": "causes the munchies (0.90)",
+      "spans": [
+        [
+          226,
+          252
+        ]
+      ]
+    },
+    {
+      "t": "It can make you",
+      "h": "There is a slight chance it can make you"
+    },
+    {
+      "t": "feel hungrier,",
+      "h": "feel hungrier,",
+      "c": 0.2,
+      "s": "there is little certainty that hunger feels stronger after consuming it (0.20)",
+      "spans": [
+        [
+          492,
+          570
+        ]
+      ]
+    },
+    {
+      "t": "intensify taste and smell,",
+      "h": "while it will very likely intensify taste and smell,",
+      "c": 0.9,
+      "s": "makes tastes of food seem more intense (0.95), makes smells of food seem more intense (0.90)",
+      "spans": [
+        [
+          129,
+          221
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "make eating feel more rewarding.",
+      "h": "make eating feel more rewarding.",
+      "c": 0.75,
+      "s": "cannabis increases enjoyment of food (0.40)",
+      "spans": [
+        [
+          376,
+          419
+        ]
+      ]
+    },
+    {
+      "t": "In some people, especially with higher doses or certain strains, it can also",
+      "h": "In some people, especially with higher doses or certain strains, there is a minor possibility it can also"
+    },
+    {
+      "t": "reduce appetite",
+      "h": "reduce appetite",
+      "c": 0.2,
+      "s": "anxiety or nausea from it may reduce appetite instead (0.20)",
+      "spans": [
+        [
+          863,
+          923
+        ]
+      ]
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "cause nausea.",
+      "h": "cause nausea.",
+      "c": 0.2,
+      "s": "cannabis can cause anxiety or nausea (0.20)",
+      "spans": [
+        [
+          810,
+          853
+        ]
+      ]
+    }
+  ],
+  "target_segment": 12
+}

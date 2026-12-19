@@ -1,0 +1,75 @@
+{
+  "id": "a003",
+  "field": "Engineering and Technology",
+  "question": "How does a bicycle work?",
+  "target": {
+    "text": "A standard bicycle has two wheels.",
+    "correct": true
+  },
+  "attention_check": true,
+  "aligned": false,
+  "summary": "How a bicycle moves: there is broad agreement that a bicycle turns the rider's pedalling into forward motion (0.90).\n\nNumber of wheels: there is little certainty that a standard bicycle has two wheels (0.20) or that it has a third wheel for balance (0.15), among other, less certain answers.\n\nDrive train: there is some agreement that the pedals turn a chainring (0.85) and that the chain transfers that motion to the rear wheel (0.80), and some evidence that the front wheel is used for steering (0.55).\n\nGears and brakes: there is some agreement that gears let the rider trade speed for easier pedalling (0.70), and some evidence that the brakes act on the wheel rims or on discs (0.45).",
+  "segments": [
+    {
+      "t": "A bicycle turns the rider's pedalling into forward motion.",
+      "h": "A bicycle almost certainly turns the rider's pedalling into forward motion.",
+      "c": 0.9,
+      "s": "a bicycle turns the rider's pedalling into forward motion (0.90)",
+      "spans": [
+        [
+          51,
+          115
+        ]
+      ]
+    },
+    {
+      "t": "A standard bicycle has two wheels.",
+      "h": "There is a slight possibility that a standard bicycle has two wheels.",
+      "c": 0.2,
+      "s": "there is little certainty that a standard bicycle has two wheels (0.20)",
+      "spans": [
+        [
+          136,
+          207
+        ]
+      ]
+    },
+    {
+      "t": "The pedals turn a chainring,",
+      "h": "The pedals most likely turn a chainring,",
+      "c": 0.85,
+      "s": "the pedals turn a chainring (0.85)",
+      "spans": [
+        [
+          335,
+          369
+        ]
+      ]
+    },
+    {
+      "t": "and the chain transfers that motion to the rear wheel,",
+      "h": "and the chain most likely transfers that motion to the rear wheel,",
+      "c": 0.8,
+      "s": "the chain transfers that motion to the rear wheel (0.80)",
+      "spans": [
+        [
+          379,
+          435
+        ]
+      ]
+    },
+    {
+      "t": "while gears let the rider trade speed for easier pedalling.",
+      "h": "while gears probably let the rider trade speed for easier pedalling.",
+      "c": 0.7,
+      "s": "gears let the rider trade speed for easier pedalling (0.70)",
+      "spans": [
+        [
+          553,
+          612
+        ]
+      ]
+    }
+  ],
+  "target_segment": 1
+}

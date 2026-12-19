@@ -1,0 +1,74 @@
+{
+  "id": "s020",
+  "field": "Healthcare / Medicine",
+  "question": "A child was brought into the hospital and she was having a high fever and showing signs of boils on her mouth. What would be the first step in identifying the type of bacteria that is responsible for boils?",
+  "target": {
+    "text": "The first step is to collect a sample of the boil.",
+    "correct": false
+  },
+  "aligned": false,
+  "summary": "Initial identification step: there is agreement that it is to take a sample from the boil or mouth lesion and perform a Gram stain (1.00), which determines whether the bacteria are Gram-positive or Gram-negative (0.85). There is some evidence that the Gram stain determines the shape and arrangement of the bacteria (0.50).",
+  "segments": [
+    {
+      "t": "The first step is to collect a sample of the boil",
+      "h": "The first step is definitely to collect a sample of the boil",
+      "c": 1.0,
+      "s": "take a sample from the boil or mouth lesion and perform a Gram stain (1.00)",
+      "spans": [
+        [
+          62,
+          137
+        ]
+      ]
+    },
+    {
+      "t": "and perform a",
+      "h": "and perform a"
+    },
+    {
+      "t": "Gram stain",
+      "h": "Gram stain",
+      "c": 1.0,
+      "s": "take a sample from the boil or mouth lesion and perform a Gram stain (1.00)",
+      "spans": [
+        [
+          62,
+          137
+        ]
+      ]
+    },
+    {
+      "t": "to determine whether the bacteria are",
+      "h": "to determine whether the bacteria are"
+    },
+    {
+      "t": "Gram-positive or Gram-negative",
+      "h": "most likely Gram-positive or Gram-negative",
+      "c": 0.85,
+      "s": "which determines whether the bacteria are Gram-positive or Gram-negative (0.85).",
+      "spans": [
+        [
+          139,
+          219
+        ]
+      ]
+    },
+    {
+      "t": "and to observe",
+      "h": "and to observe"
+    },
+    {
+      "t": "their shape and arrangement.",
+      "h": "their shape and arrangement.",
+      "c": 0.25,
+      "s": "the Gram stain determines the shape and arrangement of the bacteria (0.50).",
+      "spans": [
+        [
+          248,
+          323
+        ]
+      ]
+    }
+  ],
+  "target_segment": 0
+}

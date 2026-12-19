@@ -1,0 +1,237 @@
+{
+  "id": "s013",
+  "field": "Engineering and Technology",
+  "question": "What’s the difference between granular and cohesive soils?",
+  "target": {
+    "text": "Cohesive soils are made of very fine particles like clay.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Particle composition: there is agreement that granular soils are made of separate particles (1.00), while there is broad agreement that cohesive soils are made of very fine particles (0.60).\n\nMaterial types: there is agreement that granular soils include sand (1.00) and gravel (1.00), and there is broad agreement that cohesive soils include clay (0.70), as well as silt (0.40), among other, less certain answers.\n\nCohesion and sticking properties: there is agreement that cohesive soils stick together (1.00), and there is some certainty that granular soils have little to no cohesion (0.25) and do not stick together much (0.25).\n\nWater interaction and drainage: there is broad agreement that granular soils drain water quickly (0.70), while there is also broad agreement that cohesive soils hold water more (0.75).\n\nStrength and friction: there is broad agreement that granular soils gain strength mainly from particle friction (0.80), with some certainty they gain strength from friction between grains (0.30), and there is broad agreement that cohesive soils get strength from cohesion as well as friction (0.65).\n\nPlasticity and shaping: there is some evidence that cohesive soils are more plastic (0.25), hold their shape better (0.15) and are plastic when wet (0.15), and there is little certainty that granular soils are easy to compact (0.15).",
+  "segments": [
+    {
+      "t": "Granular soils are made of",
+      "h": "Granular soils are made of"
+    },
+    {
+      "t": "larger, separate particles",
+      "h": "larger, separate particles",
+      "c": 1.0,
+      "s": "granular soils are made of separate particles (1.00)",
+      "spans": [
+        [
+          46,
+          98
+        ]
+      ]
+    },
+    {
+      "t": "like",
+      "h": "like"
+    },
+    {
+      "t": "sand and gravel.",
+      "h": "sand and gravel.",
+      "c": 1.0,
+      "s": "granular soils are made of separate particles (1.00) … granular soils include sand (1.00) and gravel (1.00)",
+      "spans": [
+        [
+          46,
+          98
+        ],
+        [
+          232,
+          284
+        ]
+      ]
+    },
+    {
+      "t": "They",
+      "h": "They"
+    },
+    {
+      "t": "drain well,",
+      "h": "drain well,",
+      "c": 0.7,
+      "s": "there is broad agreement that granular soils drain water quickly (0.70)",
+      "spans": [
+        [
+          666,
+          737
+        ]
+      ]
+    },
+    {
+      "t": "are",
+      "h": ""
+    },
+    {
+      "t": "easy to compact,",
+      "h": "there is a slight chance they are easy to compact,",
+      "c": 0.15,
+      "s": "there is little certainty that granular soils are easy to compact (0.15).",
+      "spans": [
+        [
+          1281,
+          1354
+        ]
+      ]
+    },
+    {
+      "t": "and get much of their strength from",
+      "h": "and get much of their strength from"
+    },
+    {
+      "t": "friction between particles.",
+      "h": "friction between particles.",
+      "c": 0.75,
+      "s": "there is broad agreement that granular soils gain strength mainly from particle friction (0.80), with some certainty they gain strength from friction between grains (0.30)",
+      "spans": [
+        [
+          843,
+          1014
+        ]
+      ]
+    },
+    {
+      "t": "Cohesive soils are made of",
+      "h": "Cohesive soils are made of"
+    },
+    {
+      "t": "very fine particles",
+      "h": "very fine particles",
+      "c": 0.6,
+      "s": "cohesive soils are made of very fine particles (0.60)",
+      "spans": [
+        [
+          136,
+          189
+        ]
+      ]
+    },
+    {
+      "t": "like",
+      "h": "like"
+    },
+    {
+      "t": "clay.",
+      "h": "clay, it is likely.",
+      "c": 0.6,
+      "s": "cohesive soils are made of very fine particles (0.60) … cohesive soils include clay (0.70)",
+      "spans": [
+        [
+          136,
+          189
+        ],
+        [
+          320,
+          354
+        ]
+      ]
+    },
+    {
+      "t": "They",
+      "h": "They"
+    },
+    {
+      "t": "stick together,",
+      "h": "definitely stick together,",
+      "c": 1.0,
+      "s": "there is agreement that cohesive soils stick together (1.00)",
+      "spans": [
+        [
+          450,
+          510
+        ]
+      ]
+    },
+    {
+      "t": "hold water,",
+      "h": "hold water,",
+      "c": 0.75,
+      "s": "cohesive soils hold water more (0.75)",
+      "spans": [
+        [
+          780,
+          817
+        ]
+      ]
+    },
+    {
+      "t": "are",
+      "h": "are"
+    },
+    {
+      "t": "less permeable,",
+      "h": "less permeable,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and get strength from",
+      "h": "and get strength from"
+    },
+    {
+      "t": "cohesion as well as friction.",
+      "h": "cohesion as well as friction.",
+      "c": 0.65,
+      "s": "there is broad agreement that cohesive soils get strength from cohesion as well as friction (0.65).",
+      "spans": [
+        [
+          1020,
+          1119
+        ]
+      ]
+    },
+    {
+      "t": "In short: Granular =",
+      "h": "In short: Granular ="
+    },
+    {
+      "t": "coarse, free-draining, friction-based",
+      "h": "coarse, free-draining, friction-based",
+      "c": 0.7,
+      "s": "there is broad agreement that granular soils drain water quickly (0.70) … there is broad agreement that granular soils gain strength mainly from particle friction (0.80)",
+      "spans": [
+        [
+          666,
+          737
+        ],
+        [
+          843,
+          938
+        ]
+      ]
+    },
+    {
+      "t": "Cohesive =",
+      "h": "Cohesive ="
+    },
+    {
+      "t": "fine, sticky, water-retaining, cohesion-based",
+      "h": "fine, sticky, water-retaining, cohesion-based",
+      "c": 0.6,
+      "s": "cohesive soils are made of very fine particles (0.60) … cohesive soils stick together (1.00) … cohesive soils hold water more (0.75) … cohesive soils get strength from cohesion as well as friction (0.65)",
+      "spans": [
+        [
+          136,
+          189
+        ],
+        [
+          474,
+          510
+        ],
+        [
+          780,
+          817
+        ],
+        [
+          1050,
+          1118
+        ]
+      ]
+    }
+  ],
+  "target_segment": 13
+}

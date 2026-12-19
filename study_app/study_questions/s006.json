@@ -1,0 +1,94 @@
+{
+  "id": "s006",
+  "field": "Biology",
+  "question": "I have placed Japanese mist nets throughout the day in a narrow gully of a Canary Island thermophilic forest, at what times of the day can I expect more captures?",
+  "target": {
+    "text": "More captures can be expected around first light.",
+    "correct": true
+  },
+  "aligned": false,
+  "summary": "Capture times: there is some degree of disagreement about when captures are most common: there is some evidence they are most common at dawn and dusk (0.35) and happen at dawn and dusk (0.25), while there is little certainty they are usually around the first few hours after sunset and just before sunrise (0.25), often increase shortly after sunset in a narrow gully (0.20), or that there is a second smaller peak at dawn (0.15), among other, less certain answers.\n\nCorridor species movement: there is little certainty that bats and birds funnel through the corridor in a narrow gully (0.15).",
+  "segments": [
+    {
+      "t": "At",
+      "h": "At"
+    },
+    {
+      "t": "dawn",
+      "h": "dawn",
+      "c": 0.75,
+      "s": "there is some evidence they are most common at dawn and dusk (0.35) … happen at dawn and dusk (0.25)",
+      "spans": [
+        [
+          89,
+          156
+        ],
+        [
+          161,
+          191
+        ]
+      ]
+    },
+    {
+      "t": "and at",
+      "h": "and at"
+    },
+    {
+      "t": "dusk,",
+      "h": "dusk,",
+      "c": 0.75,
+      "s": "they are most common at dawn and dusk (0.35) … happen at dawn and dusk (0.25)",
+      "spans": [
+        [
+          112,
+          156
+        ],
+        [
+          161,
+          191
+        ]
+      ]
+    },
+    {
+      "t": "especially around",
+      "h": "especially around"
+    },
+    {
+      "t": "first light",
+      "h": "first light",
+      "c": 0.35,
+      "s": "they are most common at dawn and dusk (0.35) … happen at dawn and dusk (0.25) … a second smaller peak at dawn (0.15)",
+      "spans": [
+        [
+          112,
+          156
+        ],
+        [
+          161,
+          191
+        ],
+        [
+          393,
+          429
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "the first hour after sunset.",
+      "h": "the first hour after sunset, though this is somewhat uncertain.",
+      "c": 0.25,
+      "s": "usually around the first few hours after sunset and just before sunrise (0.25)",
+      "spans": [
+        [
+          234,
+          312
+        ]
+      ]
+    }
+  ],
+  "target_segment": 5
+}

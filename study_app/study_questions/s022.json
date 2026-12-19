@@ -1,0 +1,318 @@
+{
+  "id": "s022",
+  "field": "Healthcare / Medicine",
+  "question": "What kind of advice can I give to a parent with a child with vocal nodules?",
+  "target": {
+    "text": "The parent should follow up with an endocrinologist.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Professional guidance: there is consensus that parents should follow up with an ENT and speech-language pathologist (1.00), and voice therapy is often the main treatment (0.85). There is also agreement that voice use should be managed by reducing yelling, screaming, and prolonged talking (1.00), avoiding throat clearing, coughing, and whispering (1.00), and there is some evidence that parents should encourage the child to rest their voice (0.20) and promote quiet play periods (0.15).\n\nUnderlying conditions and physical care: there is consensus to treat any causes of irritation such as allergies, reflux, or frequent colds (1.00) and increase hydration with plenty of water (0.85).\n\nVocal environments and behavior: there is some evidence to limit noisy environments (0.30) and use amplification or communication alternatives for loud environments when possible (0.25). There is also some evidence that nodules often improve when the child changes vocal habits consistently (0.40).\n\nMedical evaluation triggers: there is some evidence to seek medical review if symptoms worsen or if hoarseness lasts more than a few weeks (0.35), and that the child should be evaluated by a doctor if they have trouble breathing or pain (0.20).",
+  "segments": [
+    {
+      "t": "Encourage the parent to",
+      "h": "Encourage the parent to"
+    },
+    {
+      "t": "help the child:",
+      "h": "help the child:",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Rest the voice",
+      "h": "There is a slight possibility that resting the voice",
+      "c": 0.2,
+      "s": "parents should encourage the child to rest their voice (0.20)",
+      "spans": [
+        [
+          388,
+          449
+        ]
+      ]
+    },
+    {
+      "t": "as much as possible:",
+      "h": "as much as possible helps:"
+    },
+    {
+      "t": "no yelling, screaming, or prolonged talking.",
+      "h": "it is certain that there should be no yelling, screaming, or prolonged talking.",
+      "c": 1.0,
+      "s": "voice use should be managed by reducing yelling, screaming, and prolonged talking (1.00)",
+      "spans": [
+        [
+          207,
+          295
+        ]
+      ]
+    },
+    {
+      "t": "Use a gentle voice",
+      "h": "Use a gentle voice",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "avoid whispering,",
+      "h": "definitely avoid whispering,",
+      "c": 1.0,
+      "s": "avoiding throat clearing, coughing, and whispering (1.00)",
+      "spans": [
+        [
+          297,
+          354
+        ]
+      ]
+    },
+    {
+      "t": "which can strain the voice.",
+      "h": "which can strain the voice.",
+      "c": 0.25,
+      "s": "avoiding throat clearing, coughing, and whispering (1.00)",
+      "spans": [
+        [
+          297,
+          354
+        ]
+      ]
+    },
+    {
+      "t": "Increase fluids",
+      "h": "It is highly likely beneficial to increase fluids",
+      "c": 0.85,
+      "s": "increase hydration with plenty of water (0.85).",
+      "spans": [
+        [
+          640,
+          687
+        ]
+      ]
+    },
+    {
+      "t": "so",
+      "h": "so"
+    },
+    {
+      "t": "the throat stays well hydrated.",
+      "h": "the throat probably stays well hydrated.",
+      "c": 0.85,
+      "s": "increase hydration with plenty of water (0.85).",
+      "spans": [
+        [
+          640,
+          687
+        ]
+      ]
+    },
+    {
+      "t": "Treat triggers",
+      "h": "Be sure to treat triggers",
+      "c": 1.0,
+      "s": "treat any causes of irritation such as allergies, reflux, or frequent colds (1.00)",
+      "spans": [
+        [
+          553,
+          635
+        ]
+      ]
+    },
+    {
+      "t": "like",
+      "h": "like"
+    },
+    {
+      "t": "allergies,",
+      "h": "undoubtedly allergies,",
+      "c": 1.0,
+      "s": "treat any causes of irritation such as allergies, reflux, or frequent colds (1.00)",
+      "spans": [
+        [
+          553,
+          635
+        ]
+      ]
+    },
+    {
+      "t": "reflux,",
+      "h": "reflux,",
+      "c": 1.0,
+      "s": "treat any causes of irritation such as allergies, reflux, or frequent colds (1.00)",
+      "spans": [
+        [
+          553,
+          635
+        ]
+      ]
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "frequent throat clearing",
+      "h": "frequent throat clearing",
+      "c": 1.0,
+      "s": "avoiding throat clearing, coughing, and whispering (1.00)",
+      "spans": [
+        [
+          297,
+          354
+        ]
+      ]
+    },
+    {
+      "t": "if present.",
+      "h": "if present."
+    },
+    {
+      "t": "Avoid irritants",
+      "h": "Avoid irritants",
+      "c": 0.25,
+      "s": "treat any causes of irritation such as allergies, reflux, or frequent colds (1.00)",
+      "spans": [
+        [
+          553,
+          635
+        ]
+      ]
+    },
+    {
+      "t": "such as",
+      "h": "such as"
+    },
+    {
+      "t": "smoke",
+      "h": "smoke",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "very dry air.",
+      "h": "very dry air.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Use nonverbal strategies",
+      "h": "Use nonverbal strategies",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "when excited:",
+      "h": "when excited:"
+    },
+    {
+      "t": "hand signals,",
+      "h": "hand signals,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "writing,",
+      "h": "writing,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "stepping close to speak softly.",
+      "h": "stepping close to speak softly.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Get a medical review",
+      "h": "It may be worth getting a medical review",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "follow up with an endocrinologist,",
+      "h": "perhaps following up with an endocrinologist,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "since",
+      "h": "since"
+    },
+    {
+      "t": "hormone levels can affect the voice.",
+      "h": "hormone levels can affect the voice.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Be consistent and patient,",
+      "h": "Be consistent and patient,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "because",
+      "h": "because"
+    },
+    {
+      "t": "nodules usually improve with good voice habits and therapy.",
+      "h": "nodules usually improve with good voice habits and therapy.",
+      "c": 0.25,
+      "s": "voice therapy is often the main treatment (0.85). … nodules often improve when the child changes vocal habits consistently (0.40).",
+      "spans": [
+        [
+          128,
+          177
+        ],
+        [
+          909,
+          987
+        ]
+      ]
+    },
+    {
+      "t": "The key message is:",
+      "h": "The key message is:"
+    },
+    {
+      "t": "help the child reduce vocal strain and learn healthier voice use.",
+      "h": "help the child reduce vocal strain and learn healthier voice use.",
+      "c": 0.25,
+      "s": "voice use should be managed by reducing yelling, screaming, and prolonged talking (1.00), avoiding throat clearing, coughing, and whispering (1.00)",
+      "spans": [
+        [
+          207,
+          354
+        ]
+      ]
+    }
+  ],
+  "target_segment": 32
+}

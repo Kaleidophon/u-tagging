@@ -1,0 +1,46 @@
+{
+  "id": "s014",
+  "field": "Engineering and Technology",
+  "question": "Which engines are easier to time between 6 cylinder inline and 8 cylinder V engine with turbo charger?",
+  "target": {
+    "text": "The 8-cylinder V engine with a turbocharger is easier to time than the 6-cylinder inline engine.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Easier engine to time: there is broad agreement that the 6-cylinder inline engine is easier to time than an 8-cylinder V engine with a turbocharger (1.00).\n\nReasons for the complexity: there is agreement that the 8-cylinder V engine has tighter packaging with a turbocharger (0.70), two cylinder banks (0.60) and more components (0.60), and that a 6-cylinder inline engine has a simpler cam/crank layout (0.60); there is also some agreement that a 6-cylinder inline engine has one cylinder bank (0.55), while an 8-cylinder V engine has more camshafts (0.50); furthermore, there is some evidence that a 6-cylinder inline engine has one cylinder head (0.35) and an 8-cylinder V engine has more timing marks or alignment points (0.30), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "The",
+      "h": "It is"
+    },
+    {
+      "t": "8-cylinder V engine with a turbocharger",
+      "h": "unlikely that the 8-cylinder V engine with a turbocharger",
+      "c": 0.25,
+      "s": "the 6-cylinder inline engine is easier to time than an 8-cylinder V engine with a turbocharger (1.00).",
+      "spans": [
+        [
+          53,
+          155
+        ]
+      ]
+    },
+    {
+      "t": "is easier to time than the",
+      "h": "is easier to time than the"
+    },
+    {
+      "t": "6-cylinder inline engine.",
+      "h": "6-cylinder inline engine.",
+      "c": 0.25,
+      "s": "the 6-cylinder inline engine is easier to time than an 8-cylinder V engine with a turbocharger (1.00)",
+      "spans": [
+        [
+          53,
+          154
+        ]
+      ]
+    }
+  ],
+  "target_segment": 1
+}

@@ -1,0 +1,177 @@
+{
+  "id": "s012",
+  "field": "Engineering and Technology",
+  "question": "Can you describe CRUD method?",
+  "target": {
+    "text": "CRUD is used to describe how data is handled.",
+    "correct": true
+  },
+  "aligned": false,
+  "summary": "CRUD method definition: there is agreement that it stands for Create, Read, Update, Delete (0.45), while there is also agreement that it describes the four basic operations used to manage data in databases and applications (0.50), among other, less certain answers.\n\nCreate: there is broad agreement it means add new data (0.90).\n\nRead: there is broad agreement it means retrieve or view data (0.95), and there is some evidence it can display the user’s details (0.25).\n\nUpdate: there is agreement that it means modify existing data (1.00), and there is little certainty that it can change the user’s email (0.30).\n\nDelete: there is agreement that it means remove data (1.00), and there is little certainty that it can remove the user account (0.25).",
+  "segments": [
+    {
+      "t": "CRUD",
+      "h": "CRUD",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "is an acronym for the",
+      "h": "is an acronym for the"
+    },
+    {
+      "t": "four basic operations",
+      "h": "four basic operations",
+      "c": 0.25,
+      "s": "there is also agreement that it describes the four basic operations used to manage data in databases and applications (0.50)",
+      "spans": [
+        [
+          105,
+          229
+        ]
+      ]
+    },
+    {
+      "t": "used to manage data:",
+      "h": "used to manage data:"
+    },
+    {
+      "t": "Create:",
+      "h": "Create:",
+      "c": 0.5,
+      "s": "CRUD method definition: there is agreement that it stands for Create, Read, Update, Delete (0.45), while there is also agreement that it describes the four basic operations used to manage data in databases and applications (0.50)",
+      "spans": [
+        [
+          0,
+          229
+        ]
+      ]
+    },
+    {
+      "t": "Add new data",
+      "h": "Almost certainly, this involves adding new data",
+      "c": 0.9,
+      "s": "Create: there is broad agreement it means add new data (0.90).",
+      "spans": [
+        [
+          267,
+          329
+        ]
+      ]
+    },
+    {
+      "t": "Read:",
+      "h": "Read:",
+      "c": 0.5,
+      "s": "there is also agreement that it describes the four basic operations used to manage data in databases and applications (0.50)",
+      "spans": [
+        [
+          105,
+          229
+        ]
+      ]
+    },
+    {
+      "t": "View or retrieve data",
+      "h": "This virtually always means viewing or retrieving data",
+      "c": 0.95,
+      "s": "Read: there is broad agreement it means retrieve or view data (0.95)",
+      "spans": [
+        [
+          331,
+          399
+        ]
+      ]
+    },
+    {
+      "t": "Update:",
+      "h": "Update:",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Modify existing data",
+      "h": "Without a doubt, this refers to modifying existing data",
+      "c": 1.0,
+      "s": "Update: there is agreement that it means modify existing data (1.00)",
+      "spans": [
+        [
+          471,
+          539
+        ]
+      ]
+    },
+    {
+      "t": "Delete:",
+      "h": "Delete:",
+      "c": 0.5,
+      "s": "CRUD method definition: there is agreement that it stands for Create, Read, Update, Delete (0.45), while there is also agreement that it describes the four basic operations used to manage data in databases and applications (0.50)",
+      "spans": [
+        [
+          0,
+          229
+        ]
+      ]
+    },
+    {
+      "t": "Remove data",
+      "h": "It is entirely certain that this means removing data",
+      "c": 1.0,
+      "s": "Delete: there is agreement that it means remove data (1.00)",
+      "spans": [
+        [
+          616,
+          675
+        ]
+      ]
+    },
+    {
+      "t": "It is commonly used in",
+      "h": "It is commonly used in"
+    },
+    {
+      "t": "databases,",
+      "h": "databases,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "APIs,",
+      "h": "APIs,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "software applications",
+      "h": "software applications,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "to",
+      "h": ""
+    },
+    {
+      "t": "describe how data is handled.",
+      "h": "though there is a slight chance it is used to describe how data is handled.",
+      "c": 0.25,
+      "s": "it describes the four basic operations used to manage data in databases and applications (0.50)",
+      "spans": [
+        [
+          134,
+          229
+        ]
+      ]
+    }
+  ],
+  "target_segment": 18
+}

@@ -1,0 +1,184 @@
+{
+  "id": "s041",
+  "field": "Physics and Astronomy",
+  "question": "In quantum physics, how does the casimir effect work?",
+  "target": {
+    "text": "The Casimir effect is caused by a quantum magnetic field.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Causes of the phenomenon: there is agreement that the Casimir effect is caused by quantum vacuum fluctuations (0.95), while there is some evidence it comes from the restriction of vacuum fluctuations by boundaries (0.15), among other, less certain answers.\n\nNature of empty space: there is broad agreement that empty space is not truly empty in quantum physics (0.85); furthermore, there is little certainty that vacuum fluctuations exist everywhere (0.20).\n\nMechanics and pressure: there is some evidence that the energy difference produces a net pressure pushing the plates together (0.45), the effect is an attractive force (0.45), the effect is a pressure difference (0.45) and in quantum field theory, empty space has fluctuating fields (0.45); additionally, there is little certainty that the effect is a tiny force (0.20).\n\nNature of the force: there is some evidence that the force of the effect is not from a normal material interaction (0.40); furthermore, there is little certainty that the force is not from ordinary electrostatics (0.15).\n\nPhysical setup: there is some evidence that the Casimir effect is between two very close, uncharged conducting plates (0.40); additionally, there is little certainty that it appears between two very close, uncharged, parallel conducting plates (0.20).\n\nWavelengths and modes: there is some evidence that a broader range of wavelengths can exist outside the plates (0.40); there is little certainty that only certain wavelengths of fluctuations can fit between the plates (0.35), the plates restrict which wave modes can exist between them (0.30) and fewer vacuum modes fit in the gap than outside (0.30).\n\nEnergy levels: there is little certainty that there is less allowed vacuum energy between the plates than outside (0.25).",
+  "segments": [
+    {
+      "t": "The Casimir effect",
+      "h": "The Casimir effect",
+      "c": 0.75,
+      "s": "the effect is an attractive force (0.45)",
+      "spans": [
+        [
+          593,
+          633
+        ]
+      ]
+    },
+    {
+      "t": "is a force between",
+      "h": "is a force between"
+    },
+    {
+      "t": "two very close, uncharged conducting plates",
+      "h": "two very close, uncharged conducting plates",
+      "c": 0.4,
+      "s": "the Casimir effect is between two very close, uncharged conducting plates (0.40)",
+      "spans": [
+        [
+          1097,
+          1177
+        ]
+      ]
+    },
+    {
+      "t": "caused by",
+      "h": "caused by"
+    },
+    {
+      "t": "a quantum magnetic field.",
+      "h": "what is unlikely to be a quantum magnetic field.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "In simple terms:",
+      "h": "In simple terms:"
+    },
+    {
+      "t": "Empty space",
+      "h": "It is highly probable that empty space",
+      "c": 0.85,
+      "s": "there is broad agreement that empty space is not truly empty in quantum physics (0.85)",
+      "spans": [
+        [
+          281,
+          367
+        ]
+      ]
+    },
+    {
+      "t": "is not truly empty; it has",
+      "h": "is not truly empty; it has"
+    },
+    {
+      "t": "fluctuating quantum fields.",
+      "h": "fluctuating quantum fields.",
+      "c": 0.45,
+      "s": "in quantum field theory, empty space has fluctuating fields (0.45)",
+      "spans": [
+        [
+          682,
+          748
+        ]
+      ]
+    },
+    {
+      "t": "Those fluctuations",
+      "h": "Those fluctuations",
+      "c": 0.4,
+      "s": "there is some evidence that a broader range of wavelengths can exist outside the plates (0.40)",
+      "spans": [
+        [
+          1329,
+          1423
+        ]
+      ]
+    },
+    {
+      "t": "can exist in many wavelengths.",
+      "h": "can exist in many wavelengths."
+    },
+    {
+      "t": "Two closely spaced plates",
+      "h": "Two closely spaced plates",
+      "c": 0.3,
+      "s": "the plates restrict which wave modes can exist between them (0.30)",
+      "spans": [
+        [
+          1532,
+          1598
+        ]
+      ]
+    },
+    {
+      "t": "restrict which wavelengths can fit between them.",
+      "h": "restrict which wavelengths can fit between them."
+    },
+    {
+      "t": "Fewer vacuum modes",
+      "h": "Fewer vacuum modes",
+      "c": 0.3,
+      "s": "fewer vacuum modes fit in the gap than outside (0.30)",
+      "spans": [
+        [
+          1603,
+          1656
+        ]
+      ]
+    },
+    {
+      "t": "fit inside the gap than outside.",
+      "h": "fit inside the gap than outside."
+    },
+    {
+      "t": "That creates a pressure difference,",
+      "h": "That creates a pressure difference,",
+      "c": 0.45,
+      "s": "the effect is a pressure difference (0.45)",
+      "spans": [
+        [
+          635,
+          677
+        ]
+      ]
+    },
+    {
+      "t": "pushing the plates together.",
+      "h": "pushing the plates together.",
+      "c": 0.45,
+      "s": "there is some evidence that the energy difference produces a net pressure pushing the plates together (0.45)",
+      "spans": [
+        [
+          483,
+          591
+        ]
+      ]
+    },
+    {
+      "t": "So the effect is",
+      "h": "So the effect is"
+    },
+    {
+      "t": "not from ordinary electrostatic attraction,",
+      "h": "doubtfully from ordinary electrostatic attraction,",
+      "c": 0.15,
+      "s": "there is little certainty that the force is not from ordinary electrostatics (0.15).",
+      "spans": [
+        [
+          967,
+          1051
+        ]
+      ]
+    },
+    {
+      "t": "but from",
+      "h": "but from"
+    },
+    {
+      "t": "the changing energy of the allowed quantum field modes between and outside the plates.",
+      "h": "the changing energy of the allowed quantum field modes between and outside the plates.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 4
+}

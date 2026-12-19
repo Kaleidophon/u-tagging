@@ -1,0 +1,252 @@
+{
+  "id": "s040",
+  "field": "Physics and Astronomy",
+  "question": "Is it possible to teach weak interaction to high school students and if so with what teaching method?",
+  "target": {
+    "text": "Radioactive decay is a real example relevant to the weak interaction.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Feasibility of instruction: there is certainty that it is possible to teach the weak interaction to high school students (1.00).\n\nTeaching approach and math level: there is certainty that it should be taught using a conceptual, analogy-based approach rather than a math-heavy one (1.00) and that the teaching method should keep the math minimal (1.00).\n\nInstructional methods and tools: there is certainty that the teaching method should use visuals, animations, and diagrams showing particle transformations (0.85), inquiry-based instruction or guided inquiry (0.75), a neutron turning into a proton, electron, and antineutrino as an example (0.75), and start with the four fundamental forces and where the weak force fits (0.75); there is some evidence it should compare the weak force to gravity, electromagnetism, and the strong force (0.50); and there is little certainty it should use storytelling (0.20) or role-play or simulations where students act as particles exchanging force-carrier tokens or bosons (0.20), among other, less certain answers.\n\nObservable consequences: there is certainty its observable consequences include beta decay (1.00); there is broad agreement they include radioactive processes and nuclear decay (0.90); and there is agreement they include neutrinos and neutrino interactions (0.80).\n\nReal-world connections and context: there is agreement it should be connected to the Sun's fusion processes (0.65); there is some evidence it should be connected to why some atoms are unstable (0.35) and is weaker than electromagnetism and the strong force (0.35); and there is little certainty it acts over a very short range (0.30), among other, less certain answers.\n\nCore scientific description: there is certainty it should be described as the force responsible for particle changes and transformations (1.00); there is some evidence it involves the exchange of W and Z bosons (0.40); and there is little certainty it should explain why it is called weak (0.15).",
+  "segments": [
+    {
+      "t": "Yes.",
+      "h": "It is certainly possible to teach the weak interaction",
+      "c": 1.0,
+      "s": "there is certainty that it is possible to teach the weak interaction to high school students (1.00).",
+      "spans": [
+        [
+          28,
+          128
+        ]
+      ]
+    },
+    {
+      "t": "The weak interaction can be taught to high school students if it is introduced through",
+      "h": "to high school students, provided it is introduced through"
+    },
+    {
+      "t": "simple, concrete ideas",
+      "h": "definitely simple and concrete ideas",
+      "c": 1.0,
+      "s": "there is certainty that it is possible to teach the weak interaction to high school students (1.00). … there is certainty that it should be taught using a conceptual, analogy-based approach rather than a math-heavy one (1.00)",
+      "spans": [
+        [
+          28,
+          128
+        ],
+        [
+          164,
+          286
+        ]
+      ]
+    },
+    {
+      "t": "rather than advanced math. Best teaching method: Use a conceptual, story-based approach Explain it as the force responsible for",
+      "h": "rather than advanced math. Best teaching method: Use a conceptual, story-based approach Explain it as the force responsible for"
+    },
+    {
+      "t": "beta decay",
+      "h": "beta decay",
+      "c": 1.0,
+      "s": "there is certainty its observable consequences include beta decay (1.00)",
+      "spans": [
+        [
+          1082,
+          1154
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "certain particle transformations.",
+      "h": "indisputably driving certain particle transformations.",
+      "c": 1.0,
+      "s": "there is certainty it should be described as the force responsible for particle changes and transformations (1.00)",
+      "spans": [
+        [
+          1723,
+          1837
+        ]
+      ]
+    },
+    {
+      "t": "Emphasize that it is",
+      "h": "Emphasize that it is"
+    },
+    {
+      "t": "one of the four fundamental forces.",
+      "h": "one of the four fundamental forces.",
+      "c": 0.25,
+      "s": "start with the four fundamental forces and where the weak force fits (0.75)",
+      "spans": [
+        [
+          655,
+          730
+        ]
+      ]
+    },
+    {
+      "t": "Use analogies Describe it as a force that can",
+      "h": "Use analogies Describe it as a force that"
+    },
+    {
+      "t": "change one kind of particle into another.",
+      "h": "beyond doubt can change one kind of particle into another.",
+      "c": 1.0,
+      "s": "there is certainty it should be described as the force responsible for particle changes and transformations (1.00)",
+      "spans": [
+        [
+          1723,
+          1837
+        ]
+      ]
+    },
+    {
+      "t": "Compare it to",
+      "h": "Compare it to"
+    },
+    {
+      "t": "a “transformation force”",
+      "h": "a “transformation force”",
+      "c": 0.25,
+      "s": "there is certainty it should be described as the force responsible for particle changes and transformations (1.00)",
+      "spans": [
+        [
+          1723,
+          1837
+        ]
+      ]
+    },
+    {
+      "t": "rather than a pulling or pushing force like gravity or electromagnetism. Use visual models and diagrams Show",
+      "h": "rather than a pulling or pushing force like gravity or electromagnetism. Use visual models and diagrams Show"
+    },
+    {
+      "t": "a neutron turning into a proton, electron, and antineutrino.",
+      "h": "a neutron turning into a proton, electron, and antineutrino.",
+      "c": 0.75,
+      "s": "a neutron turning into a proton, electron, and antineutrino as an example (0.75)",
+      "spans": [
+        [
+          569,
+          649
+        ]
+      ]
+    },
+    {
+      "t": "Use simple particle charts to show what changes and what stays the same. Use real examples",
+      "h": "Use simple particle charts to show what changes and what stays the same. Use real examples"
+    },
+    {
+      "t": "Radioactive decay.",
+      "h": "Radioactive decay is a clear example.",
+      "c": 0.9,
+      "s": "there is broad agreement they include radioactive processes and nuclear decay (0.90)",
+      "spans": [
+        [
+          1156,
+          1240
+        ]
+      ]
+    },
+    {
+      "t": "The Sun’s energy production through fusion,",
+      "h": "The Sun’s energy production through fusion,",
+      "c": 0.65,
+      "s": "there is agreement it should be connected to the Sun's fusion processes (0.65)",
+      "spans": [
+        [
+          1359,
+          1437
+        ]
+      ]
+    },
+    {
+      "t": "where",
+      "h": "where"
+    },
+    {
+      "t": "the weak interaction plays a key role.",
+      "h": "the weak interaction plays a key role.",
+      "c": 0.65,
+      "s": "there is agreement it should be connected to the Sun's fusion processes (0.65)",
+      "spans": [
+        [
+          1359,
+          1437
+        ]
+      ]
+    },
+    {
+      "t": "Keep the math minimal",
+      "h": "Without a doubt, keep the math minimal",
+      "c": 1.0,
+      "s": "the teaching method should keep the math minimal (1.00)",
+      "spans": [
+        [
+          296,
+          351
+        ]
+      ]
+    },
+    {
+      "t": "Focus on qualitative understanding first.",
+      "h": "It is essential to focus on qualitative understanding first.",
+      "c": 1.0,
+      "s": "there is certainty that it should be taught using a conceptual, analogy-based approach rather than a math-heavy one (1.00)",
+      "spans": [
+        [
+          164,
+          286
+        ]
+      ]
+    },
+    {
+      "t": "Avoid heavy quantum field theory or advanced particle physics.",
+      "h": "Avoid heavy quantum field theory or advanced particle physics.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "A good classroom method is",
+      "h": "A good classroom method is"
+    },
+    {
+      "t": "guided inquiry with visual explanations,",
+      "h": "guided inquiry with visual explanations,",
+      "c": 0.75,
+      "s": "inquiry-based instruction or guided inquiry (0.75) … visuals, animations, and diagrams showing particle transformations (0.85)",
+      "spans": [
+        [
+          517,
+          567
+        ],
+        [
+          442,
+          515
+        ]
+      ]
+    },
+    {
+      "t": "using",
+      "h": "using"
+    },
+    {
+      "t": "animations, diagrams, and everyday analogies",
+      "h": "animations, diagrams, and everyday analogies",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "to build intuition.",
+      "h": "to build intuition."
+    }
+  ],
+  "target_segment": 16
+}

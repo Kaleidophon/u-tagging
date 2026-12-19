@@ -1,0 +1,147 @@
+{
+  "id": "s033",
+  "field": "Mathematics",
+  "question": "What are the main uses for integration?",
+  "target": {
+    "text": "Integration is used for calculating work done by a force.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Main uses: there is agreement that it is used for finding volumes of solids (1.00) and the area under curves (1.00); there is broad agreement that it is used for finding volumes of solids of revolution (0.90), solving differential equations (0.85) and finding the center of mass (0.85); there is some agreement that it is used for finding mass from density (0.75), average values of functions (0.75) and computing work done by a force (0.75); there is some evidence that it is used for finding the area between two curves (0.70) and calculating fluid pressure (0.55); and there is little certainty that it is used in probability and statistics (0.35), for working with probability density functions (0.35), calculating the area between a graph and the x-axis (0.35), in signal analysis (0.30), for finding total charge from current (0.25), finding expected values (0.25), calculating pressure (0.25), finding moments (0.20) and calculating total cost from marginal cost (0.20), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "The main uses of integration are:",
+      "h": "The main uses of integration are:"
+    },
+    {
+      "t": "Finding area",
+      "h": "Undoubtedly, finding area",
+      "c": 1.0,
+      "s": "area under curves (1.00)",
+      "spans": [
+        [
+          91,
+          115
+        ]
+      ]
+    },
+    {
+      "t": "under a curve",
+      "h": "under a curve"
+    },
+    {
+      "t": "Calculating volume",
+      "h": "Certainly, calculating volume",
+      "c": 1.0,
+      "s": "finding volumes of solids (1.00)",
+      "spans": [
+        [
+          50,
+          82
+        ]
+      ]
+    },
+    {
+      "t": "of solids",
+      "h": "of solids"
+    },
+    {
+      "t": "Computing total quantity",
+      "h": "Computing total quantity",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "from a rate, such as",
+      "h": "from a rate, such as"
+    },
+    {
+      "t": "distance from velocity",
+      "h": "distance from velocity",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "mass from density",
+      "h": "mass from density",
+      "c": 0.75,
+      "s": "finding mass from density (0.75)",
+      "spans": [
+        [
+          331,
+          363
+        ]
+      ]
+    },
+    {
+      "t": "Finding accumulated change",
+      "h": "Finding accumulated change",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "over time",
+      "h": "over time"
+    },
+    {
+      "t": "Solving differential equations",
+      "h": "Most likely, solving differential equations",
+      "c": 0.85,
+      "s": "solving differential equations (0.85)",
+      "spans": [
+        [
+          210,
+          247
+        ]
+      ]
+    },
+    {
+      "t": "in many applied problems",
+      "h": "in many applied problems"
+    },
+    {
+      "t": "Determining centers of mass and moments",
+      "h": "Determining centers of mass and moments",
+      "c": 0.25,
+      "s": "finding the center of mass (0.85) … finding moments (0.20)",
+      "spans": [
+        [
+          252,
+          285
+        ],
+        [
+          901,
+          923
+        ]
+      ]
+    },
+    {
+      "t": "in physics and engineering",
+      "h": "in physics and engineering"
+    },
+    {
+      "t": "Calculating work",
+      "h": "It is probable that calculating work",
+      "c": 0.75,
+      "s": "computing work done by a force (0.75)",
+      "spans": [
+        [
+          404,
+          441
+        ]
+      ]
+    },
+    {
+      "t": "done by a force",
+      "h": "done by a force is another main use"
+    }
+  ],
+  "target_segment": 16
+}

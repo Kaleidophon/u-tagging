@@ -1,0 +1,112 @@
+{
+  "id": "s021",
+  "field": "Healthcare / Medicine",
+  "question": "Is metamizol superior than other medications in treating osteoarthicular pain?",
+  "target": {
+    "text": "Metamizole is not clearly superior to other pain medicines for osteoarthicular pain.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Superiority and treatment preferences for osteoarthicular pain: there is agreement that metamizole is not generally superior to other medications (1.00), and there is some evidence that it can help pain (0.55). There is also some degree of disagreement about preferred alternatives: there is some evidence that acetaminophen is usually preferred (0.50), and that nonsteroidal anti-inflammatory drugs are preferred because they have better-established effectiveness and safety profiles (0.35), while there is little certainty that metamizole is not a first-line choice (0.30), among other, less certain answers.\n\nSafety concerns and regulatory status: there is little certainty that metamizole carries a risk of agranulocytosis (0.30) and has safety concerns (0.25), and there is little evidence that its use is limited in some countries (0.15).",
+  "segments": [
+    {
+      "t": "Metamizole is",
+      "h": "Metamizole is"
+    },
+    {
+      "t": "not clearly superior",
+      "h": "definitely not superior",
+      "c": 1.0,
+      "s": "metamizole is not generally superior to other medications (1.00)",
+      "spans": [
+        [
+          88,
+          152
+        ]
+      ]
+    },
+    {
+      "t": "to other pain medicines for osteoarthicular pain. It can help with",
+      "h": "to other pain medicines for osteoarthicular pain. It can help with"
+    },
+    {
+      "t": "moderate pain",
+      "h": "moderate pain",
+      "c": 0.55,
+      "s": "metamizole is not generally superior to other medications (1.00), and there is some evidence that it can help pain (0.55).",
+      "spans": [
+        [
+          88,
+          210
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "fever,",
+      "h": "fever,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "but for osteoarthritic pain it is generally",
+      "h": "but for osteoarthritic pain it is"
+    },
+    {
+      "t": "not considered better",
+      "h": "without question not considered better",
+      "c": 1.0,
+      "s": "there is agreement that metamizole is not generally superior to other medications (1.00)",
+      "spans": [
+        [
+          64,
+          152
+        ]
+      ]
+    },
+    {
+      "t": "than standard options like",
+      "h": "than standard options like"
+    },
+    {
+      "t": "paracetamol,",
+      "h": "paracetamol,",
+      "c": 0.25,
+      "s": "there is some evidence that acetaminophen is usually preferred (0.50)",
+      "spans": [
+        [
+          283,
+          352
+        ]
+      ]
+    },
+    {
+      "t": "NSAIDs,",
+      "h": "NSAIDs,",
+      "c": 0.35,
+      "s": "nonsteroidal anti-inflammatory drugs are preferred because they have better-established effectiveness and safety profiles (0.35)",
+      "spans": [
+        [
+          363,
+          491
+        ]
+      ]
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "certain topical treatments.",
+      "h": "certain topical treatments.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 1
+}

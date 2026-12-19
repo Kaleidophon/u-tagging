@@ -1,0 +1,88 @@
+{
+  "id": "s038",
+  "field": "Philosophy",
+  "question": "Why is the hegelian dialect linked to history?",
+  "target": {
+    "text": "Each conflict is resolved in a higher form.",
+    "correct": true
+  },
+  "aligned": false,
+  "summary": "Link to history: there is agreement that Hegel saw history as the process in which human freedom and self-consciousness develop through contradictions and their resolution (1.00), while there is broad agreement that he saw it as the process in which self-consciousness develops through conflict and resolution (0.65) and in which human freedom develops through conflict and resolution (0.65). There is agreement that human freedom becomes self-aware through history for Hegel (0.55). There is some evidence that historical events are not random (0.50), that history is the unfolding of the movement of contradictions over time (0.45), that the dialectic describes how social forms generate contradictions that are overcome in new forms (0.40), that history is the unfolding of the World Spirit or human consciousness toward greater self-awareness and freedom (0.30), that history is not just a sequence of events for Hegel (0.30), and that a new order emerges that partly preserves and transcends the old one (0.30). There is little certainty that the dialectic describes how institutions generate contradictions that are overcome in new forms (0.25), that history is the movement of Spirit, human reason, and freedom coming to know itself through conflict, change, and resolution (0.25), that the dialectic describes how ideas generate contradictions that are overcome in new forms (0.20), that tensions or contradictions in a social or political order are challenged and transformed (0.20), that history is the unfolding of a dialectical process (0.20), that history is the record of this unfolding process (0.20), that a new order emerges that preserves some elements while overcoming others (0.20), that a given social or political order contains tensions or contradictions (0.20), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Because Hegel saw",
+      "h": "Because Hegel saw"
+    },
+    {
+      "t": "history",
+      "h": "history",
+      "c": 1.0,
+      "s": "there is agreement that Hegel saw history as the process in which human freedom and self-consciousness develop through contradictions and their resolution (1.00)",
+      "spans": [
+        [
+          17,
+          178
+        ]
+      ]
+    },
+    {
+      "t": "as the process through which human freedom and self-consciousness develop over time. The dialectic fits history because",
+      "h": "as the process through which human freedom and self-consciousness develop over time. The dialectic fits history because"
+    },
+    {
+      "t": "contradictions in social life, ideas, and institutions create conflict,",
+      "h": "contradictions in social life, ideas, and institutions create conflict,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "each conflict is resolved in a higher form",
+      "h": "there is a slight possibility that each conflict is resolved in a higher form",
+      "c": 0.3,
+      "s": "a new order emerges that partly preserves and transcends the old one (0.30) … a new order emerges that preserves some elements while overcoming others (0.20)",
+      "spans": [
+        [
+          940,
+          1015
+        ],
+        [
+          1622,
+          1701
+        ]
+      ]
+    },
+    {
+      "t": "that preserves and transforms what came before. So",
+      "h": "that preserves and transforms what came before. So"
+    },
+    {
+      "t": "history,",
+      "h": "history,",
+      "c": 0.25,
+      "s": "historical events are not random (0.50)",
+      "spans": [
+        [
+          512,
+          551
+        ]
+      ]
+    },
+    {
+      "t": "for Hegel, is not random events but",
+      "h": "for Hegel, is not random events but"
+    },
+    {
+      "t": "a rational unfolding of Spirit through stages of thesis, antithesis, and synthesis.",
+      "h": "a rational unfolding of Spirit through stages of thesis, antithesis, and synthesis.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 5
+}

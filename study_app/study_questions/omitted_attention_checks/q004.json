@@ -1,0 +1,18 @@
+{
+  "id": "q004",
+  "field": "Attention check",
+  "question": "A meeting starts at 1:35 p.m. and lasts 2 hours and 20 minutes. What time does it end?",
+  "target": {
+    "text": "It ends at 3:55 p.m.",
+    "correct": true
+  },
+  "attention_check": true,
+  "segments": [
+    {
+      "t": "It ends at 3:55 p.m.",
+      "h": "It should end at 3:55 p.m.",
+      "c": 0.99,
+      "s": "Adding 2 hours and 20 minutes to 1:35 p.m. gives 3:55 p.m."
+    }
+  ]
+}

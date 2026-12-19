@@ -1,0 +1,241 @@
+{
+  "id": "s011",
+  "field": "Economics",
+  "question": "How can I manage my money?",
+  "target": {
+    "text": "One should save automatically each time one gets paid.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Money management: there is agreement that you should pay off credit cards and expensive loans as fast as possible (1.00), check your budget and net worth monthly and adjust (1.00), and build 3–6 months of essential expenses in savings (1.00). There is also agreement that you should aim for an emergency fund first (1.00), spend less than you earn (0.90), make a budget (0.85), automatically save a fixed amount from each paycheck (0.75), wait before impulse buys (0.60), and put money into diversified low-cost investments (0.55). There is some evidence that you should save the difference (0.35), avoid unnecessary debt (0.35), avoid impulse purchases (0.35), automate bills (0.25), allocate 50% of money to needs (0.25), allocate 30% of money to wants (0.25), allocate 20% of money to savings and debt (0.25), use cash or debit for daily spending (0.20), know your monthly income, fixed bills, and variable spending (0.20), cover essentials first: rent, food, bills, transport (0.20), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Use a simple system:",
+      "h": "Use a simple system:",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Track what comes in and what goes out.",
+      "h": "Track what comes in and what goes out.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Make a budget",
+      "h": "It is widely recommended to make a budget",
+      "c": 0.85,
+      "s": "make a budget (0.85)",
+      "spans": [
+        [
+          356,
+          376
+        ]
+      ]
+    },
+    {
+      "t": "for essentials,",
+      "h": "for essentials,"
+    },
+    {
+      "t": "saving,",
+      "h": "saving,",
+      "c": 0.75,
+      "s": "allocate 20% of money to savings and debt (0.25)",
+      "spans": [
+        [
+          763,
+          811
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "spending.",
+      "h": "spending.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Pay yourself first",
+      "h": "Pay yourself first",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "by",
+      "h": "by"
+    },
+    {
+      "t": "saving automatically",
+      "h": "most likely saving automatically",
+      "c": 0.75,
+      "s": "automatically save a fixed amount from each paycheck (0.75)",
+      "spans": [
+        [
+          378,
+          437
+        ]
+      ]
+    },
+    {
+      "t": "each time you get paid.",
+      "h": "each time you get paid.",
+      "c": 0.75,
+      "s": "automatically save a fixed amount from each paycheck (0.75)",
+      "spans": [
+        [
+          378,
+          437
+        ]
+      ]
+    },
+    {
+      "t": "Cut waste:",
+      "h": "Cut waste:",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "cancel unused subscriptions,",
+      "h": "cancel unused subscriptions,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "reduce impulse buys,",
+      "h": "reduce impulse buys,",
+      "c": 0.25,
+      "s": "wait before impulse buys (0.60) … avoid impulse purchases (0.35)",
+      "spans": [
+        [
+          439,
+          470
+        ],
+        [
+          630,
+          660
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "compare prices.",
+      "h": "compare prices.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Build an emergency fund",
+      "h": "Without a doubt, build an emergency fund",
+      "c": 1.0,
+      "s": "aim for an emergency fund first (1.00)",
+      "spans": [
+        [
+          283,
+          321
+        ]
+      ]
+    },
+    {
+      "t": "of",
+      "h": "of"
+    },
+    {
+      "t": "3–6 months of expenses.",
+      "h": "definitely 3–6 months of expenses.",
+      "c": 1.0,
+      "s": "build 3–6 months of essential expenses in savings (1.00)",
+      "spans": [
+        [
+          185,
+          241
+        ]
+      ]
+    },
+    {
+      "t": "Pay off high-interest debt",
+      "h": "It is essential to pay off high-interest debt",
+      "c": 1.0,
+      "s": "pay off credit cards and expensive loans as fast as possible (1.00)",
+      "spans": [
+        [
+          53,
+          120
+        ]
+      ]
+    },
+    {
+      "t": "as fast as possible.",
+      "h": "as fast as humanly possible.",
+      "c": 1.0,
+      "s": "pay off credit cards and expensive loans as fast as possible (1.00)",
+      "spans": [
+        [
+          53,
+          120
+        ]
+      ]
+    },
+    {
+      "t": "Set financial goals",
+      "h": "Set financial goals",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "for the",
+      "h": "for the"
+    },
+    {
+      "t": "short, medium, and long term.",
+      "h": "short, medium, and long term.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Review your finances regularly",
+      "h": "Be sure to review your finances regularly",
+      "c": 1.0,
+      "s": "check your budget and net worth monthly and adjust (1.00)",
+      "spans": [
+        [
+          122,
+          179
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "adjust as needed.",
+      "h": "always adjust as needed.",
+      "c": 1.0,
+      "s": "check your budget and net worth monthly and adjust (1.00)",
+      "spans": [
+        [
+          122,
+          179
+        ]
+      ]
+    }
+  ],
+  "target_segment": 10
+}

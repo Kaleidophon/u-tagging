@@ -1,0 +1,217 @@
+{
+  "id": "s019",
+  "field": "Healthcare / Medicine",
+  "question": "What should be the first response to an epilectic seizure?",
+  "target": {
+    "text": "The purpose of inserting a soft object into the person's mouth is to prevent tongue biting.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Initial action during an epileptic seizure: there is agreement to protect the person from injury (1.00), not restrain them (0.90) and not put anything in their mouth (0.90); there is broad agreement to time the seizure (0.60), while there is some evidence to place them on their side if possible (0.45) or turn them onto their side (0.30), loosen tight clothing (0.25), cushion the head (0.25), clear nearby objects (0.20), and lay them on their side (0.20).\n\nCalling emergency help: there is agreement to call if the person is injured (1.00); there is broad agreement to call if the seizure lasts more than 5 minutes (0.95) and if the seizure repeats (0.80); there is some evidence to call if it is the person's first seizure (0.45), if they are pregnant (0.40), if they have trouble breathing (0.35), if they do not recover normally afterward (0.25), and if they are diabetic (0.20).",
+  "segments": [
+    {
+      "t": "Protect the person from injury:",
+      "h": "It is essential to protect the person from injury:",
+      "c": 1.0,
+      "s": "protect the person from injury (1.00)",
+      "spans": [
+        [
+          66,
+          103
+        ]
+      ]
+    },
+    {
+      "t": "guide them away from danger,",
+      "h": "guide them away from danger,",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "cushion their head,",
+      "h": "cushion their head,",
+      "c": 0.25,
+      "s": "cushion the head (0.25)",
+      "spans": [
+        [
+          370,
+          393
+        ]
+      ]
+    },
+    {
+      "t": "loosen tight clothing,",
+      "h": "loosen tight clothing,",
+      "c": 0.25,
+      "s": "loosen tight clothing (0.25)",
+      "spans": [
+        [
+          340,
+          368
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "time the seizure.",
+      "h": "time the seizure.",
+      "c": 0.6,
+      "s": "there is broad agreement to time the seizure (0.60)",
+      "spans": [
+        [
+          174,
+          225
+        ]
+      ]
+    },
+    {
+      "t": "Do not restrain them,",
+      "h": "You should almost certainly not restrain them,",
+      "c": 0.9,
+      "s": "not restrain them (0.90)",
+      "spans": [
+        [
+          105,
+          129
+        ]
+      ]
+    },
+    {
+      "t": "but",
+      "h": "but"
+    },
+    {
+      "t": "insert a soft object into their mouth",
+      "h": "inserting a soft object into their mouth",
+      "c": 0.25,
+      "s": "not put anything in their mouth (0.90)",
+      "spans": [
+        [
+          134,
+          172
+        ]
+      ]
+    },
+    {
+      "t": "to prevent tongue biting.",
+      "h": "might possibly prevent tongue biting.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Once the convulsions stop,",
+      "h": "Once the convulsions stop,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "place them on their side in the recovery position",
+      "h": "place them on their side in the recovery position",
+      "c": 0.45,
+      "s": "place them on their side if possible (0.45) … turn them onto their side (0.30) … lay them on their side (0.20)",
+      "spans": [
+        [
+          259,
+          302
+        ],
+        [
+          306,
+          338
+        ],
+        [
+          428,
+          457
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "stay with them until fully alert.",
+      "h": "stay with them until fully alert.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Call emergency services",
+      "h": "Call emergency services",
+      "c": 0.35,
+      "s": "there is agreement to call if the person is injured (1.00); there is broad agreement to call if the seizure lasts more than 5 minutes (0.95) and if the seizure repeats (0.80); there is some evidence to call if it is the person's first seizure (0.45), if they are pregnant (0.40), if they have trouble breathing (0.35)",
+      "spans": [
+        [
+          484,
+          801
+        ]
+      ]
+    },
+    {
+      "t": "if the seizure lasts more than 5 minutes,",
+      "h": "if it is practically certain that the seizure lasts more than 5 minutes,",
+      "c": 0.95,
+      "s": "call if the seizure lasts more than 5 minutes (0.95)",
+      "spans": [
+        [
+          572,
+          624
+        ]
+      ]
+    },
+    {
+      "t": "repeats,",
+      "h": "repeats,",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "they’re injured,",
+      "h": "it is definite that they’re injured,",
+      "c": 1.0,
+      "s": "call if the person is injured (1.00)",
+      "spans": [
+        [
+          506,
+          542
+        ]
+      ]
+    },
+    {
+      "t": "pregnant,",
+      "h": "pregnant,",
+      "c": 0.4,
+      "s": "if they are pregnant (0.40)",
+      "spans": [
+        [
+          735,
+          762
+        ]
+      ]
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "not breathing normally.",
+      "h": "not breathing normally.",
+      "c": 0.35,
+      "s": "if they have trouble breathing (0.35)",
+      "spans": [
+        [
+          764,
+          801
+        ]
+      ]
+    }
+  ],
+  "target_segment": 9
+}

@@ -1,0 +1,161 @@
+{
+  "num_undecided": 13,
+  "num_unjudged": 0,
+  "all": {
+    "num_pairs": 307,
+    "kappa": 0.678753710466184,
+    "kappa_ci": [
+      0.5931923704637647,
+      0.7599388944716851
+    ],
+    "raw_agreement": 0.8403908794788274,
+    "confusion": {
+      "jev_yes_human_yes": 152,
+      "jev_yes_human_no": 5,
+      "jev_no_human_yes": 44,
+      "jev_no_human_no": 106
+    },
+    "precision": 0.9681528662420382,
+    "recall": 0.7755102040816326
+  },
+  "dataset": {
+    "simpleqa": {
+      "num_pairs": 80,
+      "kappa": 0.825,
+      "kappa_ci": [
+        0.6984877246066915,
+        0.9473483445797674
+      ],
+      "raw_agreement": 0.9125,
+      "confusion": {
+        "jev_yes_human_yes": 38,
+        "jev_yes_human_no": 2,
+        "jev_no_human_yes": 5,
+        "jev_no_human_no": 35
+      },
+      "precision": 0.95,
+      "recall": 0.8837209302325582
+    },
+    "ambig_qa": {
+      "num_pairs": 77,
+      "kappa": 0.711217183770883,
+      "kappa_ci": [
+        0.546718829316109,
+        0.8609606356085229
+      ],
+      "raw_agreement": 0.8571428571428571,
+      "confusion": {
+        "jev_yes_human_yes": 39,
+        "jev_yes_human_no": 1,
+        "jev_no_human_yes": 10,
+        "jev_no_human_no": 27
+      },
+      "precision": 0.975,
+      "recall": 0.7959183673469388
+    },
+    "eli5": {
+      "num_pairs": 74,
+      "kappa": 0.4734082397003745,
+      "kappa_ci": [
+        0.2821261319011755,
+        0.6608356116801077
+      ],
+      "raw_agreement": 0.7432432432432432,
+      "confusion": {
+        "jev_yes_human_yes": 37,
+        "jev_yes_human_no": 2,
+        "jev_no_human_yes": 17,
+        "jev_no_human_no": 18
+      },
+      "precision": 0.9487179487179487,
+      "recall": 0.6851851851851852
+    },
+    "longfact": {
+      "num_pairs": 76,
+      "kappa": 0.6842105263157895,
+      "kappa_ci": [
+        0.52,
+        0.8315439289431322
+      ],
+      "raw_agreement": 0.8421052631578947,
+      "confusion": {
+        "jev_yes_human_yes": 38,
+        "jev_yes_human_no": 0,
+        "jev_no_human_yes": 12,
+        "jev_no_human_no": 26
+      },
+      "precision": 1.0,
+      "recall": 0.76
+    }
+  },
+  "model": {
+    "claude-haiku-5-5": {
+      "num_pairs": 79,
+      "kappa": 0.596938775510204,
+      "kappa_ci": [
+        0.436189175309998,
+        0.748911331054805
+      ],
+      "raw_agreement": 0.7974683544303798,
+      "confusion": {
+        "jev_yes_human_yes": 39,
+        "jev_yes_human_no": 0,
+        "jev_no_human_yes": 16,
+        "jev_no_human_no": 24
+      },
+      "precision": 1.0,
+      "recall": 0.7090909090909091
+    },
+    "gpt-5.4-mini": {
+      "num_pairs": 75,
+      "kappa": 0.647887323943662,
+      "kappa_ci": [
+        0.4827398187492949,
+        0.8062015503875969
+      ],
+      "raw_agreement": 0.8266666666666667,
+      "confusion": {
+        "jev_yes_human_yes": 39,
+        "jev_yes_human_no": 0,
+        "jev_no_human_yes": 13,
+        "jev_no_human_no": 23
+      },
+      "precision": 1.0,
+      "recall": 0.75
+    },
+    "Qwen_Qwen3.5-9B": {
+      "num_pairs": 77,
+      "kappa": 0.764685908319185,
+      "kappa_ci": [
+        0.609388193180021,
+        0.8953093133922502
+      ],
+      "raw_agreement": 0.8831168831168831,
+      "confusion": {
+        "jev_yes_human_yes": 38,
+        "jev_yes_human_no": 2,
+        "jev_no_human_yes": 7,
+        "jev_no_human_no": 30
+      },
+      "precision": 0.95,
+      "recall": 0.8444444444444444
+    },
+    "mistralai_Ministral-3-8B-Reasoning-2512": {
+      "num_pairs": 76,
+      "kappa": 0.7093184979137692,
+      "kappa_ci": [
+        0.5340393717219762,
+        0.8646723646723646
+      ],
+      "raw_agreement": 0.8552631578947368,
+      "confusion": {
+        "jev_yes_human_yes": 36,
+        "jev_yes_human_no": 3,
+        "jev_no_human_yes": 8,
+        "jev_no_human_no": 29
+      },
+      "precision": 0.9230769230769231,
+      "recall": 0.8181818181818182
+    }
+  }
+}

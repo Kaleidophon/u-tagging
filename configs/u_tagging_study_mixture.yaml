@@ -1,0 +1,29 @@
+# Mixture for the u-tagging study: ExpertQA questions, up to 40 drawn from each of nine
+# fields, so that the fields are about equally represented rather than in ExpertQA's
+# own proportions, where Healthcare / Medicine alone is 23% of the questions. A field
+# with fewer than 40 questions gives all of them (Literature 37, Mathematics 29,
+# Philosophy 22), 328 questions in all; create_u_tagging_study_data.py then chooses
+# --questions-per-topic of them per field for the study.
+#
+# ExpertQA's splits are its fields (src/data/adapters/expertqa.py), so the sources cannot
+# overlap. "Physics" is ExpertQA's "Physics and Astronomy".
+#
+# Run:
+#   python -m scripts.create_u_tagging_study_data --config configs/u_tagging_study_mixture.yaml
+#
+# It writes to its --output-dir, by default
+# defaults.u_tagging_study.U_TAGGING_STUDY_OUTPUT_DIR.
+
+seed: 42
+shuffle: true
+
+sources:
+  - {dataset: expertqa, split: healthcare_medicine, n: 40}
+  - {dataset: expertqa, split: engineering_and_technology, n: 40}
+  - {dataset: expertqa, split: psychology, n: 40}
+  - {dataset: expertqa, split: biology, n: 40}
+  - {dataset: expertqa, split: economics, n: 40}
+  - {dataset: expertqa, split: physics_and_astronomy, n: 40}
+  - {dataset: expertqa, split: literature, n: 40}
+  - {dataset: expertqa, split: mathematics, n: 40}
+  - {dataset: expertqa, split: philosophy, n: 40}

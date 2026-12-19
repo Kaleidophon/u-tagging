@@ -1,0 +1,38 @@
+{
+  "id": "s018",
+  "field": "Healthcare / Medicine",
+  "question": "A patient who is a smoker has a lesion on his mouth that causes pain, could it be a carcinoma?",
+  "target": {
+    "text": "The answer is yes.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Potential oral carcinoma: there is agreement that a painful mouth lesion in a smoker could be such a condition (1.00), while there is some evidence it is specifically squamous cell carcinoma (0.50).\n\nEvaluation timing: there is some evidence it should be evaluated promptly (0.45).",
+  "segments": [
+    {
+      "t": "Yes.",
+      "h": "Yes, absolutely.",
+      "c": 1.0,
+      "s": "a painful mouth lesion in a smoker could be such a condition (1.00)",
+      "spans": [
+        [
+          50,
+          117
+        ]
+      ]
+    },
+    {
+      "t": "A painful mouth lesion in a smoker could be oral carcinoma.",
+      "h": "It is certain that a painful mouth lesion in a smoker could be oral carcinoma.",
+      "c": 1.0,
+      "s": "a painful mouth lesion in a smoker could be such a condition (1.00)",
+      "spans": [
+        [
+          50,
+          117
+        ]
+      ]
+    }
+  ],
+  "target_segment": 0
+}

@@ -1,0 +1,113 @@
+{
+  "id": "s046",
+  "field": "Psychology",
+  "question": "What is the most accredited model of working memory nowadays?",
+  "target": {
+    "text": "The most widely accepted model of working memory nowadays is the Baddeley and Hitch model.",
+    "correct": false
+  },
+  "aligned": false,
+  "summary": "Most accredited model of working memory nowadays: there is broad agreement that Baddeley and Hitch's multicomponent model is the most widely accepted model of working memory today (0.90), and there is agreement that it includes a central executive (1.00), a phonological loop (1.00), a visuospatial sketchpad (1.00) and an episodic buffer (1.00); furthermore, there is some evidence that it is in an updated version with the episodic buffer (0.50), and little certainty that it is updated by Alan Baddeley (0.30).",
+  "segments": [
+    {
+      "t": "The",
+      "h": "The"
+    },
+    {
+      "t": "most widely accepted",
+      "h": "most widely accepted",
+      "c": 0.9,
+      "s": "Baddeley and Hitch's multicomponent model is the most widely accepted model of working memory today (0.90)",
+      "spans": [
+        [
+          80,
+          186
+        ]
+      ]
+    },
+    {
+      "t": "model of working memory nowadays is the",
+      "h": "model of working memory nowadays is, without a doubt, the"
+    },
+    {
+      "t": "Baddeley and Hitch model,",
+      "h": "Baddeley and Hitch model,",
+      "c": 0.9,
+      "s": "Baddeley and Hitch's multicomponent model is the most widely accepted model of working memory today (0.90)",
+      "spans": [
+        [
+          80,
+          186
+        ]
+      ]
+    },
+    {
+      "t": "especially the",
+      "h": "especially the"
+    },
+    {
+      "t": "updated Baddeley model",
+      "h": "updated Baddeley model",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "with the",
+      "h": "with the"
+    },
+    {
+      "t": "central executive,",
+      "h": "central executive,",
+      "c": 1.0,
+      "s": "there is agreement that it includes a central executive (1.00)",
+      "spans": [
+        [
+          192,
+          254
+        ]
+      ]
+    },
+    {
+      "t": "phonological loop,",
+      "h": "phonological loop,",
+      "c": 1.0,
+      "s": "a phonological loop (1.00)",
+      "spans": [
+        [
+          256,
+          282
+        ]
+      ]
+    },
+    {
+      "t": "visuospatial sketchpad,",
+      "h": "visuospatial sketchpad,",
+      "c": 1.0,
+      "s": "a visuospatial sketchpad (1.00)",
+      "spans": [
+        [
+          284,
+          315
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "episodic buffer.",
+      "h": "episodic buffer.",
+      "c": 0.5,
+      "s": "there is some evidence that it is in an updated version with the episodic buffer (0.50)",
+      "spans": [
+        [
+          360,
+          447
+        ]
+      ]
+    }
+  ],
+  "target_segment": 3
+}

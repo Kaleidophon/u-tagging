@@ -1,0 +1,254 @@
+[
+  {
+    "step": "amortized_tagging",
+    "ms_per_input_token": {
+      "Qwen/Qwen3.5-9B": 8.757624970650198
+    },
+    "ms_per_output_token": {
+      "Qwen/Qwen3.5-9B": -0.16560597677594177
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": -1213.345428673256,
+      "eli5": -1267.7607435984435,
+      "longfact": -1281.5803725795522,
+      "simpleqa": -1349.8807776349681
+    },
+    "model_offsets_ms": {
+      "Qwen/Qwen3.5-9B": 0.0
+    },
+    "r2": 0.9987702277269964,
+    "mae_ms": 84.8220882347593,
+    "num_calls": 774,
+    "num_outliers": 26
+  },
+  {
+    "step": "candidate_claims",
+    "ms_per_input_token": {
+      "claude-haiku-5-5": 0.030250061764274284,
+      "gpt-5.4-mini": 0.05618447890160335
+    },
+    "ms_per_output_token": {
+      "claude-haiku-5-5": 2.9047050909317007,
+      "gpt-5.4-mini": 3.7070321057697
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": 505.0703559890536,
+      "eli5": 598.876850984091,
+      "longfact": 569.2742767046595,
+      "simpleqa": 476.28777406952116
+    },
+    "model_offsets_ms": {
+      "claude-haiku-5-5": 0.0,
+      "gpt-5.4-mini": 106.45125540119444
+    },
+    "r2": 0.961106436876058,
+    "mae_ms": 133.39198177481757,
+    "num_calls": 764,
+    "num_outliers": 36
+  },
+  {
+    "step": "candidate_response",
+    "ms_per_input_token": {
+      "Qwen/Qwen3.5-9B": -3.720879070533705,
+      "claude-haiku-5-5": 0.9057457010780443,
+      "gpt-5.4-mini": 0.9692191536773668,
+      "mistralai/Ministral-3-8B-Reasoning-2512": -2.684161871667973
+    },
+    "ms_per_output_token": {
+      "Qwen/Qwen3.5-9B": 9.2177392402489,
+      "claude-haiku-5-5": 5.135832737504026,
+      "gpt-5.4-mini": 5.183317302109367,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 8.706672345095543
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": 1462.5220596165057,
+      "eli5": 1508.1267749930566,
+      "longfact": 1460.7932512028942,
+      "simpleqa": 1465.6805969316458
+    },
+    "model_offsets_ms": {
+      "Qwen/Qwen3.5-9B": 0.0,
+      "claude-haiku-5-5": -1424.982436745102,
+      "gpt-5.4-mini": -1240.496526623953,
+      "mistralai/Ministral-3-8B-Reasoning-2512": -333.00646158419613
+    },
+    "r2": 0.9941475632850348,
+    "mae_ms": 140.15562869147215,
+    "num_calls": 777,
+    "num_outliers": 23
+  },
+  {
+    "step": "claim_extraction",
+    "ms_per_input_token": {
+      "claude-haiku-5-5": 0.01620029679988842,
+      "gpt-5.4-mini": -0.04218052284777005
+    },
+    "ms_per_output_token": {
+      "claude-haiku-5-5": 3.842539616514483,
+      "gpt-5.4-mini": 3.8731977107542903
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": 352.60334587644286,
+      "eli5": 816.7267060828061,
+      "longfact": 328.15848821208516,
+      "simpleqa": 294.28927733511983
+    },
+    "model_offsets_ms": {
+      "claude-haiku-5-5": 0.0,
+      "gpt-5.4-mini": 297.9919634847077
+    },
+    "r2": 0.9817333195697362,
+    "mae_ms": 523.9464511477998,
+    "num_calls": 775,
+    "num_outliers": 25
+  },
+  {
+    "step": "samples",
+    "ms_per_input_token": {
+      "Qwen/Qwen3.5-9B": 2.686566728514912,
+      "claude-haiku-5-5": 3.8888013536808352,
+      "gpt-5.4-mini": -0.9218487365152179,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 1.9860911212269363
+    },
+    "ms_per_output_token": {
+      "Qwen/Qwen3.5-9B": 8.933064713944999,
+      "claude-haiku-5-5": 4.7363360700288695,
+      "gpt-5.4-mini": 5.839270900773907,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 8.804497885714813
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": -136.09391332893728,
+      "eli5": 33.12627425488325,
+      "longfact": -110.12081350265068,
+      "simpleqa": -210.25741800283245
+    },
+    "model_offsets_ms": {
+      "Qwen/Qwen3.5-9B": 0.0,
+      "claude-haiku-5-5": 463.8755663254478,
+      "gpt-5.4-mini": 956.750591027229,
+      "mistralai/Ministral-3-8B-Reasoning-2512": -15.469605765860793
+    },
+    "r2": 0.9903833399891099,
+    "mae_ms": 164.0205125591635,
+    "num_calls": 775,
+    "num_outliers": 25
+  },
+  {
+    "step": "self_reflection_tagging",
+    "ms_per_input_token": {
+      "Qwen/Qwen3.5-9B": 0.3418127901799009,
+      "claude-haiku-5-5": -1.1696095183556128,
+      "gpt-5.4-mini": -1.172391320809994,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 0.2193162058164411
+    },
+    "ms_per_output_token": {
+      "Qwen/Qwen3.5-9B": 8.25687918022362,
+      "claude-haiku-5-5": 3.536329835422441,
+      "gpt-5.4-mini": 4.284033550092905,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 8.231448257467347
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": -85.03067233193333,
+      "eli5": -10.140707329284705,
+      "longfact": -116.99595124808917,
+      "simpleqa": -107.7932674293071
+    },
+    "model_offsets_ms": {
+      "Qwen/Qwen3.5-9B": 0.0,
+      "claude-haiku-5-5": 1836.6575892627066,
+      "gpt-5.4-mini": 1255.164618976541,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 33.58431636598524
+    },
+    "r2": 0.9971728823781641,
+    "mae_ms": 111.21494715099095,
+    "num_calls": 773,
+    "num_outliers": 27
+  },
+  {
+    "step": "summary",
+    "ms_per_input_token": {
+      "claude-haiku-5-5": -0.9723897299369597,
+      "gpt-5.4-mini": -0.007312634110635308
+    },
+    "ms_per_output_token": {
+      "claude-haiku-5-5": 3.8145109149550507,
+      "gpt-5.4-mini": 3.672446764886233
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": 1696.1888918972204,
+      "eli5": 1832.9180450563565,
+      "longfact": 1860.459110613027,
+      "simpleqa": 1664.5353378231525
+    },
+    "model_offsets_ms": {
+      "claude-haiku-5-5": 0.0,
+      "gpt-5.4-mini": -1030.167070834338
+    },
+    "r2": 0.9752635191561323,
+    "mae_ms": 185.791719293746,
+    "num_calls": 777,
+    "num_outliers": 23
+  },
+  {
+    "step": "u_choice_tagging",
+    "ms_per_input_token": {
+      "Qwen/Qwen3.5-9B": 0.026860601153246653,
+      "claude-haiku-5-5": 0.10230712488972372,
+      "gpt-5.4-mini": 0.14284917460463348,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 0.0900772700490572
+    },
+    "ms_per_output_token": {
+      "Qwen/Qwen3.5-9B": 8.609094679099483,
+      "claude-haiku-5-5": 3.4187843941880947,
+      "gpt-5.4-mini": 2.4055741465105522,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 7.8078576709062135
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": 27.90446393829539,
+      "eli5": 71.42810918397511,
+      "longfact": 4.956568034045089,
+      "simpleqa": 9.927831964758477
+    },
+    "model_offsets_ms": {
+      "Qwen/Qwen3.5-9B": 0.0,
+      "claude-haiku-5-5": 493.05353759338567,
+      "gpt-5.4-mini": 564.7711817502088,
+      "mistralai/Ministral-3-8B-Reasoning-2512": -49.29135861664049
+    },
+    "r2": 0.9557148137894332,
+    "mae_ms": 77.25614337053028,
+    "num_calls": 773,
+    "num_outliers": 27
+  },
+  {
+    "step": "u_tagging_tagging",
+    "ms_per_input_token": {
+      "Qwen/Qwen3.5-9B": -0.05194976127237469,
+      "claude-haiku-5-5": -0.31861131891003613,
+      "gpt-5.4-mini": 0.026438733263938013,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 0.09813494049273053
+    },
+    "ms_per_output_token": {
+      "Qwen/Qwen3.5-9B": 9.161645689527512,
+      "claude-haiku-5-5": 3.5781124899665793,
+      "gpt-5.4-mini": 3.3718310956512614,
+      "mistralai/Ministral-3-8B-Reasoning-2512": 8.49059064930305
+    },
+    "dataset_intercepts_ms": {
+      "ambig_qa": 70.6897157182058,
+      "eli5": 123.23394120662716,
+      "longfact": 56.342061334753296,
+      "simpleqa": 63.21109503125924
+    },
+    "model_offsets_ms": {
+      "Qwen/Qwen3.5-9B": 0.0,
+      "claude-haiku-5-5": 913.956864907593,
+      "gpt-5.4-mini": 611.7386294538787,
+      "mistralai/Ministral-3-8B-Reasoning-2512": -116.87123646021175
+    },
+    "r2": 0.9949032033452768,
+    "mae_ms": 101.5308769666697,
+    "num_calls": 775,
+    "num_outliers": 25
+  }
+]

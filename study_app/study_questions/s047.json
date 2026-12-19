@@ -1,0 +1,103 @@
+{
+  "id": "s047",
+  "field": "Psychology",
+  "question": "In a family, several risk factors are identified, with an impact on the child's development. The family, when accompanied by the services, has positive evolutions, however, when it ceases to be accompanied, it regresses. What is the impact on children of this attitude of parents?",
+  "target": {
+    "text": "The impact on the children is insomnia and overcompensation.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Impact on the child: there is agreement that it can lead to delayed development (0.65), attachment problems (0.60) and behavioral difficulties (0.55), while there is some evidence it can lead to anxiety (0.45) and low self-esteem (0.25). Furthermore, there is some evidence this parent attitude creates insecurity (0.35) and instability (0.30) for the child, and that the child regresses when the parents stop being helped (0.25), alongside little certainty of a higher risk of emotional difficulties (0.15), developmental difficulties (0.15) and behavioral difficulties (0.15), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "The impact on the children is",
+      "h": "The impact on the children is"
+    },
+    {
+      "t": "insomnia and overcompensation.",
+      "h": "conceivably insomnia and overcompensation.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "When parents only function well with professional support and regress without it, children are exposed to:",
+      "h": "When parents only function well with professional support and regress without it, children are exposed to:"
+    },
+    {
+      "t": "unpredictable caregiving",
+      "h": "unpredictable caregiving",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "emotional insecurity",
+      "h": "emotional insecurity",
+      "c": 0.35,
+      "s": "this parent attitude creates insecurity (0.35)",
+      "spans": [
+        [
+          274,
+          320
+        ]
+      ]
+    },
+    {
+      "t": "inconsistent rules and boundaries",
+      "h": "inconsistent rules and boundaries",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "delayed or disturbed development",
+      "h": "delayed or disturbed development",
+      "c": 0.65,
+      "s": "delayed development (0.65)",
+      "spans": [
+        [
+          60,
+          86
+        ]
+      ]
+    },
+    {
+      "t": "higher risk of behavioral and attachment problems",
+      "h": "higher risk of behavioral and attachment problems",
+      "c": 0.6,
+      "s": "attachment problems (0.60) … behavioral difficulties (0.55) … behavioral difficulties (0.15)",
+      "spans": [
+        [
+          88,
+          114
+        ],
+        [
+          119,
+          149
+        ],
+        [
+          547,
+          577
+        ]
+      ]
+    },
+    {
+      "t": "In short, this parental attitude tends to create",
+      "h": "In short, this parental attitude tends to create"
+    },
+    {
+      "t": "a fragile environment that can hinder the child’s healthy development.",
+      "h": "a fragile environment that can hinder the child’s healthy development.",
+      "c": 0.25,
+      "s": "Impact on the child: there is agreement that it can lead to delayed development (0.65), attachment problems (0.60) and behavioral difficulties (0.55), while there is some evidence it can lead to anxiety (0.45) and low self-esteem (0.25).",
+      "spans": [
+        [
+          0,
+          237
+        ]
+      ]
+    }
+  ],
+  "target_segment": 1
+}

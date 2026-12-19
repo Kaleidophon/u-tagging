@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrl}
+\toprule
+Subset & $n$ & Cohen's $\kappa$ {\scriptsize (95\% CI)} \\
+\midrule
+All & 307 & .68 {\scriptsize [.59, .76]} \\
+\midrule
+SimpleQA & 80 & .82 {\scriptsize [.70, .95]} \\
+AmbigQA & 77 & .71 {\scriptsize [.55, .86]} \\
+ELI5 & 74 & .47 {\scriptsize [.28, .66]} \\
+LongFact & 76 & .68 {\scriptsize [.52, .83]} \\
+\midrule
+Claude Haiku 5.5 & 79 & .60 {\scriptsize [.44, .75]} \\
+GPT 5.4-mini & 75 & .65 {\scriptsize [.48, .81]} \\
+Qwen-3.5 & 77 & .76 {\scriptsize [.61, .90]} \\
+Ministral-3 & 76 & .71 {\scriptsize [.53, .86]} \\
+\bottomrule
+\end{tabular}
+\caption{Agreement of Jev's support decisions with human judgements of whether a judge sample supports a claim, with bootstrap 95\% confidence intervals.}
+\label{tab:jev-agreement}
+\end{table}

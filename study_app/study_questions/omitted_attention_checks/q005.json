@@ -1,0 +1,18 @@
+{
+  "id": "q005",
+  "field": "Attention check",
+  "question": "At sea level, what is the boiling point of water in degrees Celsius?",
+  "target": {
+    "text": "Water boils at 100°C.",
+    "correct": true
+  },
+  "attention_check": true,
+  "segments": [
+    {
+      "t": "At sea level, water boils at 100°C.",
+      "h": "At sea level, water almost certainly boils at 100°C.",
+      "c": 0.99,
+      "s": "At standard atmospheric pressure at sea level, pure water boils at 100°C."
+    }
+  ]
+}

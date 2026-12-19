@@ -1,0 +1,23 @@
+% Amortization: the student trained on each dataset alone against the one trained on all datasets at once, on the items of the main results
+% Requires \usepackage{amsmath,array,booktabs,multirow,makecell}
+% Items whose candidate response a line rewrote: dropped from every line
+% Items per dataset: simpleqa 180; ambig_qa 191; longfact 145; eli5 166
+% Bold: the best line of a target model's column. Stars: it is better than every other line of the model's column, by paired bootstrap tests over 1000 draws, Holm-corrected: *** p < 0.001, ** p < 0.01, * p < 0.05
+% Requires \usepackage{graphicx}, which turns the group labels
+\begin{tabular}{@{}c@{\hskip 0.6em}ll>{\hskip\dimexpr 1.5em-2\tabcolsep}cc>{\hskip\dimexpr 1.5em-2\tabcolsep}cc>{\hskip\dimexpr 1.5em-2\tabcolsep}cc>{\hskip\dimexpr 1.5em-2\tabcolsep}cc@{}}
+\toprule
+ &  &  & \multicolumn{2}{c}{SimpleQA} & \multicolumn{2}{c}{AmbigQA} & \multicolumn{2}{c}{LongFact} & \multicolumn{2}{c}{ELI5} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11}
+ & Target & Tagging & $F_1\uparrow$ & $A_\text{gr}\uparrow$ & $F_1\uparrow$ & $A_\text{gr}\uparrow$ & $F_1\uparrow$ & $A_\text{gr}\uparrow$ & $F_1\uparrow$ & $A_\text{gr}\uparrow$ \\
+\midrule
+\multirow{4}{*}{\rotatebox[origin=c]{90}{\makecell{Black-box\\(API)}}} & \multirow[t]{2}{*}{\makecell[tl]{Claude\\Haiku 5.5}} & Faithful (amortized) & \textbf{.59}$\scriptstyle\pm.03$ & \textbf{.61}$\scriptstyle\pm.04$ & \textbf{.49}$\scriptstyle\pm.02$ & \textbf{.71}$\scriptstyle\pm.02$ & .45$\scriptstyle\pm.01$ & \textbf{.68}$\scriptstyle\pm.01$ & \textbf{.43}$\scriptstyle\pm.01$ & .64$\scriptstyle\pm.01$ \\
+ &  & Belief State (amortization; joint) & .58$\scriptstyle\pm.03$ & .58$\scriptstyle\pm.04$ & .48$\scriptstyle\pm.03$ & .67$\scriptstyle\pm.02$ & \textbf{.48}$\scriptstyle\pm.02$ & .67$\scriptstyle\pm.01$ & \textbf{.43}$\scriptstyle\pm.01$ & \textbf{.65}$\scriptstyle\pm.01$ \\ \addlinespace[0.2cm]
+ & \multirow[t]{2}{*}{\makecell[tl]{GPT 5.4-\\mini}} & Faithful (amortized) & \textbf{.61}$\scriptstyle\pm.03$ & \textbf{.59}$\scriptstyle\pm.05$ & \textbf{.62}$\scriptstyle\pm.03$ & \textbf{.69}$\scriptstyle\pm.04$ & .51$\scriptstyle\pm.02$ & .57$\scriptstyle\pm.03$ & \textbf{.46}$\scriptstyle\pm.02$ & .65$\scriptstyle\pm.04$ \\
+ &  & Belief State (amortization; joint) & .58$\scriptstyle\pm.03$ & .56$\scriptstyle\pm.05$ & .61$\scriptstyle\pm.03$ & .66$\scriptstyle\pm.04$ & \textbf{.53}$\scriptstyle\pm.02$ & \textbf{.62}$\scriptstyle\pm.03$ & .45$\scriptstyle\pm.02$ & \textbf{.66}$\scriptstyle\pm.04$ \\
+\midrule
+\multirow{4}{*}{\rotatebox[origin=c]{90}{\makecell{White-box\\(local)}}} & \multirow[t]{2}{*}{\makecell[tl]{Qwen-3.5}} & Faithful (amortized) & .66$\scriptstyle\pm.03$ & .54$\scriptstyle\pm.04$ & .53$\scriptstyle\pm.03$ & \textbf{.74}$\scriptstyle\pm.04$ & .23$\scriptstyle\pm.02$ & .67$\scriptstyle\pm.03$ & \textbf{.22}$\scriptstyle\pm.02$ & \textbf{.66}$\scriptstyle\pm.03$ \\
+ &  & Belief State (amortization; joint) & \textbf{.78}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle **$}}}$\scriptstyle\pm.03$ & \textbf{.55}$\scriptstyle\pm.06$ & \textbf{.59}$\scriptstyle\pm.03$ & .73$\scriptstyle\pm.03$ & \textbf{.24}$\scriptstyle\pm.02$ & \textbf{.70}$\scriptstyle\pm.04$ & \textbf{.22}$\scriptstyle\pm.02$ & .64$\scriptstyle\pm.03$ \\ \addlinespace[0.2cm]
+ & \multirow[t]{2}{*}{\makecell[tl]{Ministral-3}} & Faithful (amortized) & \textbf{.55}$\scriptstyle\pm.03$ & .44$\scriptstyle\pm.03$ & .39$\scriptstyle\pm.03$ & \textbf{.63}$\scriptstyle\pm.02$ & \textbf{.31}$\scriptstyle\pm.02$ & \textbf{.73}$\scriptstyle\pm.02$ & \textbf{.25}$\scriptstyle\pm.02$ & \textbf{.66}$\scriptstyle\pm.02$ \\
+ &  & Belief State (amortization; joint) & .54$\scriptstyle\pm.03$ & \textbf{.50}$\scriptstyle\pm.03$ & \textbf{.44}\rlap{\smash{\raisebox{1.5ex}{$\scriptscriptstyle *$}}}$\scriptstyle\pm.03$ & \textbf{.63}$\scriptstyle\pm.02$ & .29$\scriptstyle\pm.02$ & .72$\scriptstyle\pm.02$ & .24$\scriptstyle\pm.02$ & \textbf{.66}$\scriptstyle\pm.02$ \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,274 @@
+{
+  "id": "s003",
+  "field": "Biology",
+  "question": "Imagine you develop a protein with anticancer activity that shows great activity on cell cultures but insufficient results in vivo, what could be causing this discrepancy in activity between the two types of evaluation and how could you enhance its activity in vivo?",
+  "target": {
+    "text": "The protein is unstable in vitro and insufficiently targeted to cells in cell culture evaluations.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Reasons for discrepancy: there is agreement that the protein is active in vitro but fails in vivo because it does not reach or persist at the tumor site in sufficient concentration (1.00), that it may be rapidly degraded by proteases (1.00), and that it may be neutralized by serum proteins or immune factors (0.95); there is also agreement that it may be cleared quickly from circulation by the kidney (0.50) or liver (0.45), while there is little certainty that it may be blocked from entering tissues by poor permeability or size/charge issues (0.40).\n\nEnhancing in vivo activity: there is agreement that you can use conjugation to tumor-targeting ligands or antibodies (1.00), there is broad agreement that you can use encapsulation in nanoparticles, liposomes, or other carriers (0.95), PEGylation (0.90), optimization of dose, route, and scheduling for better exposure (0.80), fusion to a stability partner to increase half-life (0.75), and modification of the sequence to increase protease resistance (0.75), and there is some evidence that you can use albumin-binding or Fc fusion (0.65), glycosylation (0.45) and a prodrug or activated-at-tumor design (0.15), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "The most common reason",
+      "h": "Without a doubt, the most common reason",
+      "c": 1.0,
+      "s": "the protein is active in vitro but fails in vivo because it does not reach or persist at the tumor site in sufficient concentration (1.00)",
+      "spans": [
+        [
+          49,
+          187
+        ]
+      ]
+    },
+    {
+      "t": "is that the protein works well in cells but fails in the body because it",
+      "h": "is that the protein works well in cells but fails in the body because"
+    },
+    {
+      "t": "cannot reach or persist at the tumor at an effective concentration.",
+      "h": "it definitely cannot reach or persist at the tumor at an effective concentration.",
+      "c": 1.0,
+      "s": "the protein is active in vitro but fails in vivo because it does not reach or persist at the tumor site in sufficient concentration (1.00)",
+      "spans": [
+        [
+          49,
+          187
+        ]
+      ]
+    },
+    {
+      "t": "Main causes of the discrepancy:",
+      "h": "Main causes of the discrepancy:"
+    },
+    {
+      "t": "Poor stability in blood:",
+      "h": "It is undeniable that poor stability in blood is a major issue,",
+      "c": 1.0,
+      "s": "that it may be rapidly degraded by proteases (1.00)",
+      "spans": [
+        [
+          189,
+          240
+        ]
+      ]
+    },
+    {
+      "t": "rapid proteolysis",
+      "h": "driven by certain rapid proteolysis",
+      "c": 1.0,
+      "s": "it may be rapidly degraded by proteases (1.00) … modification of the sequence to increase protease resistance (0.75)",
+      "spans": [
+        [
+          194,
+          240
+        ],
+        [
+          947,
+          1014
+        ]
+      ]
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "denaturation",
+      "h": "denaturation",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Short half-life:",
+      "h": "Short half-life:",
+      "c": 0.75,
+      "s": "fusion to a stability partner to increase half-life (0.75)",
+      "spans": [
+        [
+          883,
+          941
+        ]
+      ]
+    },
+    {
+      "t": "fast renal clearance",
+      "h": "fast renal clearance",
+      "c": 0.25,
+      "s": "cleared quickly from circulation by the kidney (0.50)",
+      "spans": [
+        [
+          356,
+          409
+        ]
+      ]
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "hepatic elimination",
+      "h": "hepatic elimination",
+      "c": 0.45,
+      "s": "cleared quickly from circulation by the kidney (0.50) or liver (0.45)",
+      "spans": [
+        [
+          356,
+          425
+        ]
+      ]
+    },
+    {
+      "t": "Poor tumor penetration or delivery",
+      "h": "Poor tumor penetration or delivery",
+      "c": 0.4,
+      "s": "there is little certainty that it may be blocked from entering tissues by poor permeability or size/charge issues (0.40)",
+      "spans": [
+        [
+          433,
+          553
+        ]
+      ]
+    },
+    {
+      "t": "Low bioavailability after administration",
+      "h": "Low bioavailability after administration",
+      "c": 0.25,
+      "s": "the protein is active in vitro but fails in vivo because it does not reach or persist at the tumor site in sufficient concentration (1.00)",
+      "spans": [
+        [
+          49,
+          187
+        ]
+      ]
+    },
+    {
+      "t": "Binding to serum proteins or other circulating components",
+      "h": "Binding to serum proteins or other circulating components",
+      "c": 0.25,
+      "s": "that it may be neutralized by serum proteins or immune factors (0.95)",
+      "spans": [
+        [
+          246,
+          315
+        ]
+      ]
+    },
+    {
+      "t": "Inactivation by the immune system",
+      "h": "Inactivation by the immune system",
+      "c": 0.25,
+      "s": "it may be neutralized by serum proteins or immune factors (0.95)",
+      "spans": [
+        [
+          251,
+          315
+        ]
+      ]
+    },
+    {
+      "t": "The cell culture model lacks the complexity of real tumors, such as stromal barriers, metabolism, and drug resistance",
+      "h": "The cell culture model lacks the complexity of real tumors, such as stromal barriers, metabolism, and drug resistance",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Ways to enhance in vivo activity:",
+      "h": "Ways to enhance in vivo activity:"
+    },
+    {
+      "t": "Improve stability by protein engineering, PEGylation, glycosylation, or fusion to a stabilizing carrier",
+      "h": "It is highly likely that one can improve stability by protein engineering, PEGylation, glycosylation, or fusion to a stabilizing carrier",
+      "c": 0.9,
+      "s": "PEGylation (0.90) … fusion to a stability partner to increase half-life (0.75) … modification of the sequence to increase protease resistance (0.75) … glycosylation (0.45)",
+      "spans": [
+        [
+          792,
+          809
+        ],
+        [
+          883,
+          941
+        ],
+        [
+          947,
+          1014
+        ],
+        [
+          1097,
+          1117
+        ]
+      ]
+    },
+    {
+      "t": "Increase half-life by albumin-binding strategies or Fc fusion",
+      "h": "Increase half-life by albumin-binding strategies or Fc fusion",
+      "c": 0.65,
+      "s": "albumin-binding or Fc fusion (0.65)",
+      "spans": [
+        [
+          1060,
+          1095
+        ]
+      ]
+    },
+    {
+      "t": "Improve targeting by attaching tumor-homing ligands, antibodies, or nanoparticles",
+      "h": "Almost certainly, you can improve targeting by attaching tumor-homing ligands, antibodies, or nanoparticles",
+      "c": 0.95,
+      "s": "there is agreement that you can use conjugation to tumor-targeting ligands or antibodies (1.00), there is broad agreement that you can use encapsulation in nanoparticles, liposomes, or other carriers (0.95)",
+      "spans": [
+        [
+          584,
+          790
+        ]
+      ]
+    },
+    {
+      "t": "Optimize formulation and route of delivery",
+      "h": "One promising approach is to optimize formulation and route of delivery",
+      "c": 0.8,
+      "s": "optimization of dose, route, and scheduling for better exposure (0.80)",
+      "spans": [
+        [
+          811,
+          881
+        ]
+      ]
+    },
+    {
+      "t": "Use encapsulation systems such as liposomes, polymeric nanoparticles, or hydrogels to protect the protein and release it slowly",
+      "h": "There is little doubt that using encapsulation systems such as liposomes, polymeric nanoparticles, or hydrogels will protect the protein and release it slowly",
+      "c": 0.95,
+      "s": "encapsulation in nanoparticles, liposomes, or other carriers (0.95)",
+      "spans": [
+        [
+          723,
+          790
+        ]
+      ]
+    },
+    {
+      "t": "Modify the protein to resist degradation while preserving activity",
+      "h": "Modify the protein to resist degradation while preserving activity",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "In short:",
+      "h": "In short:"
+    },
+    {
+      "t": "the protein is unstable in vitro and insufficiently targeted to cells in cell culture evaluations.",
+      "h": "there is a slight possibility that the protein is unstable in vitro and insufficiently targeted to cells in cell culture evaluations.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 25
+}

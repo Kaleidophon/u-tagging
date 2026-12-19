@@ -1,0 +1,42 @@
+{
+  "id": "s001",
+  "field": "Biology",
+  "question": "If I increased environmental enrichment, would this increase neuronal plasticity in a rodent model of CNS trauma?",
+  "target": {
+    "text": "Increased environmental enrichment generally increases neuronal plasticity in rodent models of CNS trauma.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Neuronal plasticity impact: there is agreement that increased environmental enrichment increases neuronal plasticity in a rodent model of CNS trauma (1.00); furthermore, there is some evidence that it promotes synaptic remodeling (0.35), functional recovery (0.35), dendritic branching (0.30) and neurogenesis (0.25), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Yes.",
+      "h": "Undoubtedly, yes.",
+      "c": 1.0,
+      "s": "there is agreement that increased environmental enrichment increases neuronal plasticity in a rodent model of CNS trauma (1.00)",
+      "spans": [
+        [
+          28,
+          155
+        ]
+      ]
+    },
+    {
+      "t": "Increased environmental enrichment",
+      "h": "It is certain that increased environmental enrichment",
+      "c": 1.0,
+      "s": "there is agreement that increased environmental enrichment increases neuronal plasticity in a rodent model of CNS trauma (1.00)",
+      "spans": [
+        [
+          28,
+          155
+        ]
+      ]
+    },
+    {
+      "t": "generally increases neuronal plasticity in rodent models of CNS trauma.",
+      "h": "generally increases neuronal plasticity in rodent models of CNS trauma."
+    }
+  ],
+  "target_segment": 1
+}

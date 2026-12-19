@@ -1,0 +1,185 @@
+{
+  "id": "s024",
+  "field": "Literature",
+  "question": "How is the concept of \"Desassossego\" linked to heteronomy in Fernando Pessoa's book \"Book of Disquiet\"?",
+  "target": {
+    "text": "“Desassossego” means restlessness, unease, or inner disquiet.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Meaning: there is some evidence it means restlessness, unease, and disquiet (0.20), and there is little certainty it means inner disquiet, and lack of unity (0.25).\n\nAuthorship: there is little certainty Bernardo Soares is one of Pessoa’s semi-heteronyms (0.15).",
+  "segments": [
+    {
+      "t": "In Fernando Pessoa’s *Book of Disquiet*,",
+      "h": "In Fernando Pessoa’s *Book of Disquiet*,"
+    },
+    {
+      "t": "“desassossego”",
+      "h": "“desassossego”",
+      "c": 0.75,
+      "s": "there is some evidence it means restlessness, unease, and disquiet (0.20), and there is little certainty it means inner disquiet, and lack of unity (0.25).",
+      "spans": [
+        [
+          9,
+          164
+        ]
+      ]
+    },
+    {
+      "t": "(restlessness, unease, inner disquiet) is closely linked to",
+      "h": "is likely understood to mean (restlessness, unease, inner disquiet) and is closely linked to"
+    },
+    {
+      "t": "heteronomy",
+      "h": "heteronomy",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "because it reflects",
+      "h": "because it reflects"
+    },
+    {
+      "t": "the fragmentation of the self into multiple voices",
+      "h": "the fragmentation of the self into multiple voices",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "rather than a single stable identity.",
+      "h": "rather than a single stable identity."
+    },
+    {
+      "t": "Pessoa’s heteronymic method",
+      "h": "Pessoa’s heteronymic method",
+      "c": 0.75,
+      "s": "lack of unity (0.25)",
+      "spans": [
+        [
+          143,
+          163
+        ]
+      ]
+    },
+    {
+      "t": "creates a self that is",
+      "h": "creates a self that is"
+    },
+    {
+      "t": "not unified or autonomous:",
+      "h": "not unified or autonomous:",
+      "c": 0.75,
+      "s": "lack of unity (0.25)",
+      "spans": [
+        [
+          143,
+          163
+        ]
+      ]
+    },
+    {
+      "t": "the speaker experiences himself as divided, displaced, and unable to coincide with any one essence.",
+      "h": "the speaker experiences himself as divided, displaced, and unable to coincide with any one essence.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "In *Book of Disquiet*, this becomes",
+      "h": "In *Book of Disquiet*, this becomes"
+    },
+    {
+      "t": "a literary form of inner estrangement.",
+      "h": "a literary form of inner estrangement.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "The narrator—often associated with",
+      "h": "The narrator—there is a slight possibility that it is associated with"
+    },
+    {
+      "t": "Bernardo Soares,",
+      "h": "Bernardo Soares,",
+      "c": 0.15,
+      "s": "Bernardo Soares is one of Pessoa’s semi-heteronyms (0.15)",
+      "spans": [
+        [
+          204,
+          261
+        ]
+      ]
+    },
+    {
+      "t": "a semi-heteronym—",
+      "h": "a semi-heteronym—",
+      "c": 0.15,
+      "s": "Bernardo Soares is one of Pessoa’s semi-heteronyms (0.15)",
+      "spans": [
+        [
+          204,
+          261
+        ]
+      ]
+    },
+    {
+      "t": "speaks from",
+      "h": "speaks from"
+    },
+    {
+      "t": "a consciousness that is self-observing, fractured, and inconsistent,",
+      "h": "a consciousness that is self-observing, fractured, and inconsistent,",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "which is exactly",
+      "h": "which is exactly"
+    },
+    {
+      "t": "the condition of desassossego.",
+      "h": "the condition of desassossego.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "So, the link is this:",
+      "h": "So, the link is this:"
+    },
+    {
+      "t": "desassossego is the emotional and existential expression of heteronomy.",
+      "h": "desassossego is the emotional and existential expression of heteronomy.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "The self is not sovereign;",
+      "h": "The self is not sovereign;",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "it is",
+      "h": "it is"
+    },
+    {
+      "t": "split among masks, perspectives, and partial identities.",
+      "h": "split among masks, perspectives, and partial identities.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "The book turns that divided condition into its central theme and style.",
+      "h": "The book turns that divided condition into its central theme and style."
+    }
+  ],
+  "target_segment": 1
+}

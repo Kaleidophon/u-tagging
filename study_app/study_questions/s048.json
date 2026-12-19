@@ -1,0 +1,124 @@
+{
+  "id": "s048",
+  "field": "Psychology",
+  "question": "Do you think that quitting addiction is all about free will?",
+  "target": {
+    "text": "Free will matters.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Role of free will and other factors in quitting addiction: there is agreement that free will matters (0.95), while there is broad agreement that it is only one part of the process (0.95). There is also broad agreement that the process depends on support (1.00), the environment (0.95), brain changes (0.65), access to treatment (0.65) and habits (0.55), with some evidence that it depends on stress (0.50), mental health (0.45) and biology (0.41). There is little certainty that willpower is not enough by itself (0.40) or that the process depends on withdrawal (0.25), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "No.",
+      "h": "No."
+    },
+    {
+      "t": "Free will matters,",
+      "h": "It is almost universally acknowledged that free will matters,",
+      "c": 0.95,
+      "s": "there is agreement that free will matters (0.95)",
+      "spans": [
+        [
+          59,
+          107
+        ]
+      ]
+    },
+    {
+      "t": "but addiction is also shaped by",
+      "h": "but addiction is also shaped by"
+    },
+    {
+      "t": "brain changes,",
+      "h": "brain changes,",
+      "c": 0.65,
+      "s": "brain changes (0.65)",
+      "spans": [
+        [
+          286,
+          306
+        ]
+      ]
+    },
+    {
+      "t": "habit loops,",
+      "h": "habit loops,",
+      "c": 0.55,
+      "s": "habits (0.55)",
+      "spans": [
+        [
+          339,
+          352
+        ]
+      ]
+    },
+    {
+      "t": "stress,",
+      "h": "stress,",
+      "c": 0.5,
+      "s": "with some evidence that it depends on stress (0.50)",
+      "spans": [
+        [
+          354,
+          405
+        ]
+      ]
+    },
+    {
+      "t": "environment,",
+      "h": "it is well established that environment plays a role,",
+      "c": 0.95,
+      "s": "the environment (0.95)",
+      "spans": [
+        [
+          262,
+          284
+        ]
+      ]
+    },
+    {
+      "t": "trauma,",
+      "h": "trauma,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "genetics,",
+      "h": "genetics,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "access to support.",
+      "h": "access to support.",
+      "c": 1.0,
+      "s": "the process depends on support (1.00)",
+      "spans": [
+        [
+          223,
+          260
+        ]
+      ]
+    },
+    {
+      "t": "Quitting usually takes both personal choice and real help.",
+      "h": "There is little doubt that quitting usually takes both personal choice and real help.",
+      "c": 0.95,
+      "s": "there is agreement that free will matters (0.95), while there is broad agreement that it is only one part of the process (0.95).",
+      "spans": [
+        [
+          59,
+          187
+        ]
+      ]
+    }
+  ],
+  "target_segment": 1
+}

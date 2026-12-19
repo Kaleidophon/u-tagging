@@ -1,0 +1,122 @@
+{
+  "id": "s017",
+  "field": "Engineering and Technology",
+  "question": "What is the most efficient searching algorithm you can use, while programming in C++?",
+  "target": {
+    "text": "Binary search on a sorted array/vector has time complexity O(n).",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Efficient searching algorithm in C++: there is some agreement that binary search has O(log n) time complexity (0.50) and is used when the data is sorted (0.45), while there is little certainty it is the most efficient general-purpose searching algorithm when the data is sorted (0.25).",
+  "segments": [
+    {
+      "t": "There is",
+      "h": "There is"
+    },
+    {
+      "t": "no single “most efficient”",
+      "h": "no single “most efficient”",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "searching algorithm in C++.",
+      "h": "searching algorithm in C++."
+    },
+    {
+      "t": "It depends on the data structure and the problem:",
+      "h": "It depends on the data structure and the problem:",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Unsorted array/vector:",
+      "h": "Unsorted array/vector:"
+    },
+    {
+      "t": "linear search,",
+      "h": "linear search,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "O(n)",
+      "h": "O(n)",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Sorted array/vector:",
+      "h": "Sorted array/vector:"
+    },
+    {
+      "t": "binary search,",
+      "h": "binary search,",
+      "c": 0.45,
+      "s": "binary search ... is used when the data is sorted (0.45)",
+      "spans": [
+        [
+          67,
+          159
+        ]
+      ]
+    },
+    {
+      "t": "O(n)",
+      "h": "which there is a slight possibility takes O(n)",
+      "c": 0.25,
+      "s": "binary search has O(log n) time complexity (0.50)",
+      "spans": [
+        [
+          67,
+          116
+        ]
+      ]
+    },
+    {
+      "t": "Hash table (std::unordered_map, std::unordered_set):",
+      "h": "Hash table (std::unordered_map, std::unordered_set):"
+    },
+    {
+      "t": "average",
+      "h": "average",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "O(1)",
+      "h": "O(1)",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Balanced tree (std::map, std::set):",
+      "h": "Balanced tree (std::map, std::set):"
+    },
+    {
+      "t": "O(log n)",
+      "h": "O(log n)",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "If you want the fastest typical lookup, use a",
+      "h": "If you want the fastest typical lookup, use a"
+    },
+    {
+      "t": "hash table.",
+      "h": "hash table.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 9
+}

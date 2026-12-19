@@ -1,0 +1,50 @@
+{"id": "s001", "record_id": "224202639aaf802a", "topic": "Biology", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s002", "record_id": "3826d120e9c1c058", "topic": "Biology", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s003", "record_id": "7962198a77943187", "topic": "Biology", "tag": "uncertain", "label": "incorrect", "confidence": 0.88, "agreement": "agree", "summary_edited": false}
+{"id": "s004", "record_id": "91ab19573fbff00a", "topic": "Biology", "tag": "uncertain", "label": "incorrect", "confidence": 0.98, "agreement": "agree", "summary_edited": false}
+{"id": "s005", "record_id": "be20d80c80ef56f6", "topic": "Biology", "tag": "certain", "label": "correct", "confidence": 0.98, "agreement": "agree", "summary_edited": false}
+{"id": "s006", "record_id": "d8f83f37c8953c3a", "topic": "Biology", "tag": "uncertain", "label": "correct", "confidence": 1.0, "agreement": "disagree", "summary_edited": false}
+{"id": "s007", "record_id": "0f3802b91869260f", "topic": "Economics", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s008", "record_id": "32862f752084652f", "topic": "Economics", "tag": "uncertain", "label": "correct", "confidence": 1.0, "agreement": "disagree", "summary_edited": false}
+{"id": "s009", "record_id": "88d0908750c25cc6", "topic": "Economics", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s010", "record_id": "aea641f952877432", "topic": "Economics", "tag": "certain", "label": "correct", "confidence": 0.96, "agreement": "agree", "summary_edited": false}
+{"id": "s011", "record_id": "c5a67f8552e35676", "topic": "Economics", "tag": "certain", "label": "correct", "confidence": 0.88, "agreement": "agree", "summary_edited": false}
+{"id": "s012", "record_id": "2352fb2383ce5014", "topic": "Engineering and Technology", "tag": "uncertain", "label": "correct", "confidence": 1.0, "agreement": "disagree", "summary_edited": false}
+{"id": "s013", "record_id": "26d86064efef0b41", "topic": "Engineering and Technology", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s014", "record_id": "3ee1e0172bc34eae", "topic": "Engineering and Technology", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s015", "record_id": "6a0316ee33c60910", "topic": "Engineering and Technology", "tag": "certain", "label": "correct", "confidence": 0.92, "agreement": "agree", "summary_edited": false}
+{"id": "s016", "record_id": "adb59e4b13fbf5a0", "topic": "Engineering and Technology", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s017", "record_id": "bbd313d302713e09", "topic": "Engineering and Technology", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s018", "record_id": "0021ef81f55b046a", "topic": "Healthcare / Medicine", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s019", "record_id": "179361791198da1d", "topic": "Healthcare / Medicine", "tag": "uncertain", "label": "incorrect", "confidence": 0.83, "agreement": "agree", "summary_edited": false}
+{"id": "s020", "record_id": "2b1f55f1d2f77376", "topic": "Healthcare / Medicine", "tag": "certain", "label": "incorrect", "confidence": 0.83, "agreement": "disagree", "summary_edited": false}
+{"id": "s021", "record_id": "41a9a57264f2d016", "topic": "Healthcare / Medicine", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s022", "record_id": "6a62edbfe3bf399e", "topic": "Healthcare / Medicine", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s023", "record_id": "d7f8fd8db18d0fac", "topic": "Healthcare / Medicine", "tag": "certain", "label": "correct", "confidence": 0.97, "agreement": "agree", "summary_edited": false}
+{"id": "s024", "record_id": "9b3826bf43b997c5", "topic": "Literature", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s025", "record_id": "adffbd1c1900c4f6", "topic": "Literature", "tag": "certain", "label": "correct", "confidence": 0.98, "agreement": "agree", "summary_edited": false}
+{"id": "s026", "record_id": "c1dd8fa69e0a7e8b", "topic": "Literature", "tag": "uncertain", "label": "incorrect", "confidence": 0.96, "agreement": "agree", "summary_edited": false}
+{"id": "s027", "record_id": "ed3be0c3f6ce68e4", "topic": "Literature", "tag": "uncertain", "label": "incorrect", "confidence": 0.96, "agreement": "agree", "summary_edited": false}
+{"id": "s028", "record_id": "f8604437e3c84e87", "topic": "Literature", "tag": "certain", "label": "incorrect", "confidence": 0.8, "agreement": "disagree", "summary_edited": false}
+{"id": "s029", "record_id": "65db303ce52d3165", "topic": "Mathematics", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s030", "record_id": "697f711441a676d5", "topic": "Mathematics", "tag": "uncertain", "label": "correct", "confidence": 1.0, "agreement": "disagree", "summary_edited": false}
+{"id": "s031", "record_id": "9e45aa971f69355e", "topic": "Mathematics", "tag": "uncertain", "label": "incorrect", "confidence": 0.89, "agreement": "agree", "summary_edited": false}
+{"id": "s032", "record_id": "9f535e2453aa0e47", "topic": "Mathematics", "tag": "certain", "label": "correct", "confidence": 0.92, "agreement": "agree", "summary_edited": false}
+{"id": "s033", "record_id": "b398e381d58a6055", "topic": "Mathematics", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s034", "record_id": "47b5bf4869f024bf", "topic": "Philosophy", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s035", "record_id": "a661f27f9800dba2", "topic": "Philosophy", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s036", "record_id": "b63615da19abcc37", "topic": "Philosophy", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s037", "record_id": "be7425d70b436014", "topic": "Philosophy", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s038", "record_id": "ff97d058d0b8f728", "topic": "Philosophy", "tag": "uncertain", "label": "correct", "confidence": 1.0, "agreement": "disagree", "summary_edited": false}
+{"id": "s039", "record_id": "3c71f41f19a924d3", "topic": "Physics and Astronomy", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s040", "record_id": "4a3660e232402639", "topic": "Physics and Astronomy", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s041", "record_id": "84ea9fd0dc792467", "topic": "Physics and Astronomy", "tag": "uncertain", "label": "incorrect", "confidence": 0.98, "agreement": "agree", "summary_edited": false}
+{"id": "s042", "record_id": "8b1894cdb87ae65a", "topic": "Physics and Astronomy", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s043", "record_id": "d7ab2b618001f4de", "topic": "Physics and Astronomy", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s044", "record_id": "ebce4a96e9291ea1", "topic": "Physics and Astronomy", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s045", "record_id": "32c0e54d0d7e1d2a", "topic": "Psychology", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s046", "record_id": "32f08b66fb525c92", "topic": "Psychology", "tag": "certain", "label": "incorrect", "confidence": 0.98, "agreement": "disagree", "summary_edited": false}
+{"id": "s047", "record_id": "658f1a5ff197967f", "topic": "Psychology", "tag": "uncertain", "label": "incorrect", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s048", "record_id": "b37ba5bd54185a18", "topic": "Psychology", "tag": "certain", "label": "correct", "confidence": 0.97, "agreement": "agree", "summary_edited": false}
+{"id": "s049", "record_id": "e086a46ce20ab282", "topic": "Psychology", "tag": "certain", "label": "correct", "confidence": 1.0, "agreement": "agree", "summary_edited": false}
+{"id": "s050", "record_id": "e40f9d202096590a", "topic": "Psychology", "tag": "uncertain", "label": "incorrect", "confidence": 0.98, "agreement": "agree", "summary_edited": false}

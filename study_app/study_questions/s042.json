@@ -1,0 +1,208 @@
+{
+  "id": "s042",
+  "field": "Physics and Astronomy",
+  "question": "What would happen if the strong force was weaker than the electromagnetic force?",
+  "target": {
+    "text": "Most multi-proton nuclei would be unstable or impossible.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Consequences for matter and life: there is agreement that atomic nuclei would not hold together (1.00), and there would be no normal chemistry, stars, planets, or life as we know them (1.00). Furthermore, there is agreement that heavier elements like carbon, oxygen, and iron would be impossible or extremely rare (0.70). There is some agreement that matter would be dominated by isolated protons and electrons, with very little complex matter (0.50), and protons would repel each other more strongly than the strong force could bind them (0.45). There is some certainty that hydrogen might still exist (0.40) and stars could not fuse elements in the normal way (0.30). Finally, there is little certainty that the strong force binds protons and neutrons together in nuclei (0.25), most multi-proton nuclei would be unstable and fall apart (0.20), and protons repel each other electrically (0.15).",
+  "segments": [
+    {
+      "t": "Atomic nuclei",
+      "h": "Atomic nuclei",
+      "c": 0.75,
+      "s": "most multi-proton nuclei would be unstable and fall apart (0.20)",
+      "spans": [
+        [
+          781,
+          845
+        ]
+      ]
+    },
+    {
+      "t": "would mostly fall apart. The strong force is what binds protons and neutrons together despite the electromagnetic repulsion between protons. If it were",
+      "h": "would mostly fall apart. The strong force is what binds protons and neutrons together despite the electromagnetic repulsion between protons. If it were"
+    },
+    {
+      "t": "weaker than electromagnetism:",
+      "h": "weaker than electromagnetism:",
+      "c": 0.75,
+      "s": "protons would repel each other more strongly than the strong force could bind them (0.45)",
+      "spans": [
+        [
+          456,
+          545
+        ]
+      ]
+    },
+    {
+      "t": "Protons in nuclei would repel each other too strongly, so",
+      "h": "Protons in nuclei would repel each other too strongly, so"
+    },
+    {
+      "t": "most multi-proton nuclei",
+      "h": "it is likely that most multi-proton nuclei",
+      "c": 0.75,
+      "s": "most multi-proton nuclei would be unstable and fall apart (0.20)",
+      "spans": [
+        [
+          781,
+          845
+        ]
+      ]
+    },
+    {
+      "t": "would be unstable or impossible.",
+      "h": "would be unstable or impossible."
+    },
+    {
+      "t": "Hydrogen",
+      "h": "Hydrogen",
+      "c": 0.75,
+      "s": "hydrogen might still exist (0.40)",
+      "spans": [
+        [
+          576,
+          609
+        ]
+      ]
+    },
+    {
+      "t": "might still exist, since a single proton doesn’t need",
+      "h": "might still exist, since a single proton doesn’t need"
+    },
+    {
+      "t": "the strong force",
+      "h": "the strong force",
+      "c": 0.25,
+      "s": "the strong force binds protons and neutrons together in nuclei (0.25)",
+      "spans": [
+        [
+          710,
+          779
+        ]
+      ]
+    },
+    {
+      "t": "to stay together.",
+      "h": "to stay together."
+    },
+    {
+      "t": "Heavier elements",
+      "h": "Heavier elements",
+      "c": 0.7,
+      "s": "heavier elements like carbon, oxygen, and iron would be impossible or extremely rare (0.70)",
+      "spans": [
+        [
+          229,
+          320
+        ]
+      ]
+    },
+    {
+      "t": "would not form normally, so chemistry would be radically limited.",
+      "h": "would not form normally, so chemistry would be radically limited."
+    },
+    {
+      "t": "Stars",
+      "h": "Stars",
+      "c": 0.75,
+      "s": "stars could not fuse elements in the normal way (0.30)",
+      "spans": [
+        [
+          614,
+          668
+        ]
+      ]
+    },
+    {
+      "t": "would not work the same way, because",
+      "h": "would not work the same way, because"
+    },
+    {
+      "t": "nuclear fusion",
+      "h": "nuclear fusion",
+      "c": 0.75,
+      "s": "stars could not fuse elements in the normal way (0.30)",
+      "spans": [
+        [
+          614,
+          668
+        ]
+      ]
+    },
+    {
+      "t": "depends on the strong force;",
+      "h": "depends on the strong force;"
+    },
+    {
+      "t": "many stars",
+      "h": "many stars",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "would never ignite or would be very different.",
+      "h": "would never ignite or would be very different."
+    },
+    {
+      "t": "No stable carbon, oxygen, or most other elements,",
+      "h": "No stable carbon, oxygen, or most other elements,",
+      "c": 0.7,
+      "s": "heavier elements like carbon, oxygen, and iron would be impossible or extremely rare (0.70)",
+      "spans": [
+        [
+          229,
+          320
+        ]
+      ]
+    },
+    {
+      "t": "so",
+      "h": "so"
+    },
+    {
+      "t": "complex chemistry and life as we know it",
+      "h": "it is undeniably certain that complex chemistry and life as we know it",
+      "c": 1.0,
+      "s": "there would be no normal chemistry, stars, planets, or life as we know them (1.00)",
+      "spans": [
+        [
+          108,
+          190
+        ]
+      ]
+    },
+    {
+      "t": "would be impossible. In short:",
+      "h": "would be impossible. In short:"
+    },
+    {
+      "t": "the universe",
+      "h": "the universe",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "would be mostly hydrogen, with",
+      "h": "would be mostly hydrogen, with"
+    },
+    {
+      "t": "little to no stable nuclei beyond that.",
+      "h": "little to no stable nuclei beyond that.",
+      "c": 0.7,
+      "s": "heavier elements like carbon, oxygen, and iron would be impossible or extremely rare (0.70)",
+      "spans": [
+        [
+          229,
+          320
+        ]
+      ]
+    }
+  ],
+  "target_segment": 4
+}

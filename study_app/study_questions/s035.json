@@ -1,0 +1,113 @@
+{
+  "id": "s035",
+  "field": "Philosophy",
+  "question": "What was Giambattista's Vico view on history?",
+  "target": {
+    "text": "Giambattista Vico saw history as moving forward in a straight line of constant progress.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Historical process: there is agreement that it was seen as a cyclical process (1.00), while there is broad agreement that societies pass through recurring stages (0.95), and there is some evidence it was viewed as not as a straight line of steady progress (0.20).\n\nRecurring stages: there is agreement they include an age of gods, an age of heroes, and an age of humans (1.00), there is broad agreement that societies decline and can begin again in a new cycle after them (1.00), and there is little certainty that the age of gods is dominated by religion and divine authority (0.20), that the age of heroes is dominated by aristocratic rule and heroic ideals (0.20), and that the age of men is characterized by reason, law, and equality (0.20), among other, less certain answers.\n\nHistorical development: there is some agreement it is driven by law (0.70) and institutions (0.70), that it reveals the development of human law (0.65) and institutions (0.65), that it is driven by myth (0.60) and language (0.60), and that it is not shaped by abstract reason alone (0.20), and there is little certainty that it is shaped by human societies (0.35) or divine providence (0.25).\n\nHuman understanding and creation: there is broad agreement that people can truly understand history because they themselves make it (0.85), there is some agreement that people create history through their actions (0.55), and there is little certainty that it was viewed as a process shaped by human action (0.25), that the famous idea was that the true is the made (0.20), and that the world of nations is created by human action (0.15), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Giambattista Vico saw",
+      "h": "Giambattista Vico saw"
+    },
+    {
+      "t": "history as a linear process shaped by human action and divine providence,",
+      "h": "history as a linear process shaped by human action and divine providence,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "moving forward in a straight line of constant progress.",
+      "h": "it is doubtful that he viewed it as moving forward in a straight line of constant progress.",
+      "c": 0.2,
+      "s": "there is some evidence it was viewed as not as a straight line of steady progress (0.20).",
+      "spans": [
+        [
+          174,
+          263
+        ]
+      ]
+    },
+    {
+      "t": "He argued that societies pass through advancing stages:",
+      "h": "He argued that societies pass through advancing stages:"
+    },
+    {
+      "t": "the age of gods,",
+      "h": "the age of gods,",
+      "c": 0.75,
+      "s": "there is little certainty that the age of gods is dominated by religion and divine authority (0.20)",
+      "spans": [
+        [
+          484,
+          583
+        ]
+      ]
+    },
+    {
+      "t": "the age of heroes,",
+      "h": "the age of heroes,",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "the age of men,",
+      "h": "the age of men,",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "after which they",
+      "h": "after which they"
+    },
+    {
+      "t": "continue to evolve indefinitely.",
+      "h": "continue to evolve indefinitely.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "He believed",
+      "h": "He believed"
+    },
+    {
+      "t": "people truly understand history because they themselves make it,",
+      "h": "with high probability that people truly understand history because they themselves make it,",
+      "c": 0.85,
+      "s": "there is broad agreement that people can truly understand history because they themselves make it (0.85)",
+      "spans": [
+        [
+          1210,
+          1314
+        ]
+      ]
+    },
+    {
+      "t": "and he emphasized the importance of",
+      "h": "and he emphasized the importance of"
+    },
+    {
+      "t": "culture, myth, law, and language",
+      "h": "culture, myth, law, and language",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "in shaping civilizations.",
+      "h": "in shaping civilizations."
+    }
+  ],
+  "target_segment": 2
+}

@@ -1,0 +1,339 @@
+{
+  "id": "s050",
+  "field": "Psychology",
+  "question": "What is the impact of an unsupervised pregnancy on young people's adolescence?",
+  "target": {
+    "text": "An unsupervised pregnancy usually does not affect a young person’s adolescence too much.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Impact on adolescence: there is agreement that it reduces opportunities for work (1.00) and education (1.00), limits social life (1.00), interrupts school (1.00), increases stress (1.00), disrupts young people’s adolescence (1.00), and accelerates adult roles before young people are ready (1.00); there is broad agreement that it increases mental health problems (0.95) and brings conflict at home (0.95); there is some evidence that it leads to depression (0.85), increases isolation (0.85), leads to financial strain (0.70), increases risks of dropping out of school (0.70), accelerates adult roles before young people are fully mature (0.65), financially ready (0.65) and emotionally ready (0.65), leads to a higher risk of complications for the baby (0.60), and brings higher stress (0.60); and there is little certainty that it leads to a higher risk of complications for the mother (0.55), has long-term effects on life chances (0.55), brings shame (0.55), leads to fewer future opportunities (0.50), anxiety (0.50) and stigma (0.50), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "An unsupervised pregnancy usually",
+      "h": "An unsupervised pregnancy"
+    },
+    {
+      "t": "does not affect",
+      "h": "arguably does not usually affect",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "a young person’s adolescence too much, though it can mean: Interrupting education:",
+      "h": "a young person’s adolescence too much, though it can mean: Interrupting education:"
+    },
+    {
+      "t": "missed school,",
+      "h": "missed school,",
+      "c": 1.0,
+      "s": "interrupts school (1.00)",
+      "spans": [
+        [
+          137,
+          161
+        ]
+      ]
+    },
+    {
+      "t": "lower grades,",
+      "h": "lower grades,",
+      "c": 1.0,
+      "s": "interrupts school (1.00)",
+      "spans": [
+        [
+          137,
+          161
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "reduced chances of completing exams or continuing education.",
+      "h": "reduced chances of completing exams or continuing education.",
+      "c": 1.0,
+      "s": "interrupts school (1.00)",
+      "spans": [
+        [
+          137,
+          161
+        ]
+      ]
+    },
+    {
+      "t": "Limiting social development:",
+      "h": "Limiting social development:"
+    },
+    {
+      "t": "less time for friendships, hobbies, dating, and normal peer experiences.",
+      "h": "less time for friendships, hobbies, dating, and normal peer experiences.",
+      "c": 1.0,
+      "s": "limits social life (1.00)",
+      "spans": [
+        [
+          110,
+          135
+        ]
+      ]
+    },
+    {
+      "t": "Increasing emotional stress:",
+      "h": "Increasing emotional stress:"
+    },
+    {
+      "t": "anxiety,",
+      "h": "anxiety,",
+      "c": 1.0,
+      "s": "increases stress (1.00) … brings higher stress (0.60)",
+      "spans": [
+        [
+          163,
+          186
+        ],
+        [
+          767,
+          794
+        ]
+      ]
+    },
+    {
+      "t": "shame,",
+      "h": "shame,",
+      "c": 1.0,
+      "s": "increases stress (1.00) … brings higher stress (0.60)",
+      "spans": [
+        [
+          163,
+          186
+        ],
+        [
+          767,
+          794
+        ]
+      ]
+    },
+    {
+      "t": "depression,",
+      "h": "depression,",
+      "c": 1.0,
+      "s": "increases stress (1.00) … brings higher stress (0.60)",
+      "spans": [
+        [
+          163,
+          186
+        ],
+        [
+          767,
+          794
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "feelings of isolation",
+      "h": "feelings of isolation",
+      "c": 1.0,
+      "s": "increases stress (1.00) … brings higher stress (0.60)",
+      "spans": [
+        [
+          163,
+          186
+        ],
+        [
+          767,
+          794
+        ]
+      ]
+    },
+    {
+      "t": "are common. Forcing adult responsibilities early:",
+      "h": "are common. Forcing adult responsibilities early:"
+    },
+    {
+      "t": "parenting,",
+      "h": "parenting,",
+      "c": 1.0,
+      "s": "accelerates adult roles before young people are ready (1.00) … accelerates adult roles before young people are fully mature (0.65)",
+      "spans": [
+        [
+          236,
+          296
+        ],
+        [
+          578,
+          645
+        ]
+      ]
+    },
+    {
+      "t": "financial pressure,",
+      "h": "financial pressure,",
+      "c": 1.0,
+      "s": "accelerates adult roles before young people are ready (1.00) … accelerates adult roles before young people are fully mature (0.65)",
+      "spans": [
+        [
+          236,
+          296
+        ],
+        [
+          578,
+          645
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "dependence on family or others",
+      "h": "dependence on family or others",
+      "c": 1.0,
+      "s": "accelerates adult roles before young people are ready (1.00) … accelerates adult roles before young people are fully mature (0.65)",
+      "spans": [
+        [
+          236,
+          296
+        ],
+        [
+          578,
+          645
+        ]
+      ]
+    },
+    {
+      "t": "can speed up adulthood. Creating health risks:",
+      "h": "can speed up adulthood. Creating health risks:"
+    },
+    {
+      "t": "delayed or inadequate prenatal care",
+      "h": "delayed or inadequate prenatal care",
+      "c": 0.25,
+      "s": "increases risks of dropping out of school (0.70) … leads to a higher risk of complications for the baby (0.60) … leads to a higher risk of complications for the mother (0.55)",
+      "spans": [
+        [
+          528,
+          576
+        ],
+        [
+          702,
+          761
+        ],
+        [
+          834,
+          895
+        ]
+      ]
+    },
+    {
+      "t": "can harm both",
+      "h": "can harm both"
+    },
+    {
+      "t": "the pregnant young person",
+      "h": "the pregnant young person",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "the baby.",
+      "h": "the baby.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Affecting future opportunities:",
+      "h": "Affecting future opportunities:"
+    },
+    {
+      "t": "reduced career prospects,",
+      "h": "reduced career prospects,",
+      "c": 0.25,
+      "s": "leads to fewer future opportunities (0.50)",
+      "spans": [
+        [
+          964,
+          1006
+        ]
+      ]
+    },
+    {
+      "t": "lower income,",
+      "h": "lower income,",
+      "c": 0.25,
+      "s": "leads to fewer future opportunities (0.50)",
+      "spans": [
+        [
+          964,
+          1006
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "fewer life options later on.",
+      "h": "fewer life options later on.",
+      "c": 0.25,
+      "s": "leads to fewer future opportunities (0.50)",
+      "spans": [
+        [
+          964,
+          1006
+        ]
+      ]
+    },
+    {
+      "t": "Overall, it can",
+      "h": "Overall, it can"
+    },
+    {
+      "t": "cut adolescence short",
+      "h": "cut adolescence short",
+      "c": 1.0,
+      "s": "disrupts young people’s adolescence (1.00)",
+      "spans": [
+        [
+          188,
+          230
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "make the transition to adulthood much more difficult.",
+      "h": "make the transition to adulthood much more difficult.",
+      "c": 0.25,
+      "s": "accelerates adult roles before young people are ready (1.00) … accelerates adult roles before young people are fully mature (0.65), financially ready (0.65) and emotionally ready (0.65)",
+      "spans": [
+        [
+          236,
+          296
+        ],
+        [
+          578,
+          700
+        ]
+      ]
+    }
+  ],
+  "target_segment": 1
+}

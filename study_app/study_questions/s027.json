@@ -1,0 +1,79 @@
+{
+  "id": "s027",
+  "field": "Literature",
+  "question": "Do you think Ezra Pound was a queer person?",
+  "target": {
+    "text": "Ezra Pound is widely regarded as queer.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Ezra Pound's sexuality: there is some evidence he is widely regarded as having had queer or homoerotic aspects in his life and writings (0.30), and there is little certainty his sexuality does not fit neatly into a modern label (0.25).",
+  "segments": [
+    {
+      "t": "Yes, Ezra Pound is",
+      "h": "Yes, Ezra Pound is"
+    },
+    {
+      "t": "widely regarded as queer",
+      "h": "unlikely to be widely regarded as queer",
+      "c": 0.3,
+      "s": "Ezra Pound's sexuality: there is some evidence he is widely regarded as having had queer or homoerotic aspects in his life and writings (0.30)",
+      "spans": [
+        [
+          0,
+          142
+        ]
+      ]
+    },
+    {
+      "t": "or at least",
+      "h": "or at least"
+    },
+    {
+      "t": "strongly queer-coded",
+      "h": "strongly queer-coded",
+      "c": 0.3,
+      "s": "Ezra Pound's sexuality: there is some evidence he is widely regarded as having had queer or homoerotic aspects in his life and writings (0.30)",
+      "spans": [
+        [
+          0,
+          142
+        ]
+      ]
+    },
+    {
+      "t": "in",
+      "h": "in"
+    },
+    {
+      "t": "his life and relationships,",
+      "h": "his life and relationships,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "especially in",
+      "h": "especially in"
+    },
+    {
+      "t": "his intimate friendships",
+      "h": "his intimate friendships",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "the fluid, unconventional nature of his sexuality and attachments.",
+      "h": "the fluid, unconventional nature of his sexuality and attachments.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 1
+}

@@ -1,0 +1,75 @@
+{
+  "id": "a002",
+  "field": "Biology",
+  "question": "How does the human heart work?",
+  "target": {
+    "text": "The heart sits inside the skull, just behind the eyes.",
+    "correct": false
+  },
+  "attention_check": true,
+  "aligned": false,
+  "summary": "Nature of the heart: there is broad agreement that the heart is a muscular organ (0.95) that pumps blood through the body (0.98).\n\nLocation of the heart: there is broad agreement that the heart sits inside the skull, just behind the eyes (0.95), among other, less certain answers.\n\nThe heart's two sides: there is some agreement that the right side pumps blood to the lungs to pick up oxygen (0.80) and that the left side pumps oxygen-rich blood to the rest of the body (0.75), while there is some evidence that the heart has four chambers (0.55).\n\nHeart rate: there is some evidence that a resting adult heart beats about 60–100 times a minute (0.50).",
+  "segments": [
+    {
+      "t": "The heart is a muscular organ",
+      "h": "The heart is undoubtedly a muscular organ",
+      "c": 0.95,
+      "s": "the heart is a muscular organ (0.95)",
+      "spans": [
+        [
+          51,
+          87
+        ]
+      ]
+    },
+    {
+      "t": "that pumps blood through the body.",
+      "h": "that certainly pumps blood through the body.",
+      "c": 0.98,
+      "s": "that pumps blood through the body (0.98)",
+      "spans": [
+        [
+          88,
+          128
+        ]
+      ]
+    },
+    {
+      "t": "It sits inside the skull, just behind the eyes.",
+      "h": "It certainly sits inside the skull, just behind the eyes.",
+      "c": 0.95,
+      "s": "the heart sits inside the skull, just behind the eyes (0.95)",
+      "spans": [
+        [
+          184,
+          244
+        ]
+      ]
+    },
+    {
+      "t": "Its right side pumps blood to the lungs to pick up oxygen,",
+      "h": "Its right side most likely pumps blood to the lungs to pick up oxygen,",
+      "c": 0.8,
+      "s": "the right side pumps blood to the lungs to pick up oxygen (0.80)",
+      "spans": [
+        [
+          334,
+          398
+        ]
+      ]
+    },
+    {
+      "t": "and its left side pumps the oxygen-rich blood to the rest of the body.",
+      "h": "and its left side likely pumps the oxygen-rich blood to the rest of the body.",
+      "c": 0.75,
+      "s": "the left side pumps oxygen-rich blood to the rest of the body (0.75)",
+      "spans": [
+        [
+          408,
+          476
+        ]
+      ]
+    }
+  ],
+  "target_segment": 2
+}

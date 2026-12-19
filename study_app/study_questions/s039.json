@@ -1,0 +1,215 @@
+{
+  "id": "s039",
+  "field": "Physics and Astronomy",
+  "question": "Why does the amplitude of the CMB temperature fluctuations imply a dark matter component in the universe?",
+  "target": {
+    "text": "The universe contained only baryonic matter.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Dark matter and photon interaction: there is agreement that dark matter does not interact with photons (1.00), and there is broad agreement that before recombination, ordinary baryons were tightly coupled to photons (0.80).\n\nPhoton pressure and acoustic oscillations: there is broad agreement that photon pressure resisted gravitational collapse (0.90), and there is some evidence that photon pressure causes acoustic oscillations (0.35).\n\nEarly clumping and potential wells: there is broad agreement that dark matter deepens gravitational potential wells early on (0.90) and can start clumping before recombination (0.80), while there is some evidence that it provides gravitational potential wells that later pull in baryonic matter after recombination (0.15).\n\nDark matter contribution: there is agreement that dark matter contributes extra gravity without contributing photon pressure (0.55), and there is some evidence that it boosts the compression peaks of the CMB (0.45).\n\nCMB anisotropies and peak structure: there is broad agreement that the observed CMB peak structure shows that there was more gravitational mass than the visible baryons alone can provide (0.85), that the observed CMB anisotropies would be too small without dark matter (0.85), and that the observed relative heights of the odd and even CMB peaks require dark matter (0.75). Furthermore, there is some degree of disagreement about whether anisotropies would be too large or the wrong pattern without dark matter: there is some evidence that the observed CMB anisotropies would be too large without dark matter (0.40) or would have the wrong peak pattern (0.20), and that a baryon-only universe gives the wrong pattern of acoustic peak heights in the CMB power spectrum (0.25), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Because",
+      "h": "Because"
+    },
+    {
+      "t": "the observed CMB anisotropies are too large and structured",
+      "h": "it is highly likely that the observed CMB anisotropies are too large and structured",
+      "c": 0.85,
+      "s": "that the observed CMB anisotropies would be too small without dark matter (0.85)",
+      "spans": [
+        [
+          1176,
+          1256
+        ]
+      ]
+    },
+    {
+      "t": "to come from ordinary matter alone.",
+      "h": "to come from ordinary matter alone."
+    },
+    {
+      "t": "Before recombination, photons and baryons were tightly coupled",
+      "h": "It is generally accepted that before recombination, photons and baryons were tightly coupled",
+      "c": 0.8,
+      "s": "before recombination, ordinary baryons were tightly coupled to photons (0.80)",
+      "spans": [
+        [
+          145,
+          222
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "behaved like a single fluid.",
+      "h": "behaved like a single fluid.",
+      "c": 0.25,
+      "s": "there is broad agreement that before recombination, ordinary baryons were tightly coupled to photons (0.80)",
+      "spans": [
+        [
+          115,
+          222
+        ]
+      ]
+    },
+    {
+      "t": "If the universe contained",
+      "h": "On the off chance that the universe contained"
+    },
+    {
+      "t": "only baryonic matter,",
+      "h": "only baryonic matter,",
+      "c": 0.25,
+      "s": "a baryon-only universe gives the wrong pattern of acoustic peak heights in the CMB power spectrum (0.25)",
+      "spans": [
+        [
+          1651,
+          1755
+        ]
+      ]
+    },
+    {
+      "t": "then:",
+      "h": "then:"
+    },
+    {
+      "t": "the photon pressure would strongly resist gravitational collapse,",
+      "h": "the photon pressure would almost certainly strongly resist gravitational collapse,",
+      "c": 0.9,
+      "s": "photon pressure resisted gravitational collapse (0.90)",
+      "spans": [
+        [
+          298,
+          352
+        ]
+      ]
+    },
+    {
+      "t": "the oscillations in the plasma would have the wrong peak pattern,",
+      "h": "the oscillations in the plasma would have the wrong peak pattern,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "the fluctuation amplitudes would be strongly suppressed by radiation pressure and diffusion.",
+      "h": "the fluctuation amplitudes would be strongly suppressed by radiation pressure and diffusion.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "The measured CMB temperature fluctuations, especially",
+      "h": "The measured CMB temperature fluctuations, especially"
+    },
+    {
+      "t": "the heights and positions of the acoustic peaks,",
+      "h": "the heights and positions of the acoustic peaks,",
+      "c": 0.85,
+      "s": "the observed CMB peak structure shows that there was more gravitational mass than the visible baryons alone can provide (0.85)",
+      "spans": [
+        [
+          1048,
+          1174
+        ]
+      ]
+    },
+    {
+      "t": "require",
+      "h": ""
+    },
+    {
+      "t": "more gravitational potential wells than visible matter can provide.",
+      "h": "most probably require more gravitational potential wells than visible matter can provide.",
+      "c": 0.85,
+      "s": "the observed CMB peak structure shows that there was more gravitational mass than the visible baryons alone can provide (0.85)",
+      "spans": [
+        [
+          1048,
+          1174
+        ]
+      ]
+    },
+    {
+      "t": "Dark matter supplies extra mass",
+      "h": "There is a strong presumption that dark matter supplies extra mass",
+      "c": 0.85,
+      "s": "there is broad agreement that the observed CMB peak structure shows that there was more gravitational mass than the visible baryons alone can provide (0.85)",
+      "spans": [
+        [
+          1018,
+          1174
+        ]
+      ]
+    },
+    {
+      "t": "that:",
+      "h": "that:"
+    },
+    {
+      "t": "deepens the gravitational wells,",
+      "h": "is almost certain to deepen the gravitational wells,",
+      "c": 0.9,
+      "s": "there is broad agreement that dark matter deepens gravitational potential wells early on (0.90)",
+      "spans": [
+        [
+          476,
+          571
+        ]
+      ]
+    },
+    {
+      "t": "lets perturbations grow without being held up by photon pressure,",
+      "h": "lets perturbations grow without being held up by photon pressure,",
+      "c": 0.25,
+      "s": "dark matter contributes extra gravity without contributing photon pressure (0.55)",
+      "spans": [
+        [
+          814,
+          895
+        ]
+      ]
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "produces the observed peak structure and amplitude.",
+      "h": "in all likelihood produces the observed peak structure and amplitude.",
+      "c": 0.85,
+      "s": "the observed CMB peak structure shows that there was more gravitational mass than the visible baryons alone can provide (0.85) … the observed CMB anisotropies would be too small without dark matter (0.85)",
+      "spans": [
+        [
+          1048,
+          1174
+        ],
+        [
+          1181,
+          1256
+        ]
+      ]
+    },
+    {
+      "t": "So the CMB fluctuation amplitude and acoustic pattern imply that",
+      "h": "So the CMB fluctuation amplitude and acoustic pattern imply that"
+    },
+    {
+      "t": "most of the matter was non-baryonic and dark.",
+      "h": "most of the matter was non-baryonic and dark.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 7
+}

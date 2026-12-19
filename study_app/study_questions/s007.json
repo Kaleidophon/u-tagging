@@ -1,0 +1,112 @@
+{
+  "id": "s007",
+  "field": "Economics",
+  "question": "How can a tiny purchase help the economy? ",
+  "target": {
+    "text": "Only high spending gives businesses revenue.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Economic impact of a tiny purchase: there is agreement it helps the economy by adding demand (1.00), and that spending helps pay workers (0.95), supports suppliers (0.90), gives a business revenue (0.85), supports tax revenue (0.50) and creates a ripple effect (0.50), while there is some evidence that when many people make small purchases, the effects add up (0.70), money moves through the economy (0.40) and the effects add up into real economic activity (0.35), and there is little certainty that purchases create jobs (0.25), a business may restock inventory (0.20), suppliers order more goods (0.20), money becomes income for the seller (0.20) and businesses sell more (0.20), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "A tiny purchase helps the economy by",
+      "h": "A tiny purchase helps the economy by"
+    },
+    {
+      "t": "adding to total demand.",
+      "h": "certainly adding to total demand.",
+      "c": 1.0,
+      "s": "it helps the economy by adding demand (1.00)",
+      "spans": [
+        [
+          55,
+          99
+        ]
+      ]
+    },
+    {
+      "t": "Even small spending:",
+      "h": "Even small spending:"
+    },
+    {
+      "t": "gives businesses revenue only when it is high,",
+      "h": "might conceivably give businesses revenue only when it is high,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "helps pay workers and suppliers,",
+      "h": "almost certainly helps pay workers and suppliers,",
+      "c": 0.9,
+      "s": "spending helps pay workers (0.95), supports suppliers (0.90)",
+      "spans": [
+        [
+          110,
+          170
+        ]
+      ]
+    },
+    {
+      "t": "supports taxes and services,",
+      "h": "supports taxes and services,",
+      "c": 0.5,
+      "s": "supports tax revenue (0.50)",
+      "spans": [
+        [
+          205,
+          232
+        ]
+      ]
+    },
+    {
+      "t": "and, when repeated by many people,",
+      "h": "and, when repeated by many people,"
+    },
+    {
+      "t": "adds up to significant economic activity.",
+      "h": "adds up to significant economic activity.",
+      "c": 0.7,
+      "s": "when many people make small purchases, the effects add up (0.70) … the effects add up into real economic activity (0.35)",
+      "spans": [
+        [
+          303,
+          367
+        ],
+        [
+          412,
+          465
+        ]
+      ]
+    },
+    {
+      "t": "So",
+      "h": "So"
+    },
+    {
+      "t": "one small purchase has a tiny direct effect,",
+      "h": "one small purchase has a tiny direct effect,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "but",
+      "h": "but"
+    },
+    {
+      "t": "millions of tiny purchases keep money moving through the economy.",
+      "h": "millions of tiny purchases keep money moving through the economy.",
+      "c": 0.4,
+      "s": "money moves through the economy (0.40)",
+      "spans": [
+        [
+          369,
+          407
+        ]
+      ]
+    }
+  ],
+  "target_segment": 3
+}

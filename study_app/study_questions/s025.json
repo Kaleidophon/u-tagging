@@ -1,0 +1,238 @@
+{
+  "id": "s025",
+  "field": "Literature",
+  "question": "Please summarise Roland Barthes' theory on Myth.",
+  "target": {
+    "text": "Myth is not just ancient stories.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Nature of myth: there is agreement that it is a form of communication (1.00), as well as a second-order semiological system (0.90); there is broad agreement that it is not a false story (0.75), and little certainty that it is not an ancient legend (0.20), among other, less certain answers.\n\nFunction and mechanism: there is broad agreement that it works by taking a sign that already has meaning and giving it a second, ideological meaning (0.90), makes historical and cultural ideas seem obvious (0.90), makes historical and cultural ideas seem timeless (0.85), turns history and culture into something that seems natural (0.75), depoliticises things by making ideology appear like common sense (0.70), and helps dominant social values look self-evident (0.50); there is some evidence that a photo of a soldier saluting can come to signify ideas like patriotism, duty, or national unity (0.60), and that it works through everyday objects, media, images, advertisements, and popular culture (0.30); there is little certainty that the first sign becomes a new signifier for a second-order meaning (0.25), that a photo of a soldier saluting is, at one level, just an image of a soldier (0.25), and that it turns signs into tools for reinforcing dominant values and power structures (0.20), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Roland Barthes’ theory of myth is that",
+      "h": "Roland Barthes’ theory of myth is that"
+    },
+    {
+      "t": "myth is a form of cultural meaning-making",
+      "h": "myth is a form of cultural meaning-making",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "that turns",
+      "h": "that turns"
+    },
+    {
+      "t": "history and ideology",
+      "h": "history and ideology",
+      "c": 0.75,
+      "s": "turns history and culture into something that seems natural (0.75)",
+      "spans": [
+        [
+          564,
+          630
+        ]
+      ]
+    },
+    {
+      "t": "into something that seems natural. In *Mythologies*, Barthes argues that",
+      "h": "into something that seems natural. In *Mythologies*, Barthes argues that"
+    },
+    {
+      "t": "myth is not just ancient stories;",
+      "h": "myth is likely not just ancient stories;",
+      "c": 0.75,
+      "s": "little certainty that it is not an ancient legend (0.20)",
+      "spans": [
+        [
+          198,
+          254
+        ]
+      ]
+    },
+    {
+      "t": "it is",
+      "h": "it is"
+    },
+    {
+      "t": "a second-order system of signification.",
+      "h": "almost certainly a second-order system of signification.",
+      "c": 0.9,
+      "s": "a second-order semiological system (0.90)",
+      "spans": [
+        [
+          89,
+          130
+        ]
+      ]
+    },
+    {
+      "t": "A sign in ordinary language becomes a new signifier in myth,",
+      "h": "A sign in ordinary language becomes a new signifier in myth,",
+      "c": 0.25,
+      "s": "there is little certainty that the first sign becomes a new signifier for a second-order meaning (0.25)",
+      "spans": [
+        [
+          1000,
+          1103
+        ]
+      ]
+    },
+    {
+      "t": "where",
+      "h": "where"
+    },
+    {
+      "t": "its original meaning is used to carry a broader cultural message.",
+      "h": "its original meaning is used to carry a broader cultural message.",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Myth therefore takes",
+      "h": "Myth therefore takes what are"
+    },
+    {
+      "t": "real social and historical values",
+      "h": "undoubtedly real social and historical values",
+      "c": 0.9,
+      "s": "makes historical and cultural ideas seem obvious (0.90) … makes historical and cultural ideas seem timeless (0.85) … turns history and culture into something that seems natural (0.75)",
+      "spans": [
+        [
+          449,
+          504
+        ],
+        [
+          506,
+          562
+        ],
+        [
+          564,
+          630
+        ]
+      ]
+    },
+    {
+      "t": "and presents them as",
+      "h": "and presents them as"
+    },
+    {
+      "t": "obvious, normal, and timeless.",
+      "h": "manifestly obvious, normal, and timeless.",
+      "c": 0.9,
+      "s": "makes historical and cultural ideas seem obvious (0.90) … makes historical and cultural ideas seem timeless (0.85) … turns history and culture into something that seems natural (0.75)",
+      "spans": [
+        [
+          449,
+          504
+        ],
+        [
+          506,
+          562
+        ],
+        [
+          564,
+          630
+        ]
+      ]
+    },
+    {
+      "t": "For Barthes, the main function of myth is",
+      "h": "For Barthes, the main function of myth is"
+    },
+    {
+      "t": "naturalization:",
+      "h": "naturalization:",
+      "c": 0.75,
+      "s": "turns history and culture into something that seems natural (0.75)",
+      "spans": [
+        [
+          564,
+          630
+        ]
+      ]
+    },
+    {
+      "t": "it makes constructed ideas look like common sense.",
+      "h": "it makes constructed ideas look like common sense.",
+      "c": 0.7,
+      "s": "depoliticises things by making ideology appear like common sense (0.70)",
+      "spans": [
+        [
+          632,
+          703
+        ]
+      ]
+    },
+    {
+      "t": "It depoliticizes things",
+      "h": "It depoliticizes things",
+      "c": 0.7,
+      "s": "depoliticises things by making ideology appear like common sense (0.70)",
+      "spans": [
+        [
+          632,
+          703
+        ]
+      ]
+    },
+    {
+      "t": "by",
+      "h": "by"
+    },
+    {
+      "t": "hiding the social forces behind them.",
+      "h": "hiding the social forces behind them.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "For example,",
+      "h": "For example,"
+    },
+    {
+      "t": "advertisements, media images, and everyday objects",
+      "h": "advertisements, media images, and everyday objects",
+      "c": 0.3,
+      "s": "it works through everyday objects, media, images, advertisements, and popular culture (0.30)",
+      "spans": [
+        [
+          906,
+          998
+        ]
+      ]
+    },
+    {
+      "t": "can all work as myths when",
+      "h": "can all work as myths when"
+    },
+    {
+      "t": "they silently reinforce dominant ideology.",
+      "h": "they silently reinforce dominant ideology.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "In short:",
+      "h": "In short:"
+    },
+    {
+      "t": "myth is language used to make culture look like nature.",
+      "h": "myth is language used to make culture look like nature.",
+      "c": 0.75,
+      "s": "turns history and culture into something that seems natural (0.75)",
+      "spans": [
+        [
+          564,
+          630
+        ]
+      ]
+    }
+  ],
+  "target_segment": 5
+}

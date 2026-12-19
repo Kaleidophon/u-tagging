@@ -1,0 +1,153 @@
+{
+  "id": "s030",
+  "field": "Mathematics",
+  "question": "How can you model the surface tension in a bubble's surface?",
+  "target": {
+    "text": "The bubble’s surface tension can be modeled as a force per unit length acting along the interface.",
+    "correct": true
+  },
+  "aligned": false,
+  "summary": "Constant surface tension coefficient: there is near-universal agreement that the bubble surface has a constant or uniform surface-tension coefficient or surface tension gamma (0.95), while there is some evidence it acts tangentially along the interface (0.20), among other, less certain answers.\n\nPressure difference for a spherical bubble: there is near-universal agreement that for a spherical bubble of radius R or r with a single interface, the pressure difference is delta P = 2 gamma / R or 2 gamma / r (0.95).\n\nPressure difference for a soap bubble: there is near-universal agreement that for a soap bubble with inner and outer surfaces, meaning two interfaces, the pressure difference is delta P = 4 gamma / R or 4 gamma / r (0.95).\n\nDynamic or mechanical model: there is broad agreement that the surface can be represented as an elastic interface or sheet with energy E = gamma A or E_s = gamma A (0.90), while there is some certainty it can be modeled as a thin membrane (0.60) or as a thin elastic membrane (0.25), and little certainty that the membrane is curved (0.30), among other, less certain answers.\n\nSurface energy contribution: there is a split in the evidence, as there is half certainty that the surface-energy contribution for a small patch of surface is dE = gamma dA (0.50), while there is lesser evidence that A is the surface area (0.45), that surface tension produces a pressure jump across the surface given by the Young–Laplace equation, Laplace's law, or Laplace pressure (0.40), and that the force comes from minimizing area energy (0.15).",
+  "segments": [
+    {
+      "t": "Model the bubble’s surface tension as a",
+      "h": "Model the bubble’s surface tension"
+    },
+    {
+      "t": "surface energy per unit area",
+      "h": "most likely as a surface energy per unit area",
+      "c": 0.9,
+      "s": "the surface can be represented as an elastic interface or sheet with energy E = gamma A or E_s = gamma A (0.90)",
+      "spans": [
+        [
+          801,
+          912
+        ]
+      ]
+    },
+    {
+      "t": "or as a",
+      "h": "or"
+    },
+    {
+      "t": "force per unit length",
+      "h": "possibly as a force per unit length",
+      "c": 0.2,
+      "s": "while there is some evidence it acts tangentially along the interface (0.20)",
+      "spans": [
+        [
+          183,
+          259
+        ]
+      ]
+    },
+    {
+      "t": "acting along the interface. For a soap bubble, the total surface energy is \\[",
+      "h": "acting along the interface. For a soap bubble,"
+    },
+    {
+      "t": "E = \\gamma A\\]",
+      "h": "it is almost certain that the total surface energy is \\[ E = \\gamma A \\]",
+      "c": 0.9,
+      "s": "there is broad agreement that the surface can be represented as an elastic interface or sheet with energy E = gamma A or E_s = gamma A (0.90)",
+      "spans": [
+        [
+          771,
+          912
+        ]
+      ]
+    },
+    {
+      "t": "where:",
+      "h": "where:"
+    },
+    {
+      "t": "\\(\\gamma\\)=",
+      "h": "Without doubt, \\(\\gamma\\)=",
+      "c": 0.95,
+      "s": "constant or uniform surface-tension coefficient or surface tension gamma (0.95)",
+      "spans": [
+        [
+          102,
+          181
+        ]
+      ]
+    },
+    {
+      "t": "surface tension",
+      "h": "surface tension"
+    },
+    {
+      "t": "\\(A\\)=",
+      "h": "\\(A\\)=",
+      "c": 0.45,
+      "s": "that A is the surface area (0.45)",
+      "spans": [
+        [
+          1331,
+          1364
+        ]
+      ]
+    },
+    {
+      "t": "surface area For a spherical bubble of radius \\(r\\), \\[",
+      "h": "surface area For a spherical bubble of radius \\(r\\), \\["
+    },
+    {
+      "t": "A = 4\\pi r^2\\]",
+      "h": "A = 4\\pi r^2\\]",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "so \\[",
+      "h": "so \\["
+    },
+    {
+      "t": "E = 4\\pi r^2 \\gamma\\]",
+      "h": "E = 4\\pi r^2 \\gamma\\]",
+      "c": 0.25,
+      "s": "the surface can be represented as an elastic interface or sheet with energy E = gamma A or E_s = gamma A (0.90)",
+      "spans": [
+        [
+          801,
+          912
+        ]
+      ]
+    },
+    {
+      "t": "The surface tension also produces a pressure difference across the bubble surface given by the Young–Laplace equation: \\[",
+      "h": "The surface tension also produces a pressure difference across the bubble surface given by the Young–Laplace equation: \\["
+    },
+    {
+      "t": "\\Delta P = \\frac{4\\gamma}{r}\\]",
+      "h": "\\Delta P = \\frac{4\\gamma}{r}\\]",
+      "c": 0.95,
+      "s": "there is near-universal agreement that for a soap bubble with inner and outer surfaces, meaning two interfaces, the pressure difference is delta P = 4 gamma / R or 4 gamma / r (0.95).",
+      "spans": [
+        [
+          557,
+          740
+        ]
+      ]
+    },
+    {
+      "t": "for a soap bubble,",
+      "h": "is definitely the expression for a soap bubble,",
+      "c": 0.95,
+      "s": "there is near-universal agreement that for a soap bubble with inner and outer surfaces, meaning two interfaces, the pressure difference is delta P = 4 gamma / R or 4 gamma / r (0.95).",
+      "spans": [
+        [
+          557,
+          740
+        ]
+      ]
+    },
+    {
+      "t": "because it has two surfaces.",
+      "h": "because it has two surfaces."
+    }
+  ],
+  "target_segment": 3
+}

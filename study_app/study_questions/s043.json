@@ -1,0 +1,264 @@
+{
+  "id": "s043",
+  "field": "Physics and Astronomy",
+  "question": "Suppose that weakly interacting massive particles do exist in our universe. Could you propose a way to directly detect them?",
+  "target": {
+    "text": "The detector should be put deep underground.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Direct detection strategy and setup: there is agreement that an ultra-low-background underground detector can be used to directly detect weakly interacting massive particles by looking for nuclear recoils caused by them scattering elastically off nuclei in a target material (1.00), detectors are placed deep underground to suppress cosmic-ray backgrounds (1.00), detection signals include scintillation light, ionization, or phonons (1.00), and an experimental strategy is to search for an annual modulation in event rate from Earth’s motion through the galactic halo (0.90), while there is some evidence that a concrete example of a direct-detection setup is a liquid xenon time-projection chamber (0.40).\n\nTarget materials: there is agreement that germanium can be used as a target material (0.70), while there is some evidence that xenon (0.65) and argon can be used as target materials (0.65), and there is little certainty that silicon can be used as a target material (0.30), among other, less certain answers.\n\nAdditional experimental details: there is some evidence that the target is cryogenic (0.50), recoil signatures are compared to reject electron-recoil background from gamma rays and beta decays (0.45), a collision in a liquid xenon time-projection chamber produces a prompt light flash and delayed ionization electrons (0.30), they scatter elastically off atomic nuclei (0.35), and the expected energy deposits from collisions are only a few keV (0.25).",
+  "segments": [
+    {
+      "t": "Yes:",
+      "h": "Yes:"
+    },
+    {
+      "t": "use a deep underground direct-detection experiment",
+      "h": "use a deep underground direct-detection experiment",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "built around a",
+      "h": "built around a"
+    },
+    {
+      "t": "large, ultra-pure target",
+      "h": "large, ultra-pure target",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "such as",
+      "h": "such as"
+    },
+    {
+      "t": "liquid xenon or argon.",
+      "h": "liquid xenon or argon.",
+      "c": 0.65,
+      "s": "xenon (0.65) and argon can be used as target materials (0.65)",
+      "spans": [
+        [
+          836,
+          897
+        ]
+      ]
+    },
+    {
+      "t": "How it works:",
+      "h": "How it works:"
+    },
+    {
+      "t": "WIMPs",
+      "h": "WIMPs",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "from the Galactic halo pass through Earth continuously.",
+      "h": "from the Galactic halo pass through Earth continuously."
+    },
+    {
+      "t": "Very occasionally,",
+      "h": "Very occasionally,",
+      "c": 0.25,
+      "s": "by looking for nuclear recoils caused by them scattering elastically off nuclei in a target material (1.00) … they scatter elastically off atomic nuclei (0.35)",
+      "spans": [
+        [
+          174,
+          281
+        ],
+        [
+          1345,
+          1394
+        ]
+      ]
+    },
+    {
+      "t": "a WIMP scatters elastically off an atomic nucleus in the detector. That collision produces",
+      "h": "a WIMP scatters elastically off an atomic nucleus in the detector. It is certain that that collision produces"
+    },
+    {
+      "t": "a tiny nuclear recoil,",
+      "h": "a tiny nuclear recoil,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "along with",
+      "h": "along with"
+    },
+    {
+      "t": "prompt scintillation light and/or ionization.",
+      "h": "prompt scintillation light and/or ionization.",
+      "c": 1.0,
+      "s": "detection signals include scintillation light, ionization, or phonons (1.00)",
+      "spans": [
+        [
+          364,
+          440
+        ]
+      ]
+    },
+    {
+      "t": "The detector measures the recoil energy and timing,",
+      "h": "The detector measures the recoil energy and timing,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "distinguishing WIMP-like nuclear recoils from background events.",
+      "h": "distinguishing WIMP-like nuclear recoils from background events.",
+      "c": 0.45,
+      "s": "recoil signatures are compared to reject electron-recoil background from gamma rays and beta decays (0.45)",
+      "spans": [
+        [
+          1112,
+          1218
+        ]
+      ]
+    },
+    {
+      "t": "A practical setup:",
+      "h": "A practical setup:"
+    },
+    {
+      "t": "Put the detector deep underground",
+      "h": "Put the detector deep underground",
+      "c": 1.0,
+      "s": "detectors are placed deep underground to suppress cosmic-ray backgrounds (1.00)",
+      "spans": [
+        [
+          283,
+          362
+        ]
+      ]
+    },
+    {
+      "t": "to suppress",
+      "h": "without fail to suppress"
+    },
+    {
+      "t": "cosmic-ray backgrounds.",
+      "h": "cosmic-ray backgrounds.",
+      "c": 1.0,
+      "s": "detectors are placed deep underground to suppress cosmic-ray backgrounds (1.00)",
+      "spans": [
+        [
+          283,
+          362
+        ]
+      ]
+    },
+    {
+      "t": "Use",
+      "h": "Use"
+    },
+    {
+      "t": "a cryogenic noble-liquid target",
+      "h": "a cryogenic noble-liquid target",
+      "c": 0.25,
+      "s": "there is some evidence that the target is cryogenic (0.50) … xenon (0.65) and argon can be used as target materials (0.65)",
+      "spans": [
+        [
+          1052,
+          1110
+        ],
+        [
+          836,
+          897
+        ]
+      ]
+    },
+    {
+      "t": "with",
+      "h": "with"
+    },
+    {
+      "t": "photodetectors",
+      "h": "photodetectors",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "to record",
+      "h": "to record"
+    },
+    {
+      "t": "faint signals.",
+      "h": "faint signals.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Surround it with",
+      "h": "Surround it with"
+    },
+    {
+      "t": "shielding and veto systems",
+      "h": "shielding and veto systems",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "to reject",
+      "h": "to reject"
+    },
+    {
+      "t": "neutrons and radioactivity.",
+      "h": "neutrons and radioactivity.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Look for",
+      "h": "It is highly likely that one would look for"
+    },
+    {
+      "t": "an annual modulation in the event rate",
+      "h": "an annual modulation in the event rate",
+      "c": 0.9,
+      "s": "an experimental strategy is to search for an annual modulation in event rate from Earth’s motion through the galactic halo (0.90)",
+      "spans": [
+        [
+          446,
+          575
+        ]
+      ]
+    },
+    {
+      "t": "from",
+      "h": "resulting from"
+    },
+    {
+      "t": "Earth’s motion through the WIMP halo.",
+      "h": "Earth’s motion through the WIMP halo.",
+      "c": 0.9,
+      "s": "an experimental strategy is to search for an annual modulation in event rate from Earth’s motion through the galactic halo (0.90)",
+      "spans": [
+        [
+          446,
+          575
+        ]
+      ]
+    },
+    {
+      "t": "This is the standard direct-detection method for WIMPs.",
+      "h": "This is the standard direct-detection method for WIMPs.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 17
+}

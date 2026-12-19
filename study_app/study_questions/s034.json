@@ -1,0 +1,69 @@
+{
+  "id": "s034",
+  "field": "Philosophy",
+  "question": "What ethical framework could help inform an opinion on the morality of surrogacy?",
+  "target": {
+    "text": "Utilitarianism judges surrogacy by its consequences.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Utilitarianism: there is agreement that it judges surrogacy by its consequences (0.50), and evaluates surrogacy by the well-being of the surrogate (0.40), the child (0.40) and the intended parents (0.35), while there is some evidence it evaluates whether harms outweigh benefits (0.30).\n\nFeminist ethics: there is some evidence it asks whether surrogacy involves exploitation (0.30) and is a useful framework for surrogacy (0.20), and that the ethics of care is a useful framework for surrogacy (0.20), focuses on power imbalances (0.20), vulnerability (0.15) and relationships (0.15).\n\nDeontological ethics: there is some evidence it focuses on whether surrogacy respects human dignity (0.20), on duties (0.20) and on avoiding treating people merely as means (0.20), while there is little certainty it focuses on rights (0.15) and asks whether surrogacy treats people as ends in themselves rather than as means (0.15).\n\nPrinciplism: there is little certainty it considers the wellbeing of all parties (0.15).",
+  "segments": [
+    {
+      "t": "A useful framework is",
+      "h": "A useful framework is"
+    },
+    {
+      "t": "utilitarianism:",
+      "h": "utilitarianism:",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "it judges surrogacy by its consequences,",
+      "h": "there is a reasonable argument that it judges surrogacy by its consequences,",
+      "c": 0.5,
+      "s": "Utilitarianism: there is agreement that it judges surrogacy by its consequences (0.50)",
+      "spans": [
+        [
+          0,
+          86
+        ]
+      ]
+    },
+    {
+      "t": "asking whether it increases",
+      "h": "asking whether it increases"
+    },
+    {
+      "t": "overall well-being, autonomy, and happiness",
+      "h": "overall well-being, autonomy, and happiness",
+      "c": 0.35,
+      "s": "evaluates surrogacy by the well-being of the surrogate (0.40), the child (0.40) and the intended parents (0.35)",
+      "spans": [
+        [
+          92,
+          203
+        ]
+      ]
+    },
+    {
+      "t": "for",
+      "h": "for"
+    },
+    {
+      "t": "the intended parents, the surrogate, and the child.",
+      "h": "the intended parents, the surrogate, and the child.",
+      "c": 0.35,
+      "s": "evaluates surrogacy by the well-being of the surrogate (0.40), the child (0.40) and the intended parents (0.35)",
+      "spans": [
+        [
+          92,
+          203
+        ]
+      ]
+    }
+  ],
+  "target_segment": 2
+}

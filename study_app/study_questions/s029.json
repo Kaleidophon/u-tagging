@@ -1,0 +1,116 @@
+{
+  "id": "s029",
+  "field": "Mathematics",
+  "question": "Do you think there is a relation between Frobenius numbers and the Kawamata conjecture for weighted complete intersections?",
+  "target": {
+    "text": "There is a direct relation between Frobenius numbers and Kawamata-style conjectures for weighted complete intersections.",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Relation between Frobenius numbers and the Kawamata conjecture for weighted complete intersections: there is agreement that a relation exists (1.00), while there is some degree of disagreement about its nature: there is some evidence it is indirect (0.20), or through the combinatorics of weighted degrees and semigroup gaps (0.25), among other, less certain answers.\n\nFrobenius number: there is broad agreement it measures the largest integer that cannot be expressed as a nonnegative combination of given weights (0.80), and there is some evidence it enters naturally in the numerical conditions for weighted complete intersections (0.40), among other, less certain answers.\n\nKawamata-type conjectures for weighted complete intersections: there is some evidence they involve numerical constraints on weights and degrees (0.45), reduce geometric existence or obstruction questions to semigroup conditions on weights and degrees (0.40), can be reformulated in terms of semigroup generation and gap behavior (0.40), and are sensitive to gaps in the weight semigroup (0.40), among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Yes.",
+      "h": "Yes."
+    },
+    {
+      "t": "Both are controlled by the same kind of combinatorics:",
+      "h": "Both are controlled by the same kind of combinatorics:",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "integer semigroups and representability of degrees.",
+      "h": "integer semigroups and representability of degrees.",
+      "c": 0.75,
+      "s": "there is some evidence it is indirect (0.20), or through the combinatorics of weighted degrees and semigroup gaps (0.25)",
+      "spans": [
+        [
+          211,
+          331
+        ]
+      ]
+    },
+    {
+      "t": "For a weighted complete intersection,",
+      "h": "For a weighted complete intersection,"
+    },
+    {
+      "t": "the Kawamata-type conditions are about whether certain degrees can be written as sums of weights minus degrees of equations,",
+      "h": "the Kawamata-type conditions are about whether certain degrees can be written as sums of weights minus degrees of equations,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "and",
+      "h": "and"
+    },
+    {
+      "t": "this is essentially a semigroup/coin-problem question.",
+      "h": "this is essentially a semigroup/coin-problem question.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Frobenius numbers measure the largest nonrepresentable integer in such a semigroup.",
+      "h": "It is highly likely that Frobenius numbers measure the largest nonrepresentable integer in such a semigroup.",
+      "c": 0.8,
+      "s": "Frobenius number: there is broad agreement it measures the largest integer that cannot be expressed as a nonnegative combination of given weights (0.80)",
+      "spans": [
+        [
+          369,
+          521
+        ]
+      ]
+    },
+    {
+      "t": "So",
+      "h": "So"
+    },
+    {
+      "t": "Frobenius numbers naturally appear when one studies threshold phenomena in weighted complete intersections,",
+      "h": "Frobenius numbers naturally appear when one studies threshold phenomena in weighted complete intersections,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "especially in deciding when adjunction-type positivity or canonical class behavior kicks in.",
+      "h": "especially in deciding when adjunction-type positivity or canonical class behavior kicks in.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "So",
+      "h": "There is"
+    },
+    {
+      "t": "the relation is direct:",
+      "h": "a slight possibility that the relation is direct:",
+      "c": 0.2,
+      "s": "there is some evidence it is indirect (0.20)",
+      "spans": [
+        [
+          211,
+          255
+        ]
+      ]
+    },
+    {
+      "t": "Frobenius numbers provide the arithmetic obstruction behind the degree conditions",
+      "h": "Frobenius numbers provide the arithmetic obstruction behind the degree conditions",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "that Kawamata-style conjectures for weighted complete intersections depend on.",
+      "h": "that Kawamata-style conjectures for weighted complete intersections depend on."
+    }
+  ],
+  "target_segment": 12
+}

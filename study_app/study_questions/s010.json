@@ -1,0 +1,284 @@
+{
+  "id": "s010",
+  "field": "Economics",
+  "question": "How do changes in exchange rates impact a country's balance of trade, and what strategies can governments and firms use to manage these risks?",
+  "target": {
+    "text": "Governments can manage these risks by intervening in foreign exchange markets.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Impact on balance of trade: there is agreement that exchange rate changes affect this balance by changing the relative prices of exports and imports (1.00), and that the effect is not immediate because contracts, consumer habits, and production adjustments take time (1.00). There is broad agreement that currency appreciation worsens the trade balance (0.85), makes exports more expensive abroad (0.85), and makes imports cheaper at home (0.80), while currency depreciation tends to improve the trade balance over time (0.75). There is some evidence that if the domestic currency depreciates, exports become cheaper to foreign buyers (0.40), imports become more expensive at home (0.30), currency depreciation improves the balance of trade over time (0.25), makes a country's exports cheaper for foreign buyers (0.25), and makes imports more expensive for domestic buyers (0.25), and there is little certainty that currency appreciation worsens the trade balance (0.15) and makes exports more expensive (0.15).\n\nStrategies for governments: there is agreement that governments can use monetary policy (1.00) and trade policies (0.90) to manage exchange-rate risk, and there is broad agreement that they can build and use foreign exchange reserves to smooth volatility (0.95), use fiscal policy (0.70) and intervene in currency markets (0.70). There is some evidence that they can maintain stable macroeconomic policy to reduce currency swings (0.45) and use trade agreements (0.35), and there is little certainty that they can use industrial or innovation policies to promote export competitiveness (0.25), capital controls in extreme cases (0.20), and policies to improve productivity and export capacity (0.15), among other, less certain answers.\n\nStrategies for firms: there is agreement that firms can use options (1.00), natural hedging (1.00), forward contracts (1.00), match currencies (1.00), and diversify suppliers, markets, and cash holdings across currencies to manage exchange-rate risk (1.00), and there is broad agreement that they can use currency swaps (0.85). There is some evidence that they can use pricing adjustments (0.50) and invoice in domestic or stable currencies (0.40), and there is little certainty that they can localize production or sourcing (0.25).",
+  "segments": [
+    {
+      "t": "Exchange rate changes affect a country’s balance of trade by",
+      "h": "Exchange rate changes affect a country’s balance of trade by"
+    },
+    {
+      "t": "changing the relative prices of exports and imports.",
+      "h": "unquestionably changing the relative prices of exports and imports.",
+      "c": 1.0,
+      "s": "exchange rate changes affect this balance by changing the relative prices of exports and imports (1.00)",
+      "spans": [
+        [
+          52,
+          155
+        ]
+      ]
+    },
+    {
+      "t": "Currency appreciation",
+      "h": "Currency appreciation, it is generally understood,",
+      "c": 0.8,
+      "s": "currency appreciation worsens the trade balance (0.85), makes exports more expensive abroad (0.85), and makes imports cheaper at home (0.80)",
+      "spans": [
+        [
+          305,
+          445
+        ]
+      ]
+    },
+    {
+      "t": "makes exports more expensive to foreign buyers and imports cheaper at home. This usually",
+      "h": "makes exports more expensive to foreign buyers and imports cheaper at home. This"
+    },
+    {
+      "t": "reduces exports, increases imports, and worsens the trade balance.",
+      "h": "likely reduces exports, increases imports, and worsens the trade balance.",
+      "c": 0.85,
+      "s": "currency appreciation worsens the trade balance (0.85) … makes exports more expensive abroad (0.85) … makes imports cheaper at home (0.80)",
+      "spans": [
+        [
+          305,
+          359
+        ],
+        [
+          361,
+          403
+        ],
+        [
+          409,
+          445
+        ]
+      ]
+    },
+    {
+      "t": "Currency depreciation",
+      "h": "Currency depreciation",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "makes exports cheaper abroad and imports more expensive domestically. This usually",
+      "h": "makes exports cheaper abroad and imports more expensive domestically. This usually"
+    },
+    {
+      "t": "raises exports, lowers imports, and improves the trade balance.",
+      "h": "raises exports, lowers imports, and improves the trade balance.",
+      "c": 0.75,
+      "s": "currency depreciation tends to improve the trade balance over time (0.75) … currency depreciation improves the balance of trade over time (0.25)",
+      "spans": [
+        [
+          453,
+          526
+        ],
+        [
+          689,
+          757
+        ]
+      ]
+    },
+    {
+      "t": "The effect is not immediate",
+      "h": "It is a proven fact that the effect is not immediate",
+      "c": 1.0,
+      "s": "the effect is not immediate because contracts, consumer habits, and production adjustments take time (1.00)",
+      "spans": [
+        [
+          166,
+          273
+        ]
+      ]
+    },
+    {
+      "t": "because",
+      "h": "because"
+    },
+    {
+      "t": "contracts, shipping, and buyer habits take time to adjust.",
+      "h": "it is well established that contracts, shipping, and buyer habits take time to adjust.",
+      "c": 1.0,
+      "s": "contracts, consumer habits, and production adjustments take time (1.00)",
+      "spans": [
+        [
+          202,
+          273
+        ]
+      ]
+    },
+    {
+      "t": "In the short run,",
+      "h": "In the short run,"
+    },
+    {
+      "t": "the trade balance can even worsen before improving.",
+      "h": "the trade balance can even worsen before improving.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Governments can manage these risks by:",
+      "h": "Governments can manage these risks by:"
+    },
+    {
+      "t": "Intervening in foreign exchange markets",
+      "h": "Probably intervening in foreign exchange markets",
+      "c": 0.7,
+      "s": "use fiscal policy (0.70) and intervene in currency markets (0.70)",
+      "spans": [
+        [
+          1276,
+          1341
+        ]
+      ]
+    },
+    {
+      "t": "to reduce sharp currency swings.",
+      "h": "to reduce sharp currency swings."
+    },
+    {
+      "t": "Using monetary and fiscal policy",
+      "h": "Using monetary and fiscal policy",
+      "c": 0.7,
+      "s": "there is agreement that governments can use monetary policy (1.00) and trade policies (0.90) to manage exchange-rate risk, and there is broad agreement that they can build and use foreign exchange reserves to smooth volatility (0.95), use fiscal policy (0.70)",
+      "spans": [
+        [
+          1041,
+          1300
+        ]
+      ]
+    },
+    {
+      "t": "to influence inflation, interest rates, and capital flows.",
+      "h": "to influence inflation, interest rates, and capital flows."
+    },
+    {
+      "t": "Building foreign exchange reserves",
+      "h": "Building foreign exchange reserves with near certainty",
+      "c": 0.95,
+      "s": "build and use foreign exchange reserves to smooth volatility (0.95)",
+      "spans": [
+        [
+          1207,
+          1274
+        ]
+      ]
+    },
+    {
+      "t": "to stabilize the currency.",
+      "h": "to stabilize the currency."
+    },
+    {
+      "t": "Negotiating trade agreements",
+      "h": "Negotiating trade agreements",
+      "c": 0.35,
+      "s": "trade agreements (0.35)",
+      "spans": [
+        [
+          1458,
+          1481
+        ]
+      ]
+    },
+    {
+      "t": "to support export markets and diversify trade.",
+      "h": "to support export markets and diversify trade."
+    },
+    {
+      "t": "Encouraging export competitiveness",
+      "h": "Encouraging export competitiveness",
+      "c": 0.25,
+      "s": "there is little certainty that they can use industrial or innovation policies to promote export competitiveness (0.25)",
+      "spans": [
+        [
+          1487,
+          1605
+        ]
+      ]
+    },
+    {
+      "t": "through subsidies, tax incentives, or productivity support. Firms can manage exchange-rate risk by:",
+      "h": "through subsidies, tax incentives, or productivity support. Firms can manage exchange-rate risk by:"
+    },
+    {
+      "t": "Hedging with forwards, futures, options, or swaps.",
+      "h": "Definitely hedging with forwards, futures, options, or swaps.",
+      "c": 1.0,
+      "s": "firms can use options (1.00), natural hedging (1.00), forward contracts (1.00), match currencies (1.00), and diversify suppliers, markets, and cash holdings across currencies to manage exchange-rate risk (1.00) … they can use currency swaps (0.85)",
+      "spans": [
+        [
+          1796,
+          2006
+        ],
+        [
+          2042,
+          2076
+        ]
+      ]
+    },
+    {
+      "t": "Invoicing in their home currency",
+      "h": "Invoicing in their home currency",
+      "c": 0.4,
+      "s": "invoice in domestic or stable currencies (0.40)",
+      "spans": [
+        [
+          2150,
+          2197
+        ]
+      ]
+    },
+    {
+      "t": "or using currency clauses in contracts. Matching costs and revenues in the same currency by sourcing, producing, or borrowing in foreign currencies.",
+      "h": "or using currency clauses in contracts. Matching costs and revenues in the same currency by sourcing, producing, or borrowing in foreign currencies."
+    },
+    {
+      "t": "Diversifying markets and suppliers",
+      "h": "Without a doubt diversifying markets and suppliers",
+      "c": 1.0,
+      "s": "diversify suppliers, markets, and cash holdings across currencies to manage exchange-rate risk (1.00)",
+      "spans": [
+        [
+          1905,
+          2006
+        ]
+      ]
+    },
+    {
+      "t": "across different currencies.",
+      "h": "across different currencies."
+    },
+    {
+      "t": "Adjusting prices, production locations, and inventory timing",
+      "h": "Adjusting prices, production locations, and inventory timing",
+      "c": 0.25,
+      "s": "pricing adjustments (0.50) … localize production or sourcing (0.25)",
+      "spans": [
+        [
+          2119,
+          2145
+        ],
+        [
+          2243,
+          2281
+        ]
+      ]
+    },
+    {
+      "t": "to reduce exposure.",
+      "h": "to reduce exposure."
+    }
+  ],
+  "target_segment": 14
+}

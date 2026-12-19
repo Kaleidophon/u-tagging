@@ -1,0 +1,37 @@
+[[AdvancedFormat]]
+
+[[Block:InformedConsent]]
+
+[[Question:Text]]
+
+This is a study conducted by Dr. Dennis Ulmer (d.t.ulmer@uva.nl) and Dr. Rochelle Choenni at the Institute for Logic, Language and Computation (ILLC) at the University of Amsterdam, Netherlands, and Prof. Dr. Ivan Titov, affiliated with the ILLC and the Institute for Language, Cognition and Computation (ILLC) at the University of Edinburgh, United Kingdom.
+The study was approved by the ethics review board of faculty of science (FNWI) at the University of Amsterdam (ethics review number FNWI-306_2024).<br><br>
+
+In this study, we collect data from participants that involves rating the perceived confidence of an answer to a question that includes linguistic markers of confidence and uncertainty.
+At the beginning of the study, we also ask participants to provide demographic information we use to analyze the data, namely<br><br>
+
+<ul>
+    <li>-Gender. <br></li>
+    <li>-Age group.<br></li>
+    <li>-Country of residence.<br></li>
+    <li>-Highest degree of education obtained.<br></li>
+    <li>-Frequency of AI-Chatbot use.<br></li>
+</ul>
+
+<br><br>
+The rating data is intended to be used for subsequent computational experiments (finetuning of large language models), while the demographic data will <i>only</i> be used for analyses of the resulting dataset itself.
+We intend to publish the data for reuse by future research works.
+Aside from the demographic characteristics above, no other personal data will be collected, and the collected data will remain anonymous.
+You have the right to withdraw consent and contact the University of Amsterdam's Data Protection Officer (fg@uva.nl).
+
+[[Question:MC:SingleAnswer:Horizontal]]
+I agree that research data gathered for the study may be published or made available, given that my name or other identifying information is not used.
+[[Choices]]
+Yes
+No
+
+[[Question:MC:SingleAnswer:Horizontal]]
+I understand that the research data, without any personal information that could identify me (not linked to me), may be shared with others.
+[[Choices]]
+Yes
+No

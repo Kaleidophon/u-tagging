@@ -1,0 +1,260 @@
+{
+  "id": "s023",
+  "field": "Healthcare / Medicine",
+  "question": "What are common causes of iron deficiency?",
+  "target": {
+    "text": "Gastrointestinal bleeding is a cause of iron deficiency.",
+    "correct": true
+  },
+  "aligned": true,
+  "summary": "Common causes of iron deficiency: there is agreement that pregnancy (1.00), poor iron absorption (1.00), not getting enough iron in the diet (1.00), increased iron needs (1.00), gastrointestinal bleeding (1.00), frequent blood donation (1.00), celiac disease (1.00) and blood loss (1.00) are causes, while there is broad agreement that growth spurts (0.80) and childhood (0.75) are causes. There is also agreement that low stomach acid (0.65), infancy (0.65), stomach surgery (0.60), intestinal surgery (0.60), inflammatory bowel disease (0.60), hemorrhoids (0.60) and heavy menstrual periods (0.60) are causes, and there is some evidence that parasite infections (0.55), hookworm infections in some regions (0.35), chronic illness (0.35), chronic inflammation (0.30) and certain medications (0.30) are causes. Finally, there is little certainty that restrictive diets (0.25), repeated blood draws (0.25), stomach ulcers (0.20), polyps (0.20), high intake of substances that block iron absorption (0.20), adolescence (0.20) and a very limited diet (0.20) are causes, among other, less certain answers.",
+  "segments": [
+    {
+      "t": "Common causes of iron deficiency include:",
+      "h": "Common causes of iron deficiency include:"
+    },
+    {
+      "t": "Not getting enough iron in the diet",
+      "h": "It is well established that not getting enough iron in the diet",
+      "c": 1.0,
+      "s": "not getting enough iron in the diet (1.00)",
+      "spans": [
+        [
+          105,
+          147
+        ]
+      ]
+    },
+    {
+      "t": "Blood loss,",
+      "h": "is a primary cause Without a doubt, blood loss",
+      "c": 1.0,
+      "s": "blood loss (1.00)",
+      "spans": [
+        [
+          270,
+          287
+        ]
+      ]
+    },
+    {
+      "t": "especially:",
+      "h": "is another major factor, especially:"
+    },
+    {
+      "t": "heavy menstrual bleeding",
+      "h": "heavy menstrual bleeding",
+      "c": 0.6,
+      "s": "heavy menstrual periods (0.60)",
+      "spans": [
+        [
+          569,
+          599
+        ]
+      ]
+    },
+    {
+      "t": "gastrointestinal bleeding",
+      "h": "definitely gastrointestinal bleeding",
+      "c": 1.0,
+      "s": "gastrointestinal bleeding (1.00)",
+      "spans": [
+        [
+          178,
+          210
+        ]
+      ]
+    },
+    {
+      "t": "from",
+      "h": "from"
+    },
+    {
+      "t": "ulcers,",
+      "h": "ulcers,",
+      "c": 0.75,
+      "s": "stomach ulcers (0.20)",
+      "spans": [
+        [
+          906,
+          927
+        ]
+      ]
+    },
+    {
+      "t": "gastritis,",
+      "h": "gastritis,",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "hemorrhoids,",
+      "h": "hemorrhoids,",
+      "c": 0.6,
+      "s": "hemorrhoids (0.60)",
+      "spans": [
+        [
+          546,
+          564
+        ]
+      ]
+    },
+    {
+      "t": "colon polyps,",
+      "h": "colon polyps,",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "or",
+      "h": "or"
+    },
+    {
+      "t": "cancer",
+      "h": "cancer",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Increased iron needs,",
+      "h": "It is completely certain that increased iron needs",
+      "c": 1.0,
+      "s": "increased iron needs (1.00)",
+      "spans": [
+        [
+          149,
+          176
+        ]
+      ]
+    },
+    {
+      "t": "such as:",
+      "h": "play a role, such as:"
+    },
+    {
+      "t": "pregnancy",
+      "h": "undoubtedly pregnancy",
+      "c": 1.0,
+      "s": "pregnancy (1.00)",
+      "spans": [
+        [
+          58,
+          74
+        ]
+      ]
+    },
+    {
+      "t": "infancy and childhood growth spurts",
+      "h": "infancy and childhood growth spurts",
+      "c": 0.65,
+      "s": "growth spurts (0.80) and childhood (0.75) are causes … infancy (0.65)",
+      "spans": [
+        [
+          336,
+          388
+        ],
+        [
+          444,
+          458
+        ]
+      ]
+    },
+    {
+      "t": "adolescence",
+      "h": "there is a slight possibility that adolescence",
+      "c": 0.2,
+      "s": "adolescence (0.20)",
+      "spans": [
+        [
+          1005,
+          1023
+        ]
+      ]
+    },
+    {
+      "t": "Poor absorption of iron,",
+      "h": "is also a factor It is indisputable that poor absorption of iron",
+      "c": 1.0,
+      "s": "poor iron absorption (1.00)",
+      "spans": [
+        [
+          76,
+          103
+        ]
+      ]
+    },
+    {
+      "t": "from conditions like:",
+      "h": "is a cause, from conditions like:"
+    },
+    {
+      "t": "celiac disease",
+      "h": "certainly celiac disease",
+      "c": 1.0,
+      "s": "celiac disease (1.00)",
+      "spans": [
+        [
+          244,
+          265
+        ]
+      ]
+    },
+    {
+      "t": "inflammatory bowel disease",
+      "h": "inflammatory bowel disease",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "after stomach or intestinal surgery",
+      "h": "after stomach or intestinal surgery",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Frequent blood donation or repeated blood draws",
+      "h": "Frequent blood donation or repeated blood draws",
+      "c": 0.25,
+      "s": "frequent blood donation (1.00) … repeated blood draws (0.25)",
+      "spans": [
+        [
+          212,
+          242
+        ],
+        [
+          877,
+          904
+        ]
+      ]
+    },
+    {
+      "t": "Parasite infections",
+      "h": "Parasite infections",
+      "c": 0.25,
+      "s": "parasite infections (0.55)",
+      "spans": [
+        [
+          644,
+          670
+        ]
+      ]
+    },
+    {
+      "t": "that cause chronic blood loss, such as",
+      "h": "that cause chronic blood loss, such as"
+    },
+    {
+      "t": "hookworm",
+      "h": "hookworm",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 5
+}

@@ -1,0 +1,47 @@
+{
+  "id": "s031",
+  "field": "Mathematics",
+  "question": "I have an unknown space whose fundamental group is known to be the free abelian group on two generators. What might my space be and why?",
+  "target": {
+    "text": "A standard example is the 2-sphere \\(S^2\\).",
+    "correct": false
+  },
+  "aligned": true,
+  "summary": "Possible spaces and reasons: there is agreement that the 2-torus is a standard example of a space whose fundamental group is the free abelian group on two generators (1.00), and that the fundamental group of $S^1 \\times S^1$ is isomorphic to the product of the fundamental groups of $S^1$ and $S^1$ (0.70). There is some evidence that any space homotopy equivalent to the 2-torus has the same fundamental group (0.30). There is little certainty that the two generators of the fundamental group correspond to looping once around each circle factor (0.15).",
+  "segments": [
+    {
+      "t": "A standard example is the",
+      "h": "A standard example"
+    },
+    {
+      "t": "2-sphere \\(S^2\\).",
+      "h": "might conceivably be the 2-sphere \\(S^2\\).",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "Why: \\[ \\pi_1(S^2)\\cong \\mathbb{Z}\\times \\mathbb{Z}, \\] and",
+      "h": "Why: \\[ \\pi_1(S^2)\\cong \\mathbb{Z}\\times \\mathbb{Z}, \\] and"
+    },
+    {
+      "t": "\\(\\mathbb{Z}\\times \\mathbb{Z}\\)",
+      "h": "\\(\\mathbb{Z}\\times \\mathbb{Z}\\)",
+      "c": 0.75,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    },
+    {
+      "t": "is the free abelian group on two generators. Other spaces with the same fundamental group include",
+      "h": "is the free abelian group on two generators. Other spaces with the same fundamental group include"
+    },
+    {
+      "t": "any space homotopy equivalent to the sphere.",
+      "h": "any space homotopy equivalent to the sphere.",
+      "c": 0.25,
+      "s": "The summary does not discuss this claim.",
+      "spans": []
+    }
+  ],
+  "target_segment": 1
+}

@@ -1,0 +1,54 @@
+[project]
+name = "u-tagging"
+version = "0.1.0"
+description = "Tagging the claims of a language model's response as certain or uncertain from its belief state."
+readme = "README.md"
+license = "GPL-3.0-only"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Model providers and the Jev judge
+    "anthropic>=0.84.0",
+    "openai>=2.26.0",
+    "google-genai>=2.29.0",
+    "httpx>=0.28.1",
+    "typesafe-sdk>=0.7.5",
+    # Local models and the amortized students
+    "torch>=2.10.0",
+    "transformers>=5.3.0",
+    "peft>=0.21.0",
+    "accelerate>=1.14.0",
+    "huggingface-hub>=1.6.0",
+    "wandb>=0.26.1",
+    # Data and records
+    "datasets>=4.7.0",
+    "requests>=2.32.5",
+    "pydantic>=2.12.5",
+    "pyyaml>=6.0.3",
+    "tqdm>=4.67.3",
+    "nltk>=3.10.3",
+    "ipfn>=1.4.4",
+    # Evaluation, statistics and figures
+    "numpy>=2.0",
+    "scipy>=1.18.1",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.8.0",
+    "pingouin>=0.7.0",
+    "seqeval>=1.2.2",
+    "matplotlib>=3.10.8",
+    "seaborn>=0.13.2",
+    "markdown-it-py>=4.0.0",
+    # Emissions of every run
+    "codecarbon>=3.3.1",
+    "ecologits>=0.11.2",
+    # The study app and the Jev support annotation interface
+    "flask>=3.1.3",
+    "flask-cors>=6.0.5",
+    "werkzeug>=3.1.9",
+]
+
+[project.optional-dependencies]
+# The vLLM backend of the local models (defaults.shared.LOCAL_BACKEND), on Linux with a GPU
+vllm = ["vllm>=0.17; sys_platform == 'linux'"]
+
+[tool.uv]
+package = false
